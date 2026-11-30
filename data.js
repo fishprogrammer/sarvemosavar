@@ -17,21 +17,21 @@ window.SARVEMOSAVAR_SEO = {
     "phase": 1,
     "phaseLabel": "فاز ۱ — ایندکس‌پذیری و اسکیما/لوکال",
     "updatedAtFa": "2026/11/30",
-    "updatedAt": "2026-11-30T23:24:07.127343+03:30",
+    "updatedAt": "2026-11-30T23:29:52+03:30",
     "agentsCount": 6,
     "workplanNote": "GSC live ۳۰/۱۱ · 373 کلیک · 3.68K نمایش · CTR 10.1% · پوز 27.0 · 119 کوئری",
     "phone": "09905198600",
     "stack": "Next.js + CRM API"
   },
   "score": {
-    "overall": 68,
-    "label": "نمره سلامت SEO — audit+GSC 2026-11-16",
+    "overall": 66,
+    "label": "نمره سلامت SEO — ممیزی 2026-11-30",
     "breakdown": [
       {
         "id": "technical",
         "name": "فنی",
         "label": "فنی",
-        "score": 72
+        "score": 67
       },
       {
         "id": "content",
@@ -43,19 +43,19 @@ window.SARVEMOSAVAR_SEO = {
         "id": "page",
         "name": "صفحه",
         "label": "صفحه",
-        "score": 55
+        "score": 52
       },
       {
         "id": "schema",
         "name": "اسکیما",
         "label": "اسکیما",
-        "score": 70
+        "score": 60
       },
       {
         "id": "local",
         "name": "لوکال SEO",
         "label": "لوکال SEO",
-        "score": 68
+        "score": 72
       }
     ]
   },
@@ -114,20 +114,19 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "Content briefs از GSC Excel ۳۰/۱۱ بازسازی شد · ۴ خوشه صف تولید محتوا",
+    "Audit sync 2026-11-30 23:29 — 17 files",
     "GSC Queries live 2026-11-30 — 373 کلیک · 3680 نمایش · 46 فرصت محتوا · خوشه‌ها: UV-DTF / ژله‌ای-شفاف / اموال-VOID / چاپ اصفهان",
     "GSC live 2026-11-25 — 305 کلیک · 2.98K نمایش · CTR 10.2% · pos 27.3 · Indexed 53 / Not 290 · 404&CNI Failed",
     "۴۰۴ coverage 2026-11-16 20:03 — 55 انجام‌شده / 2 باقی از 57",
     "CRM/301 live check 2026-11-16 19:56 — OK به‌جز بک‌لایت ۴۰۴",
     "Validate Fix check 2026-11-16 19:46 — ۴۰۴ PENDING ۵۷ · CNI PENDING ۱۰۹ · بک‌لایت هنوز ۴۰۴ زنده",
-    "Audit sync 2026-11-16 19:19 — 17 files",
     "Full audit + GSC xlsx 2026-11-16 19:19 — نمره ۶۸ · Indexed 45 · کلیک 145",
-    "فازها به ۶ فاز تا ۲۰ اسفند گسترش یافت (۰ انجام‌شده · ۱ جاری · ۲–۵ برنامه‌ای)",
-    "خلاصه SEO از کنسول+اکسپورت ۱۶/۱۱ بازنویسی شد",
-    "CNI ۱۰۹ / Alternate ۷۰ / ۴۰۴ ۵۷ · Validate Started برای CNI و ۴۰۴"
+    "فازها به ۶ فاز تا ۲۰ اسفند گسترش یافت (۰ انجام‌شده · ۱ جاری · ۲–۵ برنامه‌ای)"
   ],
-  "updatedAt": "2026-11-16T19:19:54+03:30",
+  "updatedAt": "2026-11-30T23:29:52+03:30",
   "lastAuditSync": {
-    "at": "2026-11-16T19:19:54+03:30",
+    "at": "2026-11-30T23:29:52+03:30",
     "files": [
       "audit-data.json",
       "FULL-AUDIT-REPORT.md",
@@ -720,31 +719,32 @@ window.SARVEMOSAVAR_SEO = {
     "rangeLabel": "Last 3 months",
     "totals": {
       "clicks": 373,
-      "impressions": 3680,
-      "ctr": "10.1%",
-      "position": 27.0,
+      "impressions": 3683,
+      "ctr": "10.13%",
+      "position": 27.02,
+      "pages": 71,
       "queries": 119
     },
     "clicks": 373,
-    "impressions": 3680,
-    "ctr": 0.101,
-    "avgPosition": 27.0,
+    "impressions": 3683,
+    "ctr": 0.1013,
+    "avgPosition": 27.02,
     "queries": 119,
-    "pages": 45,
+    "pages": 71,
     "topQueries": [
       {
         "kw": "سرو مصور",
         "clicks": 171,
         "impressions": 275,
-        "ctr": 0.622,
+        "ctr": 0.6218,
         "position": 1.2
       },
       {
         "kw": "sarvemosavar",
         "clicks": 9,
         "impressions": 16,
-        "ctr": 0.562,
-        "position": 1.4
+        "ctr": 0.5625,
+        "position": 1.44
       },
       {
         "kw": "چاپ سرو",
@@ -757,49 +757,49 @@ window.SARVEMOSAVAR_SEO = {
         "kw": "uvdtf",
         "clicks": 3,
         "impressions": 88,
-        "ctr": 0.034,
-        "position": 8.8
+        "ctr": 0.0341,
+        "position": 8.82
       },
       {
         "kw": "لیبل uv dtf",
         "clicks": 1,
         "impressions": 128,
-        "ctr": 0.008,
+        "ctr": 0.0078000000000000005,
         "position": 17.6
       },
       {
         "kw": "لیبل اموال",
         "clicks": 1,
         "impressions": 79,
-        "ctr": 0.013,
-        "position": 17.4
+        "ctr": 0.0127,
+        "position": 17.38
       },
       {
         "kw": "لیبل شفاف",
         "clicks": 1,
         "impressions": 52,
-        "ctr": 0.019,
-        "position": 44.7
+        "ctr": 0.0192,
+        "position": 44.73
       },
       {
         "kw": "لیبل ژله ای",
         "clicks": 1,
         "impressions": 50,
         "ctr": 0.02,
-        "position": 24.7
+        "position": 24.66
       },
       {
         "kw": "لیبل پی وی سی",
         "clicks": 1,
         "impressions": 27,
-        "ctr": 0.037,
+        "ctr": 0.037000000000000005,
         "position": 52.0
       },
       {
         "kw": "لیبل uv dtf چیست",
         "clicks": 1,
         "impressions": 12,
-        "ctr": 0.083,
+        "ctr": 0.0833,
         "position": 7.5
       },
       {
@@ -807,191 +807,121 @@ window.SARVEMOSAVAR_SEO = {
         "clicks": 0,
         "impressions": 110,
         "ctr": 0.0,
-        "position": 34.0
+        "position": 33.96
       },
       {
         "kw": "چاپ uv dtf",
         "clicks": 0,
         "impressions": 91,
         "ctr": 0.0,
-        "position": 54.8
+        "position": 54.79
       },
       {
         "kw": "چاپ لیبل dtf",
         "clicks": 0,
         "impressions": 84,
         "ctr": 0.0,
-        "position": 63.0
+        "position": 63.02
       },
       {
         "kw": "لیبل گچی",
         "clicks": 0,
         "impressions": 79,
         "ctr": 0.0,
-        "position": 24.6
+        "position": 24.61
       },
       {
         "kw": "لیبل uvdtf",
         "clicks": 0,
         "impressions": 79,
         "ctr": 0.0,
-        "position": 57.4
-      },
-      {
-        "kw": "چاپ dtf",
-        "clicks": 0,
-        "impressions": 78,
-        "ctr": 0.0,
-        "position": 42.6
-      },
-      {
-        "kw": "لیبل یووی دی تی اف",
-        "clicks": 0,
-        "impressions": 75,
-        "ctr": 0.0,
-        "position": 60.1
-      },
-      {
-        "kw": "برچسب اموال",
-        "clicks": 0,
-        "impressions": 74,
-        "ctr": 0.0,
-        "position": 19.2
-      },
-      {
-        "kw": "لیبل برجسته uv dtf",
-        "clicks": 0,
-        "impressions": 74,
-        "ctr": 0.0,
-        "position": 25.1
-      },
-      {
-        "kw": "چاپ لیبل uv dtf",
-        "clicks": 0,
-        "impressions": 73,
-        "ctr": 0.0,
-        "position": 60.0
-      },
-      {
-        "kw": "خرید لیبل ژله ای",
-        "clicks": 0,
-        "impressions": 68,
-        "ctr": 0.0,
-        "position": 20.6
-      },
-      {
-        "kw": "لیبل یووی",
-        "clicks": 0,
-        "impressions": 67,
-        "ctr": 0.0,
-        "position": 58.9
-      },
-      {
-        "kw": "چاپ uv dtf اصفهان",
-        "clicks": 0,
-        "impressions": 65,
-        "ctr": 0.0,
-        "position": 33.7
-      },
-      {
-        "kw": "چاپ uvdtf",
-        "clicks": 0,
-        "impressions": 57,
-        "ctr": 0.0,
-        "position": 46.5
-      },
-      {
-        "kw": "برچسب uv dtf",
-        "clicks": 0,
-        "impressions": 55,
-        "ctr": 0.0,
-        "position": 31.4
+        "position": 57.43
       }
     ],
     "topPages": [
       {
         "page": "/",
-        "clicks": 126,
-        "impressions": 231,
-        "ctr": 0.5455,
-        "position": 9.37
+        "clicks": 310,
+        "impressions": 540,
+        "ctr": 0.5740999999999999,
+        "position": 5.67
+      },
+      {
+        "page": "/shop",
+        "clicks": 12,
+        "impressions": 235,
+        "ctr": 0.051100000000000007,
+        "position": 2.09
+      },
+      {
+        "page": "/shop/",
+        "clicks": 10,
+        "impressions": 124,
+        "ctr": 0.0806,
+        "position": 2.27
       },
       {
         "page": "/blog/uvdtf-machine/",
+        "clicks": 6,
+        "impressions": 458,
+        "ctr": 0.0131,
+        "position": 44.59
+      },
+      {
+        "page": "/blog/ai-cake-pastry-photography-prompt",
+        "clicks": 6,
+        "impressions": 64,
+        "ctr": 0.09380000000000001,
+        "position": 5.78
+      },
+      {
+        "page": "/blog/pvc/",
         "clicks": 5,
-        "impressions": 214,
-        "ctr": 0.023399999999999997,
-        "position": 36.73
+        "impressions": 131,
+        "ctr": 0.0382,
+        "position": 22.56
+      },
+      {
+        "page": "/user_area/",
+        "clicks": 4,
+        "impressions": 439,
+        "ctr": 0.0091,
+        "position": 2.22
       },
       {
         "page": "/about-us/",
         "clicks": 4,
-        "impressions": 179,
-        "ctr": 0.0223,
-        "position": 2.03
+        "impressions": 320,
+        "ctr": 0.0125,
+        "position": 2.26
       },
       {
         "page": "/label-form/",
         "clicks": 4,
-        "impressions": 146,
-        "ctr": 0.0274,
+        "impressions": 147,
+        "ctr": 0.027200000000000002,
         "position": 1.93
       },
       {
-        "page": "/blog/pvc/",
+        "page": "/blog/void-label/",
         "clicks": 4,
-        "impressions": 88,
-        "ctr": 0.0455,
-        "position": 12.77
+        "impressions": 60,
+        "ctr": 0.0667,
+        "position": 6.17
       },
       {
         "page": "/blog/uv-dtf/",
         "clicks": 3,
-        "impressions": 381,
-        "ctr": 0.0079,
-        "position": 27.82
-      },
-      {
-        "page": "/user_area/",
-        "clicks": 3,
-        "impressions": 156,
-        "ctr": 0.0192,
-        "position": 1.47
-      },
-      {
-        "page": "/shop/page/3/",
-        "clicks": 3,
-        "impressions": 87,
-        "ctr": 0.0345,
-        "position": 1.55
+        "impressions": 990,
+        "ctr": 0.003,
+        "position": 31.63
       },
       {
         "page": "/product-category/label/page/2/",
-        "clicks": 2,
-        "impressions": 115,
-        "ctr": 0.0174,
-        "position": 5.1
-      },
-      {
-        "page": "/blog/transparent-pvc-label/",
-        "clicks": 2,
-        "impressions": 57,
-        "ctr": 0.0351,
-        "position": 30.3
-      },
-      {
-        "page": "/blog/void-label/",
-        "clicks": 2,
-        "impressions": 27,
-        "ctr": 0.0741,
-        "position": 5.93
-      },
-      {
-        "page": "/product/لیبل-ژله-ای/",
-        "clicks": 1,
-        "impressions": 153,
-        "ctr": 0.006500000000000001,
-        "position": 22.58
+        "clicks": 3,
+        "impressions": 236,
+        "ctr": 0.0127,
+        "position": 3.11
       }
     ],
     "opportunities": [
@@ -999,81 +929,81 @@ window.SARVEMOSAVAR_SEO = {
         "kw": "لیبل uv dtf",
         "clicks": 1,
         "impressions": 128,
-        "ctr": 0.008,
+        "ctr": 0.0078000000000000005,
         "position": 17.6,
-        "note": "فرصت محتوا / CTR پایین"
+        "note": "CTR پایین"
       },
       {
         "kw": "لیبل dtf",
         "clicks": 0,
         "impressions": 110,
         "ctr": 0.0,
-        "position": 34.0,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+        "position": 33.96,
+        "note": "CTR پایین"
       },
       {
         "kw": "چاپ uv dtf",
         "clicks": 0,
         "impressions": 91,
         "ctr": 0.0,
-        "position": 54.8,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+        "position": 54.79,
+        "note": "CTR پایین"
       },
       {
         "kw": "uvdtf",
         "clicks": 3,
         "impressions": 88,
-        "ctr": 0.034,
-        "position": 8.8,
-        "note": "فرصت محتوا / CTR پایین"
+        "ctr": 0.0341,
+        "position": 8.82,
+        "note": "CTR پایین"
       },
       {
         "kw": "چاپ لیبل dtf",
         "clicks": 0,
         "impressions": 84,
         "ctr": 0.0,
-        "position": 63.0,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+        "position": 63.02,
+        "note": "CTR پایین"
       },
       {
         "kw": "لیبل گچی",
         "clicks": 0,
         "impressions": 79,
         "ctr": 0.0,
-        "position": 24.6,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+        "position": 24.61,
+        "note": "CTR پایین"
       },
       {
         "kw": "لیبل uvdtf",
         "clicks": 0,
         "impressions": 79,
         "ctr": 0.0,
-        "position": 57.4,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+        "position": 57.43,
+        "note": "CTR پایین"
       },
       {
         "kw": "لیبل اموال",
         "clicks": 1,
         "impressions": 79,
-        "ctr": 0.013,
-        "position": 17.4,
-        "note": "فرصت محتوا / CTR پایین"
+        "ctr": 0.0127,
+        "position": 17.38,
+        "note": "CTR پایین"
       },
       {
         "kw": "چاپ dtf",
         "clicks": 0,
         "impressions": 78,
         "ctr": 0.0,
-        "position": 42.6,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+        "position": 42.56,
+        "note": "CTR پایین"
       },
       {
         "kw": "لیبل یووی دی تی اف",
         "clicks": 0,
         "impressions": 75,
         "ctr": 0.0,
-        "position": 60.1,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+        "position": 60.05,
+        "note": "CTR پایین"
       },
       {
         "kw": "برچسب اموال",
@@ -1081,23 +1011,23 @@ window.SARVEMOSAVAR_SEO = {
         "impressions": 74,
         "ctr": 0.0,
         "position": 19.2,
-        "note": "فرصت محتوا / CTR پایین"
+        "note": "CTR پایین"
       },
       {
         "kw": "لیبل برجسته uv dtf",
         "clicks": 0,
         "impressions": 74,
         "ctr": 0.0,
-        "position": 25.1,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+        "position": 25.08,
+        "note": "CTR پایین"
       },
       {
         "kw": "چاپ لیبل uv dtf",
         "clicks": 0,
         "impressions": 73,
         "ctr": 0.0,
-        "position": 60.0,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+        "position": 59.96,
+        "note": "CTR پایین"
       },
       {
         "kw": "خرید لیبل ژله ای",
@@ -1105,7 +1035,7 @@ window.SARVEMOSAVAR_SEO = {
         "impressions": 68,
         "ctr": 0.0,
         "position": 20.6,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+        "note": "CTR پایین"
       },
       {
         "kw": "لیبل یووی",
@@ -1113,7 +1043,7 @@ window.SARVEMOSAVAR_SEO = {
         "impressions": 67,
         "ctr": 0.0,
         "position": 58.9,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+        "note": "CTR پایین"
       },
       {
         "kw": "چاپ uv dtf اصفهان",
@@ -1194,77 +1124,37 @@ window.SARVEMOSAVAR_SEO = {
         "ctr": 0.0,
         "position": 47.6,
         "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "uv dtf",
-        "clicks": 0,
-        "impressions": 45,
-        "ctr": 0.0,
-        "position": 7.8,
-        "note": "فرصت محتوا / CTR پایین"
-      },
-      {
-        "kw": "چاپ uv dtf طلایی",
-        "clicks": 0,
-        "impressions": 44,
-        "ctr": 0.0,
-        "position": 25.4,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "چاپ dtf اصفهان",
-        "clicks": 0,
-        "impressions": 33,
-        "ctr": 0.0,
-        "position": 45.2,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "لیبل شفاف شیشه ای",
-        "clicks": 0,
-        "impressions": 32,
-        "ctr": 0.0,
-        "position": 58.8,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "چاپ لیبل اموال فوری",
-        "clicks": 0,
-        "impressions": 29,
-        "ctr": 0.0,
-        "position": 53.0,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
       }
     ],
     "insights": [
-      "بازهٔ گزارش: Last 3 months · اکسپورت 2026-11-16",
-      "جمع کلیک ۱۴۵ · نمایش ۱,۵۴۷ · CTR 9.37% · رتبه میانگین 25.09",
-      "موبایل غالب است (52 کلیک)",
-      "کلیک برند «سرو مصور» در Top queries ≈ 58",
-      "تعداد کوئری در شیت: 84 · صفحات: 45",
+      "بازهٔ گزارش: Last 3 months · اکسپورت 2026-11-30",
+      "جمع کلیک ۳۷۳ · نمایش ۳,۶۸۳ · CTR 10.13% · رتبه میانگین 27.02",
+      "موبایل غالب است (198 کلیک)",
+      "کلیک برند «سرو مصور» در Top queries ≈ 189",
+      "تعداد کوئری در شیت: 119 · صفحات: 71",
       "15 فرصت CTR/رتبه در پنل فرصت‌ها"
     ],
     "devices": [
       {
-        "device": "Desktop",
-        "clicks": 93,
-        "impressions": 610,
-        "ctr": 0.1525,
-        "position": 25.03
+        "device": "Mobile",
+        "clicks": 198,
+        "impressions": 2149,
+        "ctr": 0.09210000000000002,
+        "position": 25.07
       },
       {
-        "device": "Mobile",
-        "clicks": 52,
-        "impressions": 935,
-        "ctr": 0.0556,
-        "position": 25.17
+        "device": "Desktop",
+        "clicks": 175,
+        "impressions": 1524,
+        "ctr": 0.1148,
+        "position": 29.91
       },
       {
         "device": "Tablet",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 10,
         "ctr": 0.0,
-        "position": 7.0
+        "position": 6.8
       }
     ],
     "contentBriefs": [
@@ -1377,30 +1267,29 @@ window.SARVEMOSAVAR_SEO = {
         "status": "queued",
         "brief": "تولید/تقویت «چاپ دیجیتال اصفهان / بک‌لایت»: چاپ دیجیتال اصفهان، بک‌لایت، کارت تشکر — تقویت لوکال غیربرند · کیوردهای GSC: چاپ dtf اصفهان"
       }
-    ],
-    "sourceNote": "Extracted live from GSC Performance Queries tab 2026-11-30"
+    ]
   },
   "gscWow": {
-    "exportedAt": "2026-11-16",
+    "exportedAt": "2026-11-30",
     "scopeNote": "مقایسه ۷ روز آخر Chart در برابر ۷ روز قبل (همان export)",
-    "currentRange": "2026-11-08 → 2026-11-14",
-    "previousRange": "2026-11-01 → 2026-11-07",
-    "exportedAtFa": "2026/11/16",
+    "currentRange": "2026-11-22 → 2026-11-28",
+    "previousRange": "2026-11-15 → 2026-11-21",
+    "exportedAtFa": "2026/11/30",
     "totals": {
-      "clicksCur": 65,
-      "clicksPrev": 33,
-      "clicksDelta": 32,
-      "clicksPct": 97.0,
-      "impsCur": 757,
-      "impsPrev": 281,
-      "impsDelta": 476,
-      "impsPct": 169.4
+      "clicksCur": 110,
+      "clicksPrev": 118,
+      "clicksDelta": -8,
+      "clicksPct": -6.8,
+      "impsCur": 998,
+      "impsPrev": 1138,
+      "impsDelta": -140,
+      "impsPct": -12.3
     },
     "pageLosers": [],
     "queryLosers": [],
     "insights": [
-      "کلیک ۷روز: 65 در برابر 33 (97.0%)",
-      "نمایش ۷روز: 757 در برابر 281 (169.4%)"
+      "کلیک ۷روز: 110 در برابر 118 (-6.8%)",
+      "نمایش ۷روز: 998 در برابر 1138 (-12.3%)"
     ]
   },
   "urgentActions": [

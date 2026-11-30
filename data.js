@@ -12,14 +12,14 @@ window.SARVEMOSAVAR_SEO = {
     "contractLabel": "۲۰ آبان ۱۴۰۵ تا ۲۰ اسفند ۱۴۰۵",
     "months": 4,
     "monthsLabel": "۴ ماه (۲۰ آبان تا ۲۰ اسفند ۱۴۰۵)",
-    "keywordsTotal": 0,
+    "keywordsTotal": 46,
     "manager": "تیم SEO",
     "phase": 1,
     "phaseLabel": "فاز ۱ — ایندکس‌پذیری و اسکیما/لوکال",
-    "updatedAtFa": "2026/11/25",
-    "updatedAt": "2026-11-25T12:50:00+03:30",
+    "updatedAtFa": "2026/11/30",
+    "updatedAt": "2026-11-30T23:24:07.127343+03:30",
     "agentsCount": 6,
-    "workplanNote": "GSC live ۲۵/۱۱ · Indexed 53 · کلیک 305 · پوز 27.3",
+    "workplanNote": "GSC live ۳۰/۱۱ · 373 کلیک · 3.68K نمایش · CTR 10.1% · پوز 27.0 · 119 کوئری",
     "phone": "09905198600",
     "stack": "Next.js + CRM API"
   },
@@ -114,6 +114,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "GSC Queries live 2026-11-30 — 373 کلیک · 3680 نمایش · 46 فرصت محتوا · خوشه‌ها: UV-DTF / ژله‌ای-شفاف / اموال-VOID / چاپ اصفهان",
     "GSC live 2026-11-25 — 305 کلیک · 2.98K نمایش · CTR 10.2% · pos 27.3 · Indexed 53 / Not 290 · 404&CNI Failed",
     "۴۰۴ coverage 2026-11-16 20:03 — 55 انجام‌شده / 2 باقی از 57",
     "CRM/301 live check 2026-11-16 19:56 — OK به‌جز بک‌لایت ۴۰۴",
@@ -161,7 +162,448 @@ window.SARVEMOSAVAR_SEO = {
       "⏭ Product schema + بهینه‌سازی فرصت‌های GSC"
     ]
   },
-  "keywords": [],
+  "keywords": [
+    {
+      "id": 1,
+      "kw": "لیبل uv dtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین",
+      "impressions": 128,
+      "clicks": 1,
+      "position": 17.6
+    },
+    {
+      "id": 2,
+      "kw": "لیبل dtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 110,
+      "clicks": 0,
+      "position": 34.0
+    },
+    {
+      "id": 3,
+      "kw": "چاپ uv dtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 91,
+      "clicks": 0,
+      "position": 54.8
+    },
+    {
+      "id": 4,
+      "kw": "uvdtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین",
+      "impressions": 88,
+      "clicks": 3,
+      "position": 8.8
+    },
+    {
+      "id": 5,
+      "kw": "چاپ لیبل dtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 84,
+      "clicks": 0,
+      "position": 63.0
+    },
+    {
+      "id": 6,
+      "kw": "لیبل گچی",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 79,
+      "clicks": 0,
+      "position": 24.6
+    },
+    {
+      "id": 7,
+      "kw": "لیبل uvdtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 79,
+      "clicks": 0,
+      "position": 57.4
+    },
+    {
+      "id": 8,
+      "kw": "لیبل اموال",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین",
+      "impressions": 79,
+      "clicks": 1,
+      "position": 17.4
+    },
+    {
+      "id": 9,
+      "kw": "چاپ dtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 78,
+      "clicks": 0,
+      "position": 42.6
+    },
+    {
+      "id": 10,
+      "kw": "لیبل یووی دی تی اف",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 75,
+      "clicks": 0,
+      "position": 60.1
+    },
+    {
+      "id": 11,
+      "kw": "برچسب اموال",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین",
+      "impressions": 74,
+      "clicks": 0,
+      "position": 19.2
+    },
+    {
+      "id": 12,
+      "kw": "لیبل برجسته uv dtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 74,
+      "clicks": 0,
+      "position": 25.1
+    },
+    {
+      "id": 13,
+      "kw": "چاپ لیبل uv dtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 73,
+      "clicks": 0,
+      "position": 60.0
+    },
+    {
+      "id": 14,
+      "kw": "خرید لیبل ژله ای",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 68,
+      "clicks": 0,
+      "position": 20.6
+    },
+    {
+      "id": 15,
+      "kw": "لیبل یووی",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 67,
+      "clicks": 0,
+      "position": 58.9
+    },
+    {
+      "id": 16,
+      "kw": "چاپ uv dtf اصفهان",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 65,
+      "clicks": 0,
+      "position": 33.7
+    },
+    {
+      "id": 17,
+      "kw": "چاپ uvdtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 57,
+      "clicks": 0,
+      "position": 46.5
+    },
+    {
+      "id": 18,
+      "kw": "برچسب uv dtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 55,
+      "clicks": 0,
+      "position": 31.4
+    },
+    {
+      "id": 19,
+      "kw": "لیبل یو وی دی تی اف",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 55,
+      "clicks": 0,
+      "position": 62.9
+    },
+    {
+      "id": 20,
+      "kw": "لیبل pvc",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 54,
+      "clicks": 0,
+      "position": 39.9
+    },
+    {
+      "id": 21,
+      "kw": "لیبل شفاف",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 52,
+      "clicks": 1,
+      "position": 44.7
+    },
+    {
+      "id": 22,
+      "kw": "لیبل ژله ای",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 50,
+      "clicks": 1,
+      "position": 24.7
+    },
+    {
+      "id": 23,
+      "kw": "چاپ uv dtf در اصفهان",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 47,
+      "clicks": 0,
+      "position": 45.0
+    },
+    {
+      "id": 24,
+      "kw": "برچسب uvdtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 47,
+      "clicks": 0,
+      "position": 73.9
+    },
+    {
+      "id": 25,
+      "kw": "چاپ uvdtf طلایی",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 46,
+      "clicks": 0,
+      "position": 47.6
+    },
+    {
+      "id": 26,
+      "kw": "uv dtf",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین",
+      "impressions": 45,
+      "clicks": 0,
+      "position": 7.8
+    },
+    {
+      "id": 27,
+      "kw": "چاپ uv dtf طلایی",
+      "pri": "P0",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 44,
+      "clicks": 0,
+      "position": 25.4
+    },
+    {
+      "id": 28,
+      "kw": "چاپ dtf اصفهان",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 33,
+      "clicks": 0,
+      "position": 45.2
+    },
+    {
+      "id": 29,
+      "kw": "لیبل شفاف شیشه ای",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 32,
+      "clicks": 0,
+      "position": 58.8
+    },
+    {
+      "id": 30,
+      "kw": "چاپ لیبل اموال فوری",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 29,
+      "clicks": 0,
+      "position": 53.0
+    },
+    {
+      "id": 31,
+      "kw": "لیبل پی وی سی",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 27,
+      "clicks": 1,
+      "position": 52.0
+    },
+    {
+      "id": 32,
+      "kw": "لیبل کاغذی",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 23,
+      "clicks": 0,
+      "position": 32.4
+    },
+    {
+      "id": 33,
+      "kw": "قیمت لیبل یووی",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 22,
+      "clicks": 0,
+      "position": 57.6
+    },
+    {
+      "id": 34,
+      "kw": "چاپ لیبل کاغذی",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 18,
+      "clicks": 0,
+      "position": 57.7
+    },
+    {
+      "id": 35,
+      "kw": "چاپ یووی دی تی اف",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 16,
+      "clicks": 0,
+      "position": 88.6
+    },
+    {
+      "id": 36,
+      "kw": "چاپ لیبل ژله ای",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 15,
+      "clicks": 0,
+      "position": 37.4
+    },
+    {
+      "id": 37,
+      "kw": "چاپ uv dtf چیست",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 12,
+      "clicks": 0,
+      "position": 33.8
+    },
+    {
+      "id": 38,
+      "kw": "لیبل برجسته",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 12,
+      "clicks": 0,
+      "position": 52.8
+    },
+    {
+      "id": 39,
+      "kw": "چاپ یو وی دی تی اف",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 12,
+      "clicks": 0,
+      "position": 56.2
+    },
+    {
+      "id": 40,
+      "kw": "اموال داری بارکد",
+      "pri": "P1",
+      "type": "gsc-opp",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "impressions": 12,
+      "clicks": 0,
+      "position": 75.7
+    }
+  ],
   "workplan": [
     {
       "id": "p0-export-404",
@@ -272,73 +714,163 @@ window.SARVEMOSAVAR_SEO = {
     "scopeNote": "گزارش Search Console — کل دامنه sarvemosavar.ir",
     "pageUrl": "https://sarvemosavar.ir/",
     "page": "/",
-    "exportedAt": "2026-11-25",
-    "exportedAtFa": "2026/11/25",
+    "exportedAt": "2026-11-30",
+    "exportedAtFa": "2026/11/30",
     "dateFilter": "Last 3 months",
     "rangeLabel": "Last 3 months",
     "totals": {
-      "clicks": 305,
-      "impressions": 2980,
-      "ctr": "10.2%",
-      "position": 27.3,
-      "pages": 53,
-      "queries": 84
+      "clicks": 373,
+      "impressions": 3680,
+      "ctr": "10.1%",
+      "position": 27.0,
+      "queries": 119
     },
-    "clicks": 305,
-    "impressions": 2980,
-    "ctr": 0.102,
-    "avgPosition": 27.3,
-    "queries": 106,
+    "clicks": 373,
+    "impressions": 3680,
+    "ctr": 0.101,
+    "avgPosition": 27.0,
+    "queries": 119,
     "pages": 45,
     "topQueries": [
       {
         "kw": "سرو مصور",
-        "clicks": 58,
-        "impressions": 81,
-        "ctr": 0.716,
-        "position": 1.07
+        "clicks": 171,
+        "impressions": 275,
+        "ctr": 0.622,
+        "position": 1.2
+      },
+      {
+        "kw": "sarvemosavar",
+        "clicks": 9,
+        "impressions": 16,
+        "ctr": 0.562,
+        "position": 1.4
+      },
+      {
+        "kw": "چاپ سرو",
+        "clicks": 9,
+        "impressions": 10,
+        "ctr": 0.9,
+        "position": 1.3
       },
       {
         "kw": "uvdtf",
         "clicks": 3,
-        "impressions": 63,
-        "ctr": 0.047599999999999996,
-        "position": 9.49
+        "impressions": 88,
+        "ctr": 0.034,
+        "position": 8.8
       },
       {
         "kw": "لیبل uv dtf",
         "clicks": 1,
-        "impressions": 56,
-        "ctr": 0.0179,
-        "position": 17.55
+        "impressions": 128,
+        "ctr": 0.008,
+        "position": 17.6
+      },
+      {
+        "kw": "لیبل اموال",
+        "clicks": 1,
+        "impressions": 79,
+        "ctr": 0.013,
+        "position": 17.4
+      },
+      {
+        "kw": "لیبل شفاف",
+        "clicks": 1,
+        "impressions": 52,
+        "ctr": 0.019,
+        "position": 44.7
       },
       {
         "kw": "لیبل ژله ای",
         "clicks": 1,
         "impressions": 50,
         "ctr": 0.02,
-        "position": 24.66
+        "position": 24.7
       },
       {
-        "kw": "لیبل شفاف",
+        "kw": "لیبل پی وی سی",
         "clicks": 1,
-        "impressions": 13,
-        "ctr": 0.07690000000000001,
-        "position": 31.62
+        "impressions": 27,
+        "ctr": 0.037,
+        "position": 52.0
       },
       {
         "kw": "لیبل uv dtf چیست",
         "clicks": 1,
-        "impressions": 11,
-        "ctr": 0.0909,
-        "position": 7.45
+        "impressions": 12,
+        "ctr": 0.083,
+        "position": 7.5
       },
       {
         "kw": "لیبل dtf",
         "clicks": 0,
-        "impressions": 77,
+        "impressions": 110,
         "ctr": 0.0,
-        "position": 34.86
+        "position": 34.0
+      },
+      {
+        "kw": "چاپ uv dtf",
+        "clicks": 0,
+        "impressions": 91,
+        "ctr": 0.0,
+        "position": 54.8
+      },
+      {
+        "kw": "چاپ لیبل dtf",
+        "clicks": 0,
+        "impressions": 84,
+        "ctr": 0.0,
+        "position": 63.0
+      },
+      {
+        "kw": "لیبل گچی",
+        "clicks": 0,
+        "impressions": 79,
+        "ctr": 0.0,
+        "position": 24.6
+      },
+      {
+        "kw": "لیبل uvdtf",
+        "clicks": 0,
+        "impressions": 79,
+        "ctr": 0.0,
+        "position": 57.4
+      },
+      {
+        "kw": "چاپ dtf",
+        "clicks": 0,
+        "impressions": 78,
+        "ctr": 0.0,
+        "position": 42.6
+      },
+      {
+        "kw": "لیبل یووی دی تی اف",
+        "clicks": 0,
+        "impressions": 75,
+        "ctr": 0.0,
+        "position": 60.1
+      },
+      {
+        "kw": "برچسب اموال",
+        "clicks": 0,
+        "impressions": 74,
+        "ctr": 0.0,
+        "position": 19.2
+      },
+      {
+        "kw": "لیبل برجسته uv dtf",
+        "clicks": 0,
+        "impressions": 74,
+        "ctr": 0.0,
+        "position": 25.1
+      },
+      {
+        "kw": "چاپ لیبل uv dtf",
+        "clicks": 0,
+        "impressions": 73,
+        "ctr": 0.0,
+        "position": 60.0
       },
       {
         "kw": "خرید لیبل ژله ای",
@@ -348,53 +880,32 @@ window.SARVEMOSAVAR_SEO = {
         "position": 20.6
       },
       {
-        "kw": "لیبل گچی",
+        "kw": "لیبل یووی",
         "clicks": 0,
-        "impressions": 44,
+        "impressions": 67,
         "ctr": 0.0,
-        "position": 30.23
+        "position": 58.9
       },
       {
         "kw": "چاپ uv dtf اصفهان",
         "clicks": 0,
-        "impressions": 31,
+        "impressions": 65,
         "ctr": 0.0,
-        "position": 42.0
-      },
-      {
-        "kw": "لیبل اموال",
-        "clicks": 0,
-        "impressions": 30,
-        "ctr": 0.0,
-        "position": 17.33
-      },
-      {
-        "kw": "لیبل برجسته uv dtf",
-        "clicks": 0,
-        "impressions": 30,
-        "ctr": 0.0,
-        "position": 23.33
-      },
-      {
-        "kw": "لیبل uvdtf",
-        "clicks": 0,
-        "impressions": 30,
-        "ctr": 0.0,
-        "position": 55.87
+        "position": 33.7
       },
       {
         "kw": "چاپ uvdtf",
         "clicks": 0,
-        "impressions": 29,
+        "impressions": 57,
         "ctr": 0.0,
-        "position": 43.9
+        "position": 46.5
       },
       {
-        "kw": "چاپ uv dtf",
+        "kw": "برچسب uv dtf",
         "clicks": 0,
-        "impressions": 29,
+        "impressions": 55,
         "ctr": 0.0,
-        "position": 53.07
+        "position": 31.4
       }
     ],
     "topPages": [
@@ -485,12 +996,108 @@ window.SARVEMOSAVAR_SEO = {
     ],
     "opportunities": [
       {
+        "kw": "لیبل uv dtf",
+        "clicks": 1,
+        "impressions": 128,
+        "ctr": 0.008,
+        "position": 17.6,
+        "note": "فرصت محتوا / CTR پایین"
+      },
+      {
         "kw": "لیبل dtf",
         "clicks": 0,
-        "impressions": 77,
+        "impressions": 110,
         "ctr": 0.0,
-        "position": 34.86,
-        "note": "CTR پایین"
+        "position": 34.0,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "چاپ uv dtf",
+        "clicks": 0,
+        "impressions": 91,
+        "ctr": 0.0,
+        "position": 54.8,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "uvdtf",
+        "clicks": 3,
+        "impressions": 88,
+        "ctr": 0.034,
+        "position": 8.8,
+        "note": "فرصت محتوا / CTR پایین"
+      },
+      {
+        "kw": "چاپ لیبل dtf",
+        "clicks": 0,
+        "impressions": 84,
+        "ctr": 0.0,
+        "position": 63.0,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "لیبل گچی",
+        "clicks": 0,
+        "impressions": 79,
+        "ctr": 0.0,
+        "position": 24.6,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "لیبل uvdtf",
+        "clicks": 0,
+        "impressions": 79,
+        "ctr": 0.0,
+        "position": 57.4,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "لیبل اموال",
+        "clicks": 1,
+        "impressions": 79,
+        "ctr": 0.013,
+        "position": 17.4,
+        "note": "فرصت محتوا / CTR پایین"
+      },
+      {
+        "kw": "چاپ dtf",
+        "clicks": 0,
+        "impressions": 78,
+        "ctr": 0.0,
+        "position": 42.6,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "لیبل یووی دی تی اف",
+        "clicks": 0,
+        "impressions": 75,
+        "ctr": 0.0,
+        "position": 60.1,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "برچسب اموال",
+        "clicks": 0,
+        "impressions": 74,
+        "ctr": 0.0,
+        "position": 19.2,
+        "note": "فرصت محتوا / CTR پایین"
+      },
+      {
+        "kw": "لیبل برجسته uv dtf",
+        "clicks": 0,
+        "impressions": 74,
+        "ctr": 0.0,
+        "position": 25.1,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "چاپ لیبل uv dtf",
+        "clicks": 0,
+        "impressions": 73,
+        "ctr": 0.0,
+        "position": 60.0,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
       },
       {
         "kw": "خرید لیبل ژله ای",
@@ -498,111 +1105,135 @@ window.SARVEMOSAVAR_SEO = {
         "impressions": 68,
         "ctr": 0.0,
         "position": 20.6,
-        "note": "CTR پایین"
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
       },
       {
-        "kw": "uvdtf",
-        "clicks": 3,
-        "impressions": 63,
-        "ctr": 0.047599999999999996,
-        "position": 9.49,
-        "note": "CTR پایین"
+        "kw": "لیبل یووی",
+        "clicks": 0,
+        "impressions": 67,
+        "ctr": 0.0,
+        "position": 58.9,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
       },
       {
-        "kw": "لیبل uv dtf",
+        "kw": "چاپ uv dtf اصفهان",
+        "clicks": 0,
+        "impressions": 65,
+        "ctr": 0.0,
+        "position": 33.7,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "چاپ uvdtf",
+        "clicks": 0,
+        "impressions": 57,
+        "ctr": 0.0,
+        "position": 46.5,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "برچسب uv dtf",
+        "clicks": 0,
+        "impressions": 55,
+        "ctr": 0.0,
+        "position": 31.4,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "لیبل یو وی دی تی اف",
+        "clicks": 0,
+        "impressions": 55,
+        "ctr": 0.0,
+        "position": 62.9,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "لیبل pvc",
+        "clicks": 0,
+        "impressions": 54,
+        "ctr": 0.0,
+        "position": 39.9,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "لیبل شفاف",
         "clicks": 1,
-        "impressions": 56,
-        "ctr": 0.0179,
-        "position": 17.55,
-        "note": "CTR پایین"
+        "impressions": 52,
+        "ctr": 0.019,
+        "position": 44.7,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
       },
       {
         "kw": "لیبل ژله ای",
         "clicks": 1,
         "impressions": 50,
         "ctr": 0.02,
-        "position": 24.66,
-        "note": "CTR پایین"
+        "position": 24.7,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
       },
       {
-        "kw": "لیبل گچی",
+        "kw": "چاپ uv dtf در اصفهان",
+        "clicks": 0,
+        "impressions": 47,
+        "ctr": 0.0,
+        "position": 45.0,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "برچسب uvdtf",
+        "clicks": 0,
+        "impressions": 47,
+        "ctr": 0.0,
+        "position": 73.9,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "چاپ uvdtf طلایی",
+        "clicks": 0,
+        "impressions": 46,
+        "ctr": 0.0,
+        "position": 47.6,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      },
+      {
+        "kw": "uv dtf",
+        "clicks": 0,
+        "impressions": 45,
+        "ctr": 0.0,
+        "position": 7.8,
+        "note": "فرصت محتوا / CTR پایین"
+      },
+      {
+        "kw": "چاپ uv dtf طلایی",
         "clicks": 0,
         "impressions": 44,
         "ctr": 0.0,
-        "position": 30.23,
-        "note": "CTR پایین"
+        "position": 25.4,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
       },
       {
-        "kw": "چاپ uv dtf اصفهان",
+        "kw": "چاپ dtf اصفهان",
         "clicks": 0,
-        "impressions": 31,
+        "impressions": 33,
         "ctr": 0.0,
-        "position": 42.0,
-        "note": "CTR پایین"
+        "position": 45.2,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
       },
       {
-        "kw": "لیبل اموال",
+        "kw": "لیبل شفاف شیشه ای",
         "clicks": 0,
-        "impressions": 30,
+        "impressions": 32,
         "ctr": 0.0,
-        "position": 17.33,
-        "note": "CTR پایین"
+        "position": 58.8,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
       },
       {
-        "kw": "لیبل برجسته uv dtf",
-        "clicks": 0,
-        "impressions": 30,
-        "ctr": 0.0,
-        "position": 23.33,
-        "note": "CTR پایین"
-      },
-      {
-        "kw": "لیبل uvdtf",
-        "clicks": 0,
-        "impressions": 30,
-        "ctr": 0.0,
-        "position": 55.87,
-        "note": "CTR پایین"
-      },
-      {
-        "kw": "چاپ uvdtf",
+        "kw": "چاپ لیبل اموال فوری",
         "clicks": 0,
         "impressions": 29,
         "ctr": 0.0,
-        "position": 43.9,
-        "note": "CTR پایین"
-      },
-      {
-        "kw": "چاپ uv dtf",
-        "clicks": 0,
-        "impressions": 29,
-        "ctr": 0.0,
-        "position": 53.07,
-        "note": "CTR پایین"
-      },
-      {
-        "kw": "چاپ لیبل dtf",
-        "clicks": 0,
-        "impressions": 29,
-        "ctr": 0.0,
-        "position": 54.66,
-        "note": "CTR پایین"
-      },
-      {
-        "kw": "چاپ لیبل uv dtf",
-        "clicks": 0,
-        "impressions": 28,
-        "ctr": 0.0,
-        "position": 68.21,
-        "note": "CTR پایین"
-      },
-      {
-        "kw": "لیبل یو وی دی تی اف",
-        "clicks": 0,
-        "impressions": 27,
-        "ctr": 0.0,
-        "position": 46.26,
-        "note": "CTR پایین"
+        "position": 53.0,
+        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
       }
     ],
     "insights": [
@@ -635,7 +1266,119 @@ window.SARVEMOSAVAR_SEO = {
         "ctr": 0.0,
         "position": 7.0
       }
-    ]
+    ],
+    "contentBriefs": [
+      {
+        "cluster": "UV-DTF / یووی دی‌تی‌اف",
+        "priority": "P0",
+        "content_type": "لندینگ خدمت + راهنما",
+        "angle": "تعریف، کاربرد لیبل برجسته/طلایی، چاپ اصفهان، قیمت، CTA فرم لیبل",
+        "seeds": [
+          "لیبل uv dtf",
+          "لیبل dtf",
+          "uvdtf",
+          "چاپ uv dtf",
+          "چاپ لیبل dtf",
+          "لیبل برجسته uv dtf",
+          "چاپ uv dtf اصفهان",
+          "چاپ uv dtf طلایی",
+          "قیمت چاپ uv dtf",
+          "لیبل uv dtf چیست"
+        ],
+        "matched_keywords": [
+          "لیبل uv dtf",
+          "لیبل dtf",
+          "uvdtf",
+          "چاپ uv dtf",
+          "چاپ لیبل dtf",
+          "لیبل برجسته uv dtf",
+          "چاپ uv dtf اصفهان",
+          "چاپ uv dtf طلایی",
+          "قیمت چاپ uv dtf",
+          "uv dtf"
+        ],
+        "impressions": 738,
+        "clicks": 4,
+        "status": "queued",
+        "brief": "تولید/تقویت «UV-DTF / یووی دی‌تی‌اف»: تعریف، کاربرد لیبل برجسته/طلایی، چاپ اصفهان، قیمت، CTA فرم لیبل · کیوردهای GSC: لیبل uv dtf, لیبل dtf, uvdtf, چاپ uv dtf, چاپ لیبل dtf, لیبل برجسته uv dtf"
+      },
+      {
+        "cluster": "لیبل ژله‌ای / شفاف / PVC",
+        "priority": "P0",
+        "content_type": "لندینگ محصول + مقایسه",
+        "angle": "ژله‌ای vs شفاف vs PVC شیشه‌ای · خرید · ضدآب · CTA",
+        "seeds": [
+          "لیبل ژله ای",
+          "خرید لیبل ژله ای",
+          "لیبل شفاف",
+          "لیبل شفاف شیشه ای",
+          "لیبل پی وی سی",
+          "لیبل pvc",
+          "چاپ لیبل ژله ای",
+          "لیبل شیشه ای"
+        ],
+        "matched_keywords": [
+          "لیبل ژله ای",
+          "خرید لیبل ژله ای",
+          "لیبل شفاف",
+          "لیبل شفاف شیشه ای",
+          "لیبل پی وی سی",
+          "لیبل pvc",
+          "چاپ لیبل ژله ای"
+        ],
+        "impressions": 298,
+        "clicks": 3,
+        "status": "queued",
+        "brief": "تولید/تقویت «لیبل ژله‌ای / شفاف / PVC»: ژله‌ای vs شفاف vs PVC شیشه‌ای · خرید · ضدآب · CTA · کیوردهای GSC: لیبل ژله ای, خرید لیبل ژله ای, لیبل شفاف, لیبل شفاف شیشه ای, لیبل پی وی سی, لیبل pvc"
+      },
+      {
+        "cluster": "لیبل اموال / بارکد / VOID",
+        "priority": "P1",
+        "content_type": "لندینگ B2B + راهنما",
+        "angle": "اموال اداری، بارکد، گچی خردشونده، VOID/وید، سفارش فوری",
+        "seeds": [
+          "لیبل اموال",
+          "برچسب اموال",
+          "لیبل گچی",
+          "لیبل void",
+          "برچسب وید",
+          "چاپ لیبل اموال فوری",
+          "لیبل گچی خرد شونده",
+          "سفارش برچسب اموال"
+        ],
+        "matched_keywords": [
+          "لیبل اموال",
+          "برچسب اموال",
+          "لیبل گچی",
+          "لیبل void",
+          "چاپ لیبل اموال فوری"
+        ],
+        "impressions": 269,
+        "clicks": 1,
+        "status": "queued",
+        "brief": "تولید/تقویت «لیبل اموال / بارکد / VOID»: اموال اداری، بارکد، گچی خردشونده، VOID/وید، سفارش فوری · کیوردهای GSC: لیبل اموال, برچسب اموال, لیبل گچی, لیبل void, چاپ لیبل اموال فوری"
+      },
+      {
+        "cluster": "چاپ دیجیتال اصفهان / بک‌لایت",
+        "priority": "P1",
+        "content_type": "لوکال + خدمت",
+        "angle": "چاپ دیجیتال اصفهان، بک‌لایت، کارت تشکر — تقویت لوکال غیربرند",
+        "seeds": [
+          "چاپ دیجیتال اصفهان",
+          "چاپ dtf اصفهان",
+          "چاپ بک لایت",
+          "کارت تشکر"
+        ],
+        "matched_keywords": [
+          "چاپ dtf اصفهان"
+        ],
+        "impressions": 33,
+        "clicks": 0,
+        "status": "queued",
+        "brief": "تولید/تقویت «چاپ دیجیتال اصفهان / بک‌لایت»: چاپ دیجیتال اصفهان، بک‌لایت، کارت تشکر — تقویت لوکال غیربرند · کیوردهای GSC: چاپ dtf اصفهان"
+      }
+    ],
+    "sourceNote": "Extracted live from GSC Performance Queries tab 2026-11-30"
   },
   "gscWow": {
     "exportedAt": "2026-11-16",

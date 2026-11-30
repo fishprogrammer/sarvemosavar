@@ -16,10 +16,10 @@ window.SARVEMOSAVAR_SEO = {
     "manager": "تیم SEO",
     "phase": 1,
     "phaseLabel": "فاز ۱ — ایندکس‌پذیری و اسکیما/لوکال",
-    "updatedAtFa": "2026/11/16",
-    "updatedAt": "2026-11-16T19:19:53+03:30",
+    "updatedAtFa": "2026/11/25",
+    "updatedAt": "2026-11-25T12:50:00+03:30",
     "agentsCount": 6,
-    "workplanNote": "Audit+GSC ۱۶/۱۱ · Indexed 45 · کلیک 145 · نمره 68",
+    "workplanNote": "GSC live ۲۵/۱۱ · Indexed 53 · کلیک 305 · پوز 27.3",
     "phone": "09905198600",
     "stack": "Next.js + CRM API"
   },
@@ -114,6 +114,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "GSC live 2026-11-25 — 305 کلیک · 2.98K نمایش · CTR 10.2% · pos 27.3 · Indexed 53 / Not 290 · 404&CNI Failed",
     "۴۰۴ coverage 2026-11-16 20:03 — 55 انجام‌شده / 2 باقی از 57",
     "CRM/301 live check 2026-11-16 19:56 — OK به‌جز بک‌لایت ۴۰۴",
     "Validate Fix check 2026-11-16 19:46 — ۴۰۴ PENDING ۵۷ · CNI PENDING ۱۰۹ · بک‌لایت هنوز ۴۰۴ زنده",
@@ -149,13 +150,13 @@ window.SARVEMOSAVAR_SEO = {
   },
   "auditHighlights": {
     "critical": [
-      "۲۹۱ Not indexed (CNI ۱۰۹ · Alternate ۷۰ · ۴۰۴ ۵۷)",
+      "۲۹۰ Not indexed (CNI ۱۰۶ Failed · Alternate ۶۱ · ۴۰۴ ۵۲ Failed)",
       "CTR نزدیک صفر روی لیبل dtf / خرید لیبل ژله‌ای / چاپ uv dtf اصفهان",
       "رتبه میانگین ~۲۵٫۱"
     ],
     "quickWins": [
-      "✅ ایندکس ۳۰→۴۵ · کلیک ۱۴۵ · WoW +۹۷٪",
-      "✅ Validate Fix ۴۰۴/CNI Started",
+      "✅ ایندکس ۴۵→۵۳ · کلیک ۳۰۵ · نمایش ۲٫۹۸K (GSC live ۲۵/۱۱)",
+      "⚠ Validate ۴۰۴/CNI = Failed — نیاز triage دوباره",
       "✅ PrintShop + title یکتا لایو",
       "⏭ Product schema + بهینه‌سازی فرصت‌های GSC"
     ]
@@ -271,23 +272,23 @@ window.SARVEMOSAVAR_SEO = {
     "scopeNote": "گزارش Search Console — کل دامنه sarvemosavar.ir",
     "pageUrl": "https://sarvemosavar.ir/",
     "page": "/",
-    "exportedAt": "2026-11-16",
-    "exportedAtFa": "2026/11/16",
+    "exportedAt": "2026-11-25",
+    "exportedAtFa": "2026/11/25",
     "dateFilter": "Last 3 months",
     "rangeLabel": "Last 3 months",
     "totals": {
-      "clicks": 145,
-      "impressions": 1547,
-      "ctr": "9.37%",
-      "position": 25.09,
-      "pages": 45,
+      "clicks": 305,
+      "impressions": 2980,
+      "ctr": "10.2%",
+      "position": 27.3,
+      "pages": 53,
       "queries": 84
     },
-    "clicks": 145,
-    "impressions": 1547,
-    "ctr": 0.0937,
-    "avgPosition": 25.09,
-    "queries": 84,
+    "clicks": 305,
+    "impressions": 2980,
+    "ctr": 0.102,
+    "avgPosition": 27.3,
+    "queries": 106,
     "pages": 45,
     "topQueries": [
       {

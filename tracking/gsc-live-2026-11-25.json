@@ -1,0 +1,80 @@
+{
+  "checked_at": "2026-11-25T12:50:00+03:30",
+  "source": "Google Search Console UI (live browser)",
+  "range": "Last 3 months · Web",
+  "property": "https://sarvemosavar.ir/",
+  "performance": {
+    "clicks": 305,
+    "impressions": 2980,
+    "impressions_label": "2.98K",
+    "ctr": 0.102,
+    "ctr_label": "10.2%",
+    "position": 27.3
+  },
+  "indexing": {
+    "indexed": 53,
+    "not_indexed": 290,
+    "reasons": {
+      "404": 52,
+      "crawled_not_indexed": 106,
+      "canonical_alternate": 61,
+      "redirect": 42,
+      "noindex": 25,
+      "discovered_not_indexed": 3,
+      "duplicate_canonical": 1
+    },
+    "validation_note": "404 Failed · CNI Failed (was Pending on 11/16)"
+  },
+  "top_queries": [
+    {
+      "kw": "سرو مصور",
+      "clicks": 140,
+      "impressions": 219
+    },
+    {
+      "kw": "چاپ سرو",
+      "clicks": 8,
+      "impressions": 8
+    },
+    {
+      "kw": "sarvemosavar",
+      "clicks": 6,
+      "impressions": 11
+    },
+    {
+      "kw": "uvdtf",
+      "clicks": 3,
+      "impressions": 82
+    },
+    {
+      "kw": "لیبل uv dtf",
+      "clicks": 1,
+      "impressions": 116
+    },
+    {
+      "kw": "لیبل ژله ای",
+      "clicks": 1,
+      "impressions": 50
+    },
+    {
+      "kw": "لیبل شفاف",
+      "clicks": 1,
+      "impressions": 43
+    },
+    {
+      "kw": "لیبل uv dtf چیست",
+      "clicks": 1,
+      "impressions": 12
+    },
+    {
+      "kw": "لیبل dtf",
+      "clicks": 0,
+      "impressions": 100
+    },
+    {
+      "kw": "چاپ uv dtf",
+      "clicks": 0,
+      "impressions": 82
+    }
+  ]
+}

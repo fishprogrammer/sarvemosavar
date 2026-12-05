@@ -1,0 +1,122 @@
+{
+  "checked_at": "2026-12-05T13:51:15+03:30",
+  "deploy": "front pushed by operator",
+  "method": "curl -sI --max-redirs 0",
+  "results": [
+    {
+      "from": "/product/بک-لایت/",
+      "to": "/shop",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/product/سولیت/",
+      "to": "/shop",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/product/فتو-گلاسه/",
+      "to": "/shop",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/product/ونیل-براق/",
+      "to": "/shop/products/glassory-pvc-label",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/سلام-دنیا/",
+      "to": "/",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/wp-login.php",
+      "to": "/login",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/blog/studio_sarv_ir",
+      "to": "/blog",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/blog/paper-label-guide/studio_sarv_ir",
+      "to": "/blog/paper-label-guide",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/product/لیبل-هلوگرام/",
+      "to": "/shop/products/hologram",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/product/لیبل-pvc-مات/",
+      "to": "/shop/products/white-pvc-label",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/product/لیبل-شبرنگ/",
+      "to": "/shop/products/echo-shabrang",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/product/ونیل-شفاف/",
+      "to": "/shop/products/glassory-pvc-label",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/product/لیبل-گچی/",
+      "to": "/shop/products/destructible-security-label",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/shop/products/lbl-pvcwhite",
+      "to": "/shop/products/white-pvc-label",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/shop/products/shabrang-label",
+      "to": "/shop/products/echo-shabrang",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/shop/products/pvc-lable",
+      "to": "/shop/products/glassory-pvc-label",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/shop/products/lbl-egg",
+      "to": "/shop/products/destructible-security-label",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/my-account/?action=register",
+      "to": "/login",
+      "status": 301,
+      "ok": true
+    },
+    {
+      "from": "/my-account/lost-password/",
+      "to": "/login",
+      "status": 301,
+      "ok": true
+    }
+  ],
+  "verdict": "All priority edge overrides return HTTP 301 as expected."
+}

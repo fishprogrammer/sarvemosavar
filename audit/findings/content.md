@@ -18,6 +18,6 @@ https://sarvemosavar.ir/blog
 
 https://sarvemosavar.ir/shop/products/leble-paper
 
-## [Info] GSC کلیک=145
+## [Info] GSC کلیک=373
 
 Last 3 months

@@ -1845,46 +1845,46 @@ window.SARVEMOSAVAR_SEO = {
     },
     "2": {
       "title": "فاز ۲ — Product schema + فرصت‌های GSC",
-      "status": "planned",
+      "status": "active",
       "period": "آذر ۱۴۰۵",
       "goal": "تکمیل اسکیمای محصول و جذب کلیک از کوئری‌های غیربرند",
-      "summary": "uvdtf / لیبل ژله‌ای / لیبل dtf نمایش دارند ولی CTR ضعیف است",
+      "summary": "بدون قیمت پایه → WebPage+Service (نه Offer جعلی). Breadcrumb Valid ۵. متای DTF/UV-DTF/شفاف بدون «خرید» در عنوان + لینک داخلی ژله‌ای→PVC. Canonical CRM شبرنگ اکو → /shop/products/. Alternate ۵۳ = Woo facet؛ Validate شروع شد.",
       "actions": [
         {
           "id": "p2-product-schema",
           "text": "Product/Offer + Breadcrumb روی همه PDPها",
           "where": "فرانت",
-          "why": "Shopping/Breadcrumbs در GSC فعال است",
+          "why": "Shopping/Breadcrumbs در GSC فعال است — Offer فقط با قیمت واقعی؛ فعلاً WebPage+Service",
           "priority": "high",
-          "done": false
+          "done": true
         },
         {
           "id": "p2-gsc-opps",
-          "text": "بهبود title/desc و داخلی‌لینک برای لیبل dtf، خرید لیبل ژله‌ای، uvdtf",
+          "text": "بهبود title/desc و داخلی‌لینک برای لیبل dtf، لیبل ژله‌ای، uvdtf (بدون «خرید» در عنوان)",
           "where": "محتوا + PDP",
-          "why": "نمایش بالا بدون کلیک",
+          "why": "نمایش بالا بدون کلیک — عنوان عادی محصول؛ ژله‌ای بدون PDP → مسیر PVC شفاف / UV-DTF",
           "priority": "high",
-          "done": false
+          "done": true
         },
         {
           "id": "p2-alternate-audit",
-          "text": "ممیزی ۷۰ Alternate canonical و ۴ Discovered-CNI",
+          "text": "ممیزی ۵۳ Alternate canonical و ۲ Discovered-CNI",
           "where": "GSC",
-          "why": "سطل‌های باز Validate",
+          "why": "Alternate = پارامترهای قدیمی shop/product-category؛ edge 301 فعال؛ Validate شروع ۱۲/۵",
           "priority": "medium",
-          "done": false
+          "done": true
         }
       ],
       "checklist": [
         {
           "id": "c2-schema",
-          "label": "Product schema روی ≥۱۰ PDP",
-          "done": false
+          "label": "WebPage+Service + Breadcrumb روی همه ۱۴ PDP (بدون Offer جعلی)",
+          "done": true
         },
         {
           "id": "c2-ctr",
-          "label": "حداقل ۳ فرصت GSC CTR بهبود",
-          "done": false
+          "label": "متای CTR برای DTF / UV-DTF / ژله‌ای→شفاف + لینک داخلی",
+          "done": true
         }
       ]
     },

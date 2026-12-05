@@ -1,13 +1,12 @@
 # FULL AUDIT REPORT — https://sarvemosavar.ir/
 
-**Date:** 2026-11-16  
-**Health score:** 60/100  
+**Date:** 2026-11-30  
+**Health score:** 66/100  
 **Business type:** E-commerce print & label studio — digital print / design (Isfahan)
 
 ## Top findings
 
 - LCP خانه ضعیف (~6s در کنسول)
-- خانه بدون H1
 - meta description خانه را تأیید کنید
 - Organization.description اشتباه/پنل
 - LocalBusiness + telephone در schema
@@ -16,11 +15,11 @@
 
 - technical: 67
 - content: 75
-- page: 37
+- page: 52
 - schema: 60
-- local: 58
+- local: 72
 
 ## GSC baseline
 
-- Export: 2026-11-16 (Last 3 months)
-- Clicks: 145 · Impressions: 1547 · CTR: 0.0937 · Pos: 25.09
+- Export: 2026-11-30 (Last 3 months)
+- Clicks: 373 · Impressions: 3683 · CTR: 0.1013 · Pos: 27.02

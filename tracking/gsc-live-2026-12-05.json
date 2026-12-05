@@ -1,0 +1,66 @@
+{
+  "checked_at": "2026-12-05T13:29:22+03:30",
+  "source": "Google Search Console UI (live browser)",
+  "range": "Last 3 months · Web",
+  "property": "https://sarvemosavar.ir/",
+  "pages_url": "https://fishprogrammer.github.io/sarvemosavar/",
+  "performance_note": "Queries snapshot not re-exported today — indexing focus",
+  "indexing": {
+    "indexed": 48,
+    "not_indexed": 305,
+    "last_update": "2026-11-30",
+    "reasons": {
+      "404": 54,
+      "crawled_not_indexed": 107,
+      "redirect": 61,
+      "canonical_alternate": 53,
+      "noindex": 25,
+      "duplicate_no_user_canonical": 3,
+      "discovered_not_indexed": 2
+    },
+    "validation": {
+      "404": "Failed",
+      "crawled_not_indexed": "Failed",
+      "redirect": "Not started",
+      "canonical_alternate": "Not started",
+      "noindex": "Not started"
+    }
+  },
+  "live_404_still_broken": [
+    "https://sarvemosavar.ir/سلام-دنیا/",
+    "https://sarvemosavar.ir/product/بک-لایت/",
+    "https://sarvemosavar.ir/product/سولیت/",
+    "https://sarvemosavar.ir/product/فتو-گلاسه/",
+    "https://sarvemosavar.ir/product/ونیل-براق/",
+    "https://sarvemosavar.ir/blog/paper-label-guide/studio_sarv_ir",
+    "https://sarvemosavar.ir/wp-login.php",
+    "https://sarvemosavar.ir/my-account/?action=register",
+    "https://sarvemosavar.ir/my-account/lost-password/"
+  ],
+  "soft_404_dead_pdp_targets": [
+    "/shop/products/lbl-pvcwhite → /shop/products/white-pvc-label",
+    "/shop/products/shabrang-label → /shop/products/echo-shabrang",
+    "/shop/products/pvc-lable → /shop/products/glassory-pvc-label",
+    "/shop/products/lbl-egg → /shop/products/destructible-security-label",
+    "/product/لیبل-هلوگرام/ → /shop/products/hologram (was /shop)"
+  ],
+  "noindex_notes": {
+    "correct": [
+      "/login",
+      "/cart",
+      "/checkout"
+    ],
+    "fixed_now_indexable": [
+      "/contact",
+      "/about→/about-us",
+      "/blog"
+    ],
+    "needs_redirect": [
+      "/blog/studio_sarv_ir (soft 200 پست پیدا نشد)",
+      "/wp-login.php",
+      "/my-account/* legacy",
+      "/product/*/feed/"
+    ]
+  },
+  "fix": "Indexed 48 / Not 305. Validate ۴۰۴ و CNI = Failed. اکثر ۴۰۴های قدیمی الان ۳۰۱ هستند؛ باقی‌مانده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا + هدف‌های مردهٔ PDP (lbl-pvcwhite…). noindex عمومی تماس/بلاگ/درباره الان index,follow است."
+}

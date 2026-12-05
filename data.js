@@ -16,12 +16,13 @@ window.SARVEMOSAVAR_SEO = {
     "manager": "تیم SEO",
     "phase": 1,
     "phaseLabel": "فاز ۱ — ایندکس‌پذیری و اسکیما/لوکال",
-    "updatedAtFa": "2026/11/30",
-    "updatedAt": "2026-11-30T23:29:52+03:30",
+    "updatedAtFa": "2026/12/05",
+    "updatedAt": "2026-12-05T13:29:22+03:30",
     "agentsCount": 6,
-    "workplanNote": "GSC live ۳۰/۱۱ · 373 کلیک · 3.68K نمایش · CTR 10.1% · پوز 27.0 · 119 کوئری",
+    "workplanNote": "GSC live ۰۵/۱۲ · Indexed 48 / Not 305 · 404=54 (Validate Failed) · noindex=25 · Pages: https://fishprogrammer.github.io/sarvemosavar/",
     "phone": "09905198600",
-    "stack": "Next.js + CRM API"
+    "stack": "Next.js + CRM API",
+    "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
   },
   "score": {
     "overall": 66,
@@ -114,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "GSC live 2026-12-05 — Indexed 48 / Not 305 · 404:54 Failed · CNI:107 Failed · noindex:25 · باقی ۴۰۴ زنده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا · edge overrides در proxy.ts آماده دیپلوی",
     "Content briefs از GSC Excel ۳۰/۱۱ بازسازی شد · ۴ خوشه صف تولید محتوا",
     "Audit sync 2026-11-30 23:29 — 17 files",
     "GSC Queries live 2026-11-30 — 373 کلیک · 3680 نمایش · 46 فرصت محتوا · خوشه‌ها: UV-DTF / ژله‌ای-شفاف / اموال-VOID / چاپ اصفهان",
@@ -604,6 +606,73 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "workplan": [
+    {
+      "id": "2026-12-05-gsc-404-noindex",
+      "date": "2026-12-05",
+      "dateFa": "۱۴۰۴/۰۹/۱۴",
+      "title": "پاکسازی ۴۰۴ زنده + noindex + دیپلوی edge",
+      "status": "active",
+      "tasks": [
+        {
+          "text": "دیپلوی edge overrides در proxy.ts (۴۰۴های باقی + retarget PDPهای مرده + هولوگرام)",
+          "area": "فرانت Next",
+          "agent": "seo-technical",
+          "priority": "critical",
+          "canAuto": false,
+          "done": false,
+          "status": "active",
+          "lastCheck": "2026-12-05T13:29:22+03:30",
+          "note": "فایل محلی آماده — agent حق push فرانت ندارد؛ اپراتور دیپلوی کند"
+        },
+        {
+          "text": "Sync همان قوانین در SEO Studio/CRM تا hit_count و UI هم‌تراز edge شود",
+          "area": "SEO Studio",
+          "agent": "seo-technical",
+          "priority": "high",
+          "canAuto": false,
+          "done": false,
+          "status": "pending",
+          "note": "نیاز به لاگین استودیو (OTP)"
+        },
+        {
+          "text": "Validate Fix دوباره برای Not found (404) بعد از دیپلوی",
+          "area": "GSC Pages",
+          "agent": "seo-google",
+          "priority": "high",
+          "canAuto": false,
+          "done": false,
+          "status": "pending"
+        },
+        {
+          "text": "بررسی سطل noindex: تأیید login/cart صحیح؛ ریدایرکت feed و wp-login",
+          "area": "GSC Indexing",
+          "agent": "seo-technical",
+          "priority": "high",
+          "canAuto": true,
+          "done": false,
+          "status": "active",
+          "note": "contact/about/blog الان indexable — GSC هنوز ۲۵ Excluded دارد (عمدتاً feed/auth)"
+        },
+        {
+          "text": "کار روی CNI ۱۰۷: تقویت داخلی‌لینک و محتوای PDP/بلاگ ایندکس‌شده",
+          "area": "محتوا",
+          "agent": "seo-content",
+          "priority": "high",
+          "canAuto": true,
+          "done": false,
+          "status": "pending"
+        },
+        {
+          "text": "بهبود CTR فرصت‌ها: لیبل dtf، خرید لیبل ژله‌ای، uvdtf",
+          "area": "محتوا/title",
+          "agent": "seo-content",
+          "priority": "medium",
+          "canAuto": true,
+          "done": false,
+          "status": "pending"
+        }
+      ]
+    },
     {
       "id": "p0-export-404",
       "text": "اکسپورت کامل ۵۵ URL از GSC Not found (404)",
@@ -2863,78 +2932,96 @@ window.SARVEMOSAVAR_SEO = {
     ]
   },
   "gscValidateFix": {
-    "checkedAt": "2026-11-16T19:46:22+03:30",
-    "checkedAtFa": "2026/11/16 19:46",
-    "gscLastUpdate": "2026-11-13",
-    "indexed": 45,
-    "notIndexed": 291,
+    "checkedAt": "2026-12-05T13:29:22+03:30",
+    "checkedAtFa": "2026/12/05 13:29",
+    "gscLastUpdate": "2026-11-30",
+    "indexed": 48,
+    "notIndexed": 305,
     "items": [
       {
         "reason": "Not found (404)",
-        "affected": 57,
-        "validation": "Started",
+        "affected": 54,
+        "validation": "Failed",
         "started": "2026-11-14",
-        "pending": 57,
-        "failed": 0,
+        "pending": 0,
+        "failed": 54,
         "passed": 0,
-        "note": "Affected هنوز ۵۷ · PENDING ۵۷ · FAILED ۰. نمونه زنده: /product/بک-لایت/ هنوز ۴۰۴ واقعی."
+        "note": "نمونه زنده هنوز ۴۰۴: بک‌لایت، سولیت، فتوگلاسه، ونیل‌براق، سلام‌دنیا، wp-login"
       },
       {
         "reason": "Crawled - currently not indexed",
-        "affected": 109,
-        "validation": "Started",
+        "affected": 107,
+        "validation": "Failed",
         "started": "2026-11-15",
-        "pending": 109,
-        "failed": 0,
+        "pending": 0,
+        "failed": 107,
         "passed": 0,
-        "note": "PENDING ۱۰۹ · FAILED ۰. نمونه‌ها: بلاگ واقعی + facet قدیمی."
+        "note": "نیاز به سیگنال کیفیت/لینک داخلی پس از پاکسازی ۴۰۴"
+      },
+      {
+        "reason": "Excluded by ‘noindex’ tag",
+        "affected": 25,
+        "validation": "Not started",
+        "note": "login/cart صحیح؛ contact/blog/about الان indexable؛ feed و auth قدیمی را ریدایرکت کن"
       }
     ],
     "blockers": [
-      "/product/بک-لایت/ هنوز HTTP 404 (PDP لایو: /shop/products/بک-لایت) — در redirect map نیست",
-      "/product/لیبل-ژله‌ای/ → /shop در حالی که PDP /shop/products/لیبل-ژله‌ای الان ۲۰۰ می‌دهد",
-      "Affected تا recrawl بعدی Google پایین نمی‌آید؛ Last update هنوز ۱۳/۱۱"
+      "https://sarvemosavar.ir/سلام-دنیا/",
+      "https://sarvemosavar.ir/product/بک-لایت/",
+      "https://sarvemosavar.ir/product/سولیت/",
+      "https://sarvemosavar.ir/product/فتو-گلاسه/",
+      "https://sarvemosavar.ir/product/ونیل-براق/",
+      "https://sarvemosavar.ir/blog/paper-label-guide/studio_sarv_ir"
     ],
-    "verdict": "Validate Fix برای ۴۰۴ و CNI هنوز Started/PENDING است و Affected پایین نیامده. برای ۴۰۴ یک URL شکستهٔ زنده (بک‌لایت) باید فیکس شود وگرنه احتمال Failed بالا می‌رود."
+    "verdict": "Indexed 48 / Not 305. Validate ۴۰۴ و CNI = Failed. اکثر ۴۰۴های قدیمی الان ۳۰۱ هستند؛ باقی‌مانده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا + هدف‌های مردهٔ PDP (lbl-pvcwhite…). noindex عمومی تماس/بلاگ/درباره الان index,follow است."
   },
   "coverage": {
-    "exportedAt": "2026-11-16T20:03:15+03:30",
-    "exportedAtFa": "2026/11/16 20:03",
+    "exportedAt": "2026-12-05T13:29:22+03:30",
+    "exportedAtFa": "2026/12/05 13:29",
     "scopeNote": "لیست کامل ۴۰۴های GSC · چک زنده 2026/11/16 20:03 · 55 فیکس‌شده / 2 باقی از 57",
     "latest": {
-      "date": "2026-11-13",
-      "indexed": 45,
-      "notIndexed": 291
+      "date": "2026-11-30",
+      "indexed": 48,
+      "notIndexed": 305
     },
     "totals": {
-      "critical404": 2,
-      "critical404Total": 57,
+      "critical404": 9,
+      "critical404Total": 54,
       "critical404Fixed": 55,
-      "noindex": 27,
-      "crawledNotIndexed": 109,
-      "discoveredNotIndexed": 4
+      "noindex": 25,
+      "crawledNotIndexed": 107,
+      "discoveredNotIndexed": 2,
+      "redirect": 61,
+      "canonicalAlternate": 53
     },
     "issues": [
       {
         "reason": "Not found (404)",
         "reasonFa": "یافت نشد (۴۰۴)",
-        "pages": 57,
+        "pages": 54,
         "severity": "critical",
-        "note": "GSC Affected ۵۷ · لیست داشبورد 57 · فیکس زنده 55 · باقی 2"
+        "note": "Validate Failed · باقی زنده + soft-404 هدف‌های مرده"
       },
       {
         "reason": "Crawled - currently not indexed",
         "reasonFa": "خزش‌شده، ایندکس‌نشده",
-        "pages": 109,
+        "pages": 107,
         "severity": "high",
-        "note": "Validate Started · PENDING ۱۰۹"
+        "note": "Validate Failed"
       },
       {
-        "reason": "Alternate page with proper canonical tag",
-        "reasonFa": "صفحه جایگزین با canonical درست",
-        "pages": 70,
+        "reason": "Excluded by ‘noindex’ tag",
+        "reasonFa": "حذف با تگ noindex",
+        "pages": 25,
         "severity": "medium",
-        "note": "Not Started"
+        "note": "عمدتاً auth/cart/feed؛ صفحات عمومی درست شدند"
+      },
+      {
+        "reason": "Page with redirect",
+        "reasonFa": "صفحه با ریدایرکت",
+        "pages": 61,
+        "severity": "low",
+        "note": "طبیعی پس از مهاجرت — پایش"
       }
     ],
     "insights": [
@@ -4321,5 +4408,93 @@ window.SARVEMOSAVAR_SEO = {
         "remaining": 2
       }
     }
+  },
+  "employerSnapshot": {
+    "checkedAt": "2026-12-05T13:29:22+03:30",
+    "checkedAtFa": "2026/12/05 13:29",
+    "indexed": 48,
+    "notIndexed": 305,
+    "pagesUrl": "https://fishprogrammer.github.io/sarvemosavar/",
+    "verdict": "Indexed 48 / Not 305. Validate ۴۰۴ و CNI = Failed. اکثر ۴۰۴های قدیمی الان ۳۰۱ هستند؛ باقی‌مانده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا + هدف‌های مردهٔ PDP (lbl-pvcwhite…). noindex عمومی تماس/بلاگ/درباره الان index,follow است.",
+    "tasks": [
+      {
+        "text": "دیپلوی edge overrides در proxy.ts (۴۰۴های باقی + retarget PDPهای مرده + هولوگرام)",
+        "area": "فرانت Next",
+        "agent": "seo-technical",
+        "priority": "critical",
+        "canAuto": false,
+        "done": false,
+        "status": "active",
+        "lastCheck": "2026-12-05T13:29:22+03:30",
+        "note": "فایل محلی آماده — agent حق push فرانت ندارد؛ اپراتور دیپلوی کند"
+      },
+      {
+        "text": "Sync همان قوانین در SEO Studio/CRM تا hit_count و UI هم‌تراز edge شود",
+        "area": "SEO Studio",
+        "agent": "seo-technical",
+        "priority": "high",
+        "canAuto": false,
+        "done": false,
+        "status": "pending",
+        "note": "نیاز به لاگین استودیو (OTP)"
+      },
+      {
+        "text": "Validate Fix دوباره برای Not found (404) بعد از دیپلوی",
+        "area": "GSC Pages",
+        "agent": "seo-google",
+        "priority": "high",
+        "canAuto": false,
+        "done": false,
+        "status": "pending"
+      },
+      {
+        "text": "بررسی سطل noindex: تأیید login/cart صحیح؛ ریدایرکت feed و wp-login",
+        "area": "GSC Indexing",
+        "agent": "seo-technical",
+        "priority": "high",
+        "canAuto": true,
+        "done": false,
+        "status": "active",
+        "note": "contact/about/blog الان indexable — GSC هنوز ۲۵ Excluded دارد (عمدتاً feed/auth)"
+      },
+      {
+        "text": "کار روی CNI ۱۰۷: تقویت داخلی‌لینک و محتوای PDP/بلاگ ایندکس‌شده",
+        "area": "محتوا",
+        "agent": "seo-content",
+        "priority": "high",
+        "canAuto": true,
+        "done": false,
+        "status": "pending"
+      },
+      {
+        "text": "بهبود CTR فرصت‌ها: لیبل dtf، خرید لیبل ژله‌ای، uvdtf",
+        "area": "محتوا/title",
+        "agent": "seo-content",
+        "priority": "medium",
+        "canAuto": true,
+        "done": false,
+        "status": "pending"
+      }
+    ],
+    "blockers": [
+      "https://sarvemosavar.ir/سلام-دنیا/",
+      "https://sarvemosavar.ir/product/بک-لایت/",
+      "https://sarvemosavar.ir/product/سولیت/",
+      "https://sarvemosavar.ir/product/فتو-گلاسه/",
+      "https://sarvemosavar.ir/product/ونیل-براق/",
+      "https://sarvemosavar.ir/blog/paper-label-guide/studio_sarv_ir",
+      "https://sarvemosavar.ir/wp-login.php",
+      "https://sarvemosavar.ir/my-account/?action=register",
+      "https://sarvemosavar.ir/my-account/lost-password/",
+      "/shop/products/lbl-pvcwhite → /shop/products/white-pvc-label",
+      "/shop/products/shabrang-label → /shop/products/echo-shabrang",
+      "/shop/products/pvc-lable → /shop/products/glassory-pvc-label",
+      "/shop/products/lbl-egg → /shop/products/destructible-security-label",
+      "/product/لیبل-هلوگرام/ → /shop/products/hologram (was /shop)"
+    ],
+    "risks": [
+      "Validate Fix ۴۰۴/CNI = Failed تا وقتی URLهای زنده ۴۰۴/ soft-404 باقی‌اند",
+      "داشبورد صحیح: https://fishprogrammer.github.io/sarvemosavar/ (نه sarvemosavar-seo-dashboard)"
+    ]
   }
 };

@@ -17,9 +17,9 @@ window.SARVEMOSAVAR_SEO = {
     "phase": 1,
     "phaseLabel": "فاز ۱ — ایندکس‌پذیری و اسکیما/لوکال",
     "updatedAtFa": "2026/12/05",
-    "updatedAt": "2026-12-05T13:51:15+03:30",
+    "updatedAt": "2026-12-05T13:55:15+03:30",
     "agentsCount": 6,
-    "workplanNote": "GSC ۰۵/۱۲ · Indexed 48 / Not 305 · edge redirects VERIFIED live 301 (19 URL) · next: Validate Fix ۴۰۴ + Studio sync",
+    "workplanNote": "GSC ۰۵/۱۲ · edge 301 verified · Validate Fix ۴۰۴ STARTED (Pending 54) · 4 product 404 still need redeploy (فلکس/کتد/لیبل-dtf/اموال)",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "Validate Fix ۴۰۴ restarted 2026/12/05 13:55 — Pending 54 · Failed 0 · examples already 301 live",
     "Edge deploy verified 2026/12/05 13:51 — 19 priority 404/soft-404 URLs now 301 (بک‌لایت/سولیت/هولوگرام/هدف‌های مرده PDP/wp-login/blog junk)",
     "GSC live 2026-12-05 — Indexed 48 / Not 305 · 404:54 Failed · CNI:107 Failed · noindex:25 · باقی ۴۰۴ زنده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا · edge overrides در proxy.ts آماده دیپلوی",
     "Content briefs از GSC Excel ۳۰/۱۱ بازسازی شد · ۴ خوشه صف تولید محتوا",
@@ -1364,6 +1365,13 @@ window.SARVEMOSAVAR_SEO = {
   },
   "urgentActions": [
     {
+      "id": "u-2026-12-05-redeploy4",
+      "priority": "critical",
+      "agent": "seo-technical",
+      "text": "۰b) Redeploy فرانت: فلکس/کتد/لیبل-dtf/لیبل-اموال → ۳۰۱ (در proxy.ts محلی آماده‌ست)",
+      "done": false
+    },
+    {
       "id": "u-2026-12-05-edge",
       "priority": "critical",
       "agent": "seo-technical",
@@ -1374,8 +1382,8 @@ window.SARVEMOSAVAR_SEO = {
       "id": "u-2026-12-05-validate",
       "priority": "critical",
       "agent": "seo-google",
-      "text": "۱) Validate Fix سطل Not found (404) در GSC",
-      "done": false
+      "text": "۱) ✅ Validate Fix ۴۰۴ دوباره Start شد — Pending 54",
+      "done": true
     },
     {
       "id": "u-2026-12-05-studio",
@@ -2737,11 +2745,11 @@ window.SARVEMOSAVAR_SEO = {
     "liveRemaining": 2
   },
   "seoSummary": {
-    "status": "فاز ۱ · ۴۰۴ edge لایو · Validate بعدی",
-    "checkedAt": "2026-12-05T13:51:15+03:30",
-    "checkedAtFa": "2026/12/05 13:51",
+    "status": "فاز ۱ · Validate Fix ۴۰۴ شروع شد",
+    "checkedAt": "2026-12-05T13:55:15+03:30",
+    "checkedAtFa": "2026/12/05 13:55",
     "source": "live HEAD after front deploy 2026-12-05",
-    "verdict": "Edge overrides لایو تأیید شد (19 URL → 301). باقی‌ماندهٔ بحرانی GSC: Validate Fix برای سطل ۴۰۴ (Failed ۵۴) و کار روی CNI ۱۰۷. contact/about/blog indexable؛ login/cart عمداً noindex.",
+    "verdict": "Edge overrides لایو ۳۰۱. Validate Fix سطل ۴۰۴ دوباره Start شد (Pending 54). هنوز ۴ محصول قدیمی بدون override لایو: فلکس، کتد، لیبل-dtf، لیبل-اموال — در proxy محلی اضافه‌شده، نیاز redeploy فرانت.",
     "healthScore": 66,
     "gscExport": "ui-2026-12-05",
     "range": "Last 3 months (ایندکس تا ۳۰/۱۱)",
@@ -2927,8 +2935,8 @@ window.SARVEMOSAVAR_SEO = {
         "canAuto": false,
         "done": false,
         "status": "active",
-        "lastCheck": "2026-12-05T13:51:15+03:30",
-        "note": "Affected هنوز ۵۴ Failed تاریخی است تا recrawl"
+        "lastCheck": "2026-12-05T13:55:15+03:30",
+        "note": "Started again · Pending 54 · Failed 0"
       },
       {
         "text": "Sync قوانین در SEO Studio/CRM هم‌تراز edge",
@@ -2970,8 +2978,8 @@ window.SARVEMOSAVAR_SEO = {
     ]
   },
   "gscValidateFix": {
-    "checkedAt": "2026-12-05T13:51:15+03:30",
-    "checkedAtFa": "2026/12/05 13:51",
+    "checkedAt": "2026-12-05T13:55:15+03:30",
+    "checkedAtFa": "2026/12/05 13:55",
     "gscLastUpdate": "2026-11-30",
     "indexed": 48,
     "notIndexed": 305,
@@ -3004,9 +3012,12 @@ window.SARVEMOSAVAR_SEO = {
       }
     ],
     "blockers": [],
-    "verdict": "زنده: اولویت ۴۰۴ها ۳۰۱ شدند. Validate Fix را دوباره در GSC بزن؛ Affected بعد از recrawl پایین می‌آید.",
+    "verdict": "Validate Fix ۴۰۴ دوباره شروع شد بعد از edge deploy.",
     "liveEdgeVerified": true,
-    "liveEdgeCount": 19
+    "liveEdgeCount": 19,
+    "validation": "Started",
+    "pending": 54,
+    "failed": 0
   },
   "coverage": {
     "exportedAt": "2026-12-05T13:29:22+03:30",

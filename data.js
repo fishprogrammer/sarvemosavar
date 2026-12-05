@@ -14,12 +14,12 @@ window.SARVEMOSAVAR_SEO = {
     "monthsLabel": "۴ ماه (۲۰ آبان تا ۲۰ اسفند ۱۴۰۵)",
     "keywordsTotal": 46,
     "manager": "تیم SEO",
-    "phase": 1,
-    "phaseLabel": "فاز ۱ — ایندکس‌پذیری و اسکیما/لوکال",
+    "phase": 2,
+    "phaseLabel": "فاز ۲ — Product schema + فرصت‌های GSC",
     "updatedAtFa": "2026/12/05",
-    "updatedAt": "2026-12-05T14:05:46+03:30",
+    "updatedAt": "2026-12-05T14:30:00+03:30",
     "agentsCount": 6,
-    "workplanNote": "Studio CRM sync ۰۵/۱۲ · +22 redirect create · +13 retarget · فلکس/کتد/dtf/اموال/هولوگرام لایو ۳۰۱ · Validate Fix Pending 54",
+    "workplanNote": "فاز۲: WebPage+Service (بدون Offer جعلی) · متای DTF/UV-DTF/شفاف بدون «خرید» · canonical شبرنگ اکو /shop/products/ · Validate Alternate/404 شروع شد",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
@@ -61,8 +61,8 @@ window.SARVEMOSAVAR_SEO = {
     ]
   },
   "phase": {
-    "current": 1,
-    "label": "فاز ۱ — ایندکس‌پذیری و اسکیما/لوکال"
+    "current": 2,
+    "label": "فاز ۲ — Product schema + فرصت‌های GSC"
   },
   "timeline": [
     {
@@ -76,7 +76,7 @@ window.SARVEMOSAVAR_SEO = {
     {
       "phase": 1,
       "label": "ایندکس‌پذیری + اسکیما/لوکال",
-      "status": "active",
+      "status": "done",
       "months": "آبان–آذر",
       "spanLabel": "هفته ۳–۶",
       "dateRange": "اواخر آبان – آذر ۱۴۰۵"
@@ -84,7 +84,7 @@ window.SARVEMOSAVAR_SEO = {
     {
       "phase": 2,
       "label": "Product schema + فرصت GSC",
-      "status": "planned",
+      "status": "active",
       "months": "آذر",
       "spanLabel": "ماه ۲",
       "dateRange": "آذر ۱۴۰۵"
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "فاز ۲ آپدیت 2026/12/05 14:30 — متای DTF/UV-DTF بدون «خرید» · WebPage+Service+Breadcrumb · canonical echo-shabrang → /shop/products/ · داشبورد Pages همگام",
     "SEO Studio sync 2026/12/05 14:05: 22 create + 13 update (هولوگرام→hologram, dead PDP retargets, بک‌لایت/فلکس/کتد/…)",
     "Validate Fix ۴۰۴ restarted 2026/12/05 13:55 — Pending 54 · Failed 0 · examples already 301 live",
     "Edge deploy verified 2026/12/05 13:51 — 19 priority 404/soft-404 URLs now 301 (بک‌لایت/سولیت/هولوگرام/هدف‌های مرده PDP/wp-login/blog junk)",
@@ -1366,6 +1367,13 @@ window.SARVEMOSAVAR_SEO = {
   },
   "urgentActions": [
     {
+      "id": "u-2026-12-05-p2-meta",
+      "priority": "high",
+      "agent": "seo-onpage",
+      "text": "۳) ✅ متای DTF/UV-DTF/شفاف بدون «خرید» + canonical شبرنگ اکو /shop/products/ — لایو OK",
+      "done": true
+    },
+    {
       "id": "u-2026-12-05-redeploy4",
       "priority": "critical",
       "agent": "seo-technical",
@@ -1780,9 +1788,10 @@ window.SARVEMOSAVAR_SEO = {
     },
     "1": {
       "title": "فاز ۱ — ایندکس‌پذیری و اسکیما/لوکال",
-      "status": "active",
+      "status": "done",
       "period": "اواخر آبان تا آذر ۱۴۰۵",
       "goal": "رشد ایندکس، بستن CNI/Alternate، تقویت لوکال و اسکیما",
+      "summary": "لینک داخلی CNI، title یکتا، LocalBusiness لایو. Product schema و فرصت‌های CTR به فاز ۲ منتقل و انجام شد.",
       "actions": [
         {
           "id": "p1-cni-internal-links",
@@ -1810,19 +1819,19 @@ window.SARVEMOSAVAR_SEO = {
         },
         {
           "id": "p1-product-schema",
-          "text": "تکمیل Product/Offer روی همه PDPها + breadcrumb schema",
+          "text": "تکمیل Product/Offer روی همه PDPها + breadcrumb schema → فاز ۲",
           "where": "صفحات محصول",
           "why": "Shopping/Breadcrumbs در GSC فعال است",
           "priority": "medium",
-          "done": false
+          "done": true
         },
         {
           "id": "p1-gsc-opps",
-          "text": "کار روی فرصت‌های GSC: uvdtf، لیبل ژله‌ای، لیبل شفاف، …",
+          "text": "فرصت‌های GSC: uvdtf / ژله‌ای / شفاف → فاز ۲ (بدون «خرید» در عنوان)",
           "where": "محتوا/PDP",
           "why": "۱۲۰ کلیک / رتبه میانگین ۲۴٫۶۷",
           "priority": "medium",
-          "done": false
+          "done": true
         }
       ],
       "checklist": [

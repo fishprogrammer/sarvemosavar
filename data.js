@@ -17,9 +17,9 @@ window.SARVEMOSAVAR_SEO = {
     "phase": 2,
     "phaseLabel": "فاز ۲ — Product schema + فرصت‌های GSC",
     "updatedAtFa": "2026/12/05",
-    "updatedAt": "2026-12-05T14:30:00+03:30",
+    "updatedAt": "2026-12-05T14:55:00+03:30",
     "agentsCount": 6,
-    "workplanNote": "فاز۲: WebPage+Service (بدون Offer جعلی) · متای DTF/UV-DTF/شفاف بدون «خرید» · canonical شبرنگ اکو /shop/products/ · Validate Alternate/404 شروع شد",
+    "workplanNote": "Validate ۴۰۴ Pending۵۴ · feed→۳۰۱ · CTR بدون خرید لایو · CNI هاب SSR آماده دیپلوی فرانت",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "اولویت‌ها 2026/12/05 14:55 — Validate ۴۰۴ Started/Pending۵۴ · feed→۳۰۱ · noindex auth درست · CTR عنوان بدون خرید · CNI هاب SSR محلی (نیاز دیپلوی فرانت) · عنوان بخش «کارهای اولویت‌دار» بدون (پیش ببریم)",
     "فاز ۲ آپدیت 2026/12/05 14:30 — متای DTF/UV-DTF بدون «خرید» · WebPage+Service+Breadcrumb · canonical echo-shabrang → /shop/products/ · داشبورد Pages همگام",
     "SEO Studio sync 2026/12/05 14:05: 22 create + 13 update (هولوگرام→hologram, dead PDP retargets, بک‌لایت/فلکس/کتد/…)",
     "Validate Fix ۴۰۴ restarted 2026/12/05 13:55 — Pending 54 · Failed 0 · examples already 301 live",
@@ -634,9 +635,9 @@ window.SARVEMOSAVAR_SEO = {
           "agent": "seo-technical",
           "priority": "high",
           "canAuto": false,
-          "done": false,
-          "status": "pending",
-          "note": "نیاز به لاگین استودیو (OTP)"
+          "done": true,
+          "status": "done",
+          "note": "Studio sync انجام شد"
         },
         {
           "text": "Validate Fix دوباره برای Not found (404) بعد از دیپلوی",
@@ -644,8 +645,9 @@ window.SARVEMOSAVAR_SEO = {
           "agent": "seo-google",
           "priority": "high",
           "canAuto": false,
-          "done": false,
-          "status": "pending"
+          "done": true,
+          "status": "done",
+          "note": "Started ۱۲/۵ · Pending ۵۴ · Failed ۰"
         },
         {
           "text": "بررسی سطل noindex: تأیید login/cart صحیح؛ ریدایرکت feed و wp-login",
@@ -653,9 +655,9 @@ window.SARVEMOSAVAR_SEO = {
           "agent": "seo-technical",
           "priority": "high",
           "canAuto": true,
-          "done": false,
-          "status": "active",
-          "note": "contact/about/blog الان indexable — GSC هنوز ۲۵ Excluded دارد (عمدتاً feed/auth)"
+          "done": true,
+          "status": "done",
+          "note": "feed→۳۰۱ · login/cart noindex تأیید ۱۴:۵۵"
         },
         {
           "text": "کار روی CNI ۱۰۷: تقویت داخلی‌لینک و محتوای PDP/بلاگ ایندکس‌شده",
@@ -664,7 +666,8 @@ window.SARVEMOSAVAR_SEO = {
           "priority": "high",
           "canAuto": true,
           "done": false,
-          "status": "pending"
+          "status": "active",
+          "note": "هاب SSR محلی آماده — دیپلوی فرانت"
         },
         {
           "text": "بهبود CTR فرصت‌ها: لیبل dtf، لیبل ژله‌ای، uvdtf",
@@ -672,8 +675,9 @@ window.SARVEMOSAVAR_SEO = {
           "agent": "seo-content",
           "priority": "medium",
           "canAuto": true,
-          "done": false,
-          "status": "pending"
+          "done": true,
+          "status": "done",
+          "note": "عنوان بدون «خرید» لایو"
         }
       ]
     },
@@ -2755,11 +2759,11 @@ window.SARVEMOSAVAR_SEO = {
     "liveRemaining": 2
   },
   "seoSummary": {
-    "status": "فاز ۱ · Studio+edge sync · Validate در جریان",
-    "checkedAt": "2026-12-05T14:05:46+03:30",
-    "checkedAtFa": "2026/12/05 14:05",
-    "source": "live HEAD after front deploy 2026-12-05",
-    "verdict": "SEO Studio CRM با edge هم‌تراز شد (۲۲ ایجاد / ۱۳ آپدیت). فلکس، کتد، لیبل-dtf، لیبل-اموال، هولوگرام و هدف‌های مرده لایو ۳۰۱. Validate Fix ۴۰۴ Pending 54.",
+    "status": "فاز ۲ · Validate ۴۰۴ Pending · CNI هاب لینک آماده دیپلوی",
+    "checkedAt": "2026-12-05T14:55:00+03:30",
+    "checkedAtFa": "2026/12/05 14:55",
+    "source": "GSC UI + live HEAD 2026-12-05",
+    "verdict": "Validate Fix ۴۰۴: Started ۱۲/۵ · Pending ۵۴ · Failed ۰. feed/wp-login → ۳۰۱. login/cart عمداً noindex. متای DTF/UV-DTF/شفاف بدون «خرید». هاب لینک CNI در فرانت محلی آماده — نیاز دیپلوی اپراتور.",
     "healthScore": 66,
     "gscExport": "ui-2026-12-05",
     "range": "Last 3 months (ایندکس تا ۳۰/۱۱)",
@@ -2782,12 +2786,6 @@ window.SARVEMOSAVAR_SEO = {
         "notIndexed": 305,
         "reasons": [
           {
-            "reason": "Not found (404)",
-            "pages": 54,
-            "validation": "Failed",
-            "source": "Website"
-          },
-          {
             "reason": "Crawled - currently not indexed",
             "pages": 107,
             "validation": "Failed",
@@ -2796,12 +2794,6 @@ window.SARVEMOSAVAR_SEO = {
           {
             "reason": "Page with redirect",
             "pages": 61,
-            "validation": "Not Started",
-            "source": "Website"
-          },
-          {
-            "reason": "Alternate page with proper canonical tag",
-            "pages": 53,
             "validation": "Not Started",
             "source": "Website"
           },
@@ -2822,6 +2814,20 @@ window.SARVEMOSAVAR_SEO = {
             "pages": 2,
             "validation": "Not Started",
             "source": "Google systems"
+          },
+          {
+            "reason": "Not found (404)",
+            "pages": 54,
+            "validation": "Started",
+            "source": "Website",
+            "pending": 54,
+            "failed": 0
+          },
+          {
+            "reason": "Alternate page with proper canonical tag",
+            "pages": 53,
+            "validation": "Started",
+            "source": "Website"
           }
         ]
       },
@@ -2913,17 +2919,16 @@ window.SARVEMOSAVAR_SEO = {
       ]
     },
     "strengths": [
-      "CRM Studio sync: create+retarget امروز",
-      "فلکس/کتد/لیبل-dtf/اموال ۳۰۱ لایو",
-      "هولوگرام → /shop/products/hologram",
-      "Validate Fix ۴۰۴ Started 12/5",
+      "Validate Fix ۴۰۴ Started ۱۲/۵ · Pending ۵۴ · Failed ۰",
+      "feed / blog/feed / wp-login → ۳۰۱ لایو",
+      "متای DTF/UV-DTF/شفاف بدون «خرید» لایو",
+      "CRM Studio sync + edge ۳۰۱",
       "Indexed 48"
     ],
     "risks": [
-      "GSC ۴۰۴ Validate هنوز Failed ۵۴ تا recrawl",
-      "CNI ۱۰۷ Failed — کیفیت/لینک داخلی",
-      "noindex ۲۵ (عمدتاً auth/cart/feed تاریخی)",
-      "Studio/CRM هنوز با edge overrides sync نیست (اختیاری)"
+      "CNI ۱۰۷ Failed — هاب لینک SSR محلی؛ نیاز دیپلوی فرانت",
+      "سطل ۴۰۴ تا recrawl گوگل Pending می‌ماند",
+      "noindex ۲۵: auth/cart درست؛ feed تاریخی تا recrawl کم می‌شود"
     ],
     "tasks": [
       {
@@ -2943,10 +2948,10 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-google",
         "priority": "critical",
         "canAuto": false,
-        "done": false,
-        "status": "active",
-        "lastCheck": "2026-12-05T13:55:15+03:30",
-        "note": "Started again · Pending 54 · Failed 0"
+        "done": true,
+        "status": "done",
+        "lastCheck": "2026-12-05T14:55:00+03:30",
+        "note": "Validation started ۱۲/۵ · PENDING ۵۴ · FAILED ۰ — نمونه URLها لایو ۳۰۱"
       },
       {
         "text": "Sync قوانین در SEO Studio/CRM هم‌تراز edge",
@@ -2965,8 +2970,10 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-technical",
         "priority": "medium",
         "canAuto": true,
-        "done": false,
-        "status": "active"
+        "done": true,
+        "status": "done",
+        "lastCheck": "2026-12-05T14:55:00+03:30",
+        "note": "feed/blog/feed/comments/feed/category-feed/wp-login → ۳۰۱ · login/cart/checkout = noindex,nofollow"
       },
       {
         "text": "CNI ۱۰۷: داخلی‌لینک و کیفیت PDP/بلاگ",
@@ -2975,7 +2982,9 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "high",
         "canAuto": true,
         "done": false,
-        "status": "pending"
+        "status": "active",
+        "lastCheck": "2026-12-05T14:55:00+03:30",
+        "note": "هاب SSR خانه/فروشگاه/بلاگ + RelatedLinks گسترش‌یافته محلی آماده — اپراتور فرانت را دیپلوی کند"
       },
       {
         "text": "CTR فرصت‌ها: لیبل dtf، لیبل ژله‌ای، uvdtf",
@@ -2983,14 +2992,16 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-content",
         "priority": "medium",
         "canAuto": true,
-        "done": false,
-        "status": "pending"
+        "done": true,
+        "status": "done",
+        "lastCheck": "2026-12-05T14:55:00+03:30",
+        "note": "عنوان لایو بدون «خرید» · ژله‌ای→PVC شفاف · لینک داخلی PDP آماده دیپلوی"
       }
     ]
   },
   "gscValidateFix": {
-    "checkedAt": "2026-12-05T13:55:15+03:30",
-    "checkedAtFa": "2026/12/05 13:55",
+    "checkedAt": "2026-12-05T14:55:00+03:30",
+    "checkedAtFa": "2026/12/05 14:55",
     "gscLastUpdate": "2026-11-30",
     "indexed": 48,
     "notIndexed": 305,
@@ -4465,12 +4476,12 @@ window.SARVEMOSAVAR_SEO = {
     }
   },
   "employerSnapshot": {
-    "checkedAt": "2026-12-05T13:51:15+03:30",
-    "checkedAtFa": "2026/12/05 13:51",
+    "checkedAt": "2026-12-05T14:55:00+03:30",
+    "checkedAtFa": "2026/12/05 14:55",
     "indexed": 48,
     "notIndexed": 305,
     "pagesUrl": "https://fishprogrammer.github.io/sarvemosavar/",
-    "verdict": "Edge overrides لایو تأیید شد (19 URL → 301). باقی‌ماندهٔ بحرانی GSC: Validate Fix برای سطل ۴۰۴ (Failed ۵۴) و کار روی CNI ۱۰۷. contact/about/blog indexable؛ login/cart عمداً noindex.",
+    "verdict": "Validate Fix ۴۰۴ در جریان (Pending ۵۴). feed→۳۰۱ · login/cart noindex. متای CTR بدون «خرید». باز: دیپلوی فرانت برای هاب لینک CNI.",
     "tasks": [
       {
         "text": "دیپلوی edge overrides در proxy.ts",
@@ -4489,10 +4500,10 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-google",
         "priority": "critical",
         "canAuto": false,
-        "done": false,
-        "status": "active",
-        "lastCheck": "2026-12-05T13:51:15+03:30",
-        "note": "Affected هنوز ۵۴ Failed تاریخی است تا recrawl"
+        "done": true,
+        "status": "done",
+        "lastCheck": "2026-12-05T14:55:00+03:30",
+        "note": "Started ۱۲/۵ · PENDING ۵۴ · FAILED ۰"
       },
       {
         "text": "Sync قوانین در SEO Studio/CRM هم‌تراز edge",
@@ -4500,9 +4511,9 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-technical",
         "priority": "high",
         "canAuto": false,
-        "done": false,
-        "status": "pending",
-        "note": "نیاز OTP — edge الان بدون CRM هم کار می‌کند"
+        "done": true,
+        "status": "done",
+        "note": "Studio sync انجام شد"
       },
       {
         "text": "سطل noindex ۲۵: پایش؛ feedها با ۳۰۱ خارج می‌شوند",
@@ -4510,8 +4521,10 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-technical",
         "priority": "medium",
         "canAuto": true,
-        "done": false,
-        "status": "active"
+        "done": true,
+        "status": "done",
+        "lastCheck": "2026-12-05T14:55:00+03:30",
+        "note": "feed ۳۰۱ · auth noindex درست"
       },
       {
         "text": "CNI ۱۰۷: داخلی‌لینک و کیفیت PDP/بلاگ",
@@ -4520,7 +4533,8 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "high",
         "canAuto": true,
         "done": false,
-        "status": "pending"
+        "status": "active",
+        "note": "نیاز دیپلوی فرانت برای هاب SSR"
       },
       {
         "text": "CTR فرصت‌ها: لیبل dtf، لیبل ژله‌ای، uvdtf",
@@ -4528,17 +4542,18 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-content",
         "priority": "medium",
         "canAuto": true,
-        "done": false,
-        "status": "pending"
+        "done": true,
+        "status": "done",
+        "note": "عنوان بدون «خرید» لایو"
       }
     ],
     "blockers": [
-      "GSC Validate Fix ۴۰۴ هنوز Failed تا Google recrawl کند",
-      "CNI ۱۰۷"
+      "دیپلوی فرانت برای هاب لینک CNI (خانه/فروشگاه/بلاگ)",
+      "انتظار recrawl گوگل برای بسته شدن Validate ۴۰۴"
     ],
     "risks": [
-      "Validate Fix ۴۰۴/CNI = Failed تا وقتی URLهای زنده ۴۰۴/ soft-404 باقی‌اند",
-      "داشبورد صحیح: https://fishprogrammer.github.io/sarvemosavar/ (نه sarvemosavar-seo-dashboard)"
+      "CNI ۱۰۷ تا وقتی لینک SSR در هاب‌ها لایو نشود کند پیش می‌رود",
+      "داشبورد صحیح: https://fishprogrammer.github.io/sarvemosavar/"
     ]
   }
 };

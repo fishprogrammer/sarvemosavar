@@ -667,7 +667,7 @@ window.SARVEMOSAVAR_SEO = {
           "status": "pending"
         },
         {
-          "text": "بهبود CTR فرصت‌ها: لیبل dtf، خرید لیبل ژله‌ای، uvdtf",
+          "text": "بهبود CTR فرصت‌ها: لیبل dtf، لیبل ژله‌ای، uvdtf",
           "area": "محتوا/title",
           "agent": "seo-content",
           "priority": "medium",
@@ -2978,7 +2978,7 @@ window.SARVEMOSAVAR_SEO = {
         "status": "pending"
       },
       {
-        "text": "CTR فرصت‌ها: لیبل dtf، خرید لیبل ژله‌ای، uvdtf",
+        "text": "CTR فرصت‌ها: لیبل dtf، لیبل ژله‌ای، uvdtf",
         "area": "محتوا/title",
         "agent": "seo-content",
         "priority": "medium",
@@ -4523,7 +4523,7 @@ window.SARVEMOSAVAR_SEO = {
         "status": "pending"
       },
       {
-        "text": "CTR فرصت‌ها: لیبل dtf، خرید لیبل ژله‌ای، uvdtf",
+        "text": "CTR فرصت‌ها: لیبل dtf، لیبل ژله‌ای، uvdtf",
         "area": "محتوا/title",
         "agent": "seo-content",
         "priority": "medium",

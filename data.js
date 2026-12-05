@@ -1363,6 +1363,27 @@ window.SARVEMOSAVAR_SEO = {
   },
   "urgentActions": [
     {
+      "id": "u-2026-12-05-edge",
+      "priority": "critical",
+      "agent": "seo-technical",
+      "text": "۰) دیپلوی proxy.ts edge overrides — ۴۰۴های باقی + retarget PDP مرده + هولوگرام",
+      "done": false
+    },
+    {
+      "id": "u-2026-12-05-studio",
+      "priority": "high",
+      "agent": "seo-technical",
+      "text": "۱) Sync همان قوانین در SEO Studio/CRM بعد از لاگین OTP",
+      "done": false
+    },
+    {
+      "id": "u-2026-12-05-validate",
+      "priority": "high",
+      "agent": "seo-google",
+      "text": "۲) Validate Fix ۴۰۴ بعد از دیپلوی + پایش noindex ۲۵",
+      "done": false
+    },
+    {
       "id": "u0-edge-redirects",
       "text": "۰) Edge proxy وصل شد (commit 2e94a38) + GSC Validate Fix برای ۵۵×404 شروع شد ۱۱/۱۴ — بعد از دیپلوی Coolify با curl -I تأیید ۳۰۱",
       "agent": "seo-technical",
@@ -2715,14 +2736,14 @@ window.SARVEMOSAVAR_SEO = {
     "liveRemaining": 2
   },
   "seoSummary": {
-    "status": "فاز ۱ · ایندکس در حال رشد",
-    "checkedAt": "2026-11-16T19:19:53+03:30",
-    "checkedAtFa": "2026/11/16 19:19",
-    "source": "GSC xlsx 2026-11-16 + live Pages indexing + full audit",
-    "verdict": "ایندکس از ۳۰ به ۴۵ صفحه رسید و کلیک ۳ماه ۱۴۵ شد (WoW کلیک ۷روز +۹۷٪). فاز ۰ مهاجرت/۴۰۴/خانه انجام شده. هنوز ۲۹۱ Not indexed داریم (CNI ۱۰۹ + Alternate ۷۰ + ۴۰۴ ۵۷). اولویت: تکمیل Product schema، گرفتن CTR از فرصت‌های uvdtf/لیبل ژله‌ای، و پیگیری Validate Fix.",
-    "healthScore": 68,
-    "gscExport": "xlsx-2026-11-16",
-    "range": "Last 3 months (تا ۱۴/۱۱)",
+    "status": "فاز ۱ · پاکسازی ۴۰۴/noindex",
+    "checkedAt": "2026-12-05T13:30:42+03:30",
+    "checkedAtFa": "2026/12/05 13:30",
+    "source": "GSC UI live 2026-12-05 + live HEAD checks + sitemap catalog",
+    "verdict": "Indexed 48 / Not 305. Validate ۴۰۴ و CNI = Failed. اکثر ۴۰۴ قدیمی ۳۰۱ شده؛ باقی زنده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا + soft-404 هدف‌های مرده. contact/about/blog الان indexable. edge overrides در proxy.ts آماده دیپلوی.",
+    "healthScore": 66,
+    "gscExport": "ui-2026-12-05",
+    "range": "Last 3 months (ایندکس تا ۳۰/۱۱)",
     "gsc": {
       "clicks": 145,
       "impressions": 1547,
@@ -2737,44 +2758,50 @@ window.SARVEMOSAVAR_SEO = {
         "note": "نسبت به ۱۵/۱۱ لایو: کلیک ۱۳۲→۱۴۵ · نمایش ۱۳۳۰→۱۵۴۷ · ایندکس ۳۰→۴۵ · CTR ۹٫۹٪→۹٫۳۷٪"
       },
       "indexing": {
-        "lastUpdateGsc": "2026-11-13",
-        "indexed": 45,
-        "notIndexed": 291,
+        "lastUpdateGsc": "2026-11-30",
+        "indexed": 48,
+        "notIndexed": 305,
         "reasons": [
           {
+            "reason": "Not found (404)",
+            "pages": 54,
+            "validation": "Failed",
+            "source": "Website"
+          },
+          {
+            "reason": "Crawled - currently not indexed",
+            "pages": 107,
+            "validation": "Failed",
+            "source": "Google systems"
+          },
+          {
+            "reason": "Page with redirect",
+            "pages": 61,
+            "validation": "Not Started",
+            "source": "Website"
+          },
+          {
             "reason": "Alternate page with proper canonical tag",
-            "pages": 70,
+            "pages": 53,
             "validation": "Not Started",
             "source": "Website"
           },
           {
             "reason": "Excluded by noindex tag",
-            "pages": 27,
+            "pages": 25,
             "validation": "Not Started",
             "source": "Website"
           },
           {
-            "reason": "Page with redirect",
-            "pages": 24,
+            "reason": "Duplicate without user-selected canonical",
+            "pages": 3,
             "validation": "Not Started",
             "source": "Website"
           },
           {
             "reason": "Discovered - currently not indexed",
-            "pages": 4,
+            "pages": 2,
             "validation": "Not Started",
-            "source": "Google systems"
-          },
-          {
-            "reason": "Not found (404)",
-            "pages": 57,
-            "validation": "Started",
-            "source": "Website"
-          },
-          {
-            "reason": "Crawled - currently not indexed",
-            "pages": 109,
-            "validation": "Started",
             "source": "Google systems"
           }
         ]
@@ -2867,44 +2894,62 @@ window.SARVEMOSAVAR_SEO = {
       ]
     },
     "strengths": [
-      "ایندکس ۳۰→۴۵ صفحه (آپدیت GSC ۱۳/۱۱)",
-      "کلیک ۳ماه ۱۴۵ · WoW ۷روز کلیک +۹۷٪ و نمایش +۱۶۹٪",
-      "sitemap Success ۲۷ URL",
-      "Validate Fix برای ۴۰۴ و CNI Started",
-      "PrintShop + title یکتا صفحات کلیدی لایو",
-      "برند «سرو مصور» CTR ~۷۲٪"
+      "ایندکس ۴۸ صفحه (GSC ۳۰/۱۱)",
+      "اکثر ۴۰۴های مهاجرتی لایو ۳۰۱ هستند",
+      "contact / about / blog الان index,follow",
+      "sitemap Success · کاتالوگ ۱۴ PDP",
+      "داشبورد Pages: fishprogrammer.github.io/sarvemosavar/"
     ],
     "risks": [
-      "۲۹۱ Not indexed — CNI ۱۰۹ + Alternate ۷۰ + ۴۰۴ ۵۷",
-      "CTR ضعیف روی فرصت‌های غیربرند (لیبل dtf، خرید لیبل ژله‌ای، …)",
-      "رتبه میانگین ~۲۵٫۱ — فاصله تا صفحه ۱",
-      "LCP خانه با بنر موقتی هنوز بالاست",
-      "نمره ممیزی خودکار صفحه هنوز ۳۷ (باید با meta لایو هم‌تراز شود)"
+      "Not indexed 305 — ۴۰۴ ۵۴ Failed + CNI ۱۰۷ Failed + noindex ۲۵",
+      "۴۰۴ زنده: بک‌لایت، سولیت، فتوگلاسه، ونیل‌براق، سلام‌دنیا، wp-login",
+      "هدف‌های مرده PDP: lbl-pvcwhite / shabrang-label / pvc-lable / lbl-egg",
+      "هولوگرام هنوز ۳۰۱→/shop به‌جای /shop/products/hologram",
+      "دیپلوی فرانت لازم است (agent push ندارد)"
     ],
     "tasks": [
       {
-        "text": "پیگیری Validate Fix CNI/۴۰۴ تا Affected پایین بیاید",
+        "text": "دیپلوی edge overrides در proxy.ts (۴۰۴های باقی + retarget PDPهای مرده + هولوگرام)",
+        "area": "فرانت Next",
+        "agent": "seo-technical",
+        "priority": "critical",
+        "canAuto": false,
+        "done": false,
+        "status": "active",
+        "lastCheck": "2026-12-05T13:30:42+03:30",
+        "note": "محلی آماده — اپراتور دیپلوی کند"
+      },
+      {
+        "text": "Sync قوانین در SEO Studio/CRM (OTP) هم‌تراز edge",
+        "area": "SEO Studio",
+        "agent": "seo-technical",
+        "priority": "high",
+        "canAuto": false,
+        "done": false,
+        "status": "pending"
+      },
+      {
+        "text": "Validate Fix دوباره برای Not found (404) بعد از دیپلوی",
         "area": "GSC Pages",
         "agent": "seo-google",
         "priority": "high",
         "canAuto": false,
         "done": false,
-        "status": "active",
-        "lastCheck": "2026-11-16T19:46:22+03:30",
-        "note": "۴۰۴: PENDING ۵۷ · CNI: PENDING ۱۰۹ · Affected پایین نیامده · بک‌لایت هنوز ۴۰۴"
-      },
-      {
-        "text": "Product/Offer + Breadcrumb روی همه PDPها",
-        "area": "فرانت",
-        "agent": "seo-schema",
-        "priority": "high",
-        "canAuto": true,
-        "done": false,
         "status": "pending"
       },
       {
-        "text": "بهبود CTR فرصت‌ها: لیبل dtf، خرید لیبل ژله‌ای، uvdtf، چاپ uv dtf اصفهان",
-        "area": "محتوا/title",
+        "text": "سطل noindex ۲۵: feed/wp-login ریدایرکت؛ login/cart درست بماند",
+        "area": "GSC Indexing",
+        "agent": "seo-technical",
+        "priority": "high",
+        "canAuto": true,
+        "done": false,
+        "status": "active",
+        "note": "contact/about/blog الان indexable"
+      },
+      {
+        "text": "CNI ۱۰۷: داخلی‌لینک و کیفیت PDP/بلاگ",
+        "area": "محتوا",
         "agent": "seo-content",
         "priority": "high",
         "canAuto": true,
@@ -2912,18 +2957,9 @@ window.SARVEMOSAVAR_SEO = {
         "status": "pending"
       },
       {
-        "text": "بررسی سطل Alternate canonical (۷۰) و Discovered CNI (۴)",
-        "area": "GSC Indexing",
-        "agent": "seo-technical",
-        "priority": "medium",
-        "canAuto": false,
-        "done": false,
-        "status": "pending"
-      },
-      {
-        "text": "LCP خانه بعد از بنر دائمی",
-        "area": "Performance",
-        "agent": "seo-performance",
+        "text": "CTR فرصت‌ها: لیبل dtf، خرید لیبل ژله‌ای، uvdtf",
+        "area": "محتوا/title",
+        "agent": "seo-content",
         "priority": "medium",
         "canAuto": true,
         "done": false,

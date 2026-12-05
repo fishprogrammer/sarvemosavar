@@ -17,9 +17,9 @@ window.SARVEMOSAVAR_SEO = {
     "phase": 1,
     "phaseLabel": "فاز ۱ — ایندکس‌پذیری و اسکیما/لوکال",
     "updatedAtFa": "2026/12/05",
-    "updatedAt": "2026-12-05T13:55:15+03:30",
+    "updatedAt": "2026-12-05T14:05:46+03:30",
     "agentsCount": 6,
-    "workplanNote": "GSC ۰۵/۱۲ · edge 301 verified · Validate Fix ۴۰۴ STARTED (Pending 54) · 4 product 404 still need redeploy (فلکس/کتد/لیبل-dtf/اموال)",
+    "workplanNote": "Studio CRM sync ۰۵/۱۲ · +22 redirect create · +13 retarget · فلکس/کتد/dtf/اموال/هولوگرام لایو ۳۰۱ · Validate Fix Pending 54",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "SEO Studio sync 2026/12/05 14:05: 22 create + 13 update (هولوگرام→hologram, dead PDP retargets, بک‌لایت/فلکس/کتد/…)",
     "Validate Fix ۴۰۴ restarted 2026/12/05 13:55 — Pending 54 · Failed 0 · examples already 301 live",
     "Edge deploy verified 2026/12/05 13:51 — 19 priority 404/soft-404 URLs now 301 (بک‌لایت/سولیت/هولوگرام/هدف‌های مرده PDP/wp-login/blog junk)",
     "GSC live 2026-12-05 — Indexed 48 / Not 305 · 404:54 Failed · CNI:107 Failed · noindex:25 · باقی ۴۰۴ زنده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا · edge overrides در proxy.ts آماده دیپلوی",
@@ -1368,8 +1369,8 @@ window.SARVEMOSAVAR_SEO = {
       "id": "u-2026-12-05-redeploy4",
       "priority": "critical",
       "agent": "seo-technical",
-      "text": "۰b) Redeploy فرانت: فلکس/کتد/لیبل-dtf/لیبل-اموال → ۳۰۱ (در proxy.ts محلی آماده‌ست)",
-      "done": false
+      "text": "۰b) ✅ فلکس/کتد/لیبل-dtf/اموال ۳۰۱ لایو (CRM+edge)",
+      "done": true
     },
     {
       "id": "u-2026-12-05-edge",
@@ -1389,8 +1390,8 @@ window.SARVEMOSAVAR_SEO = {
       "id": "u-2026-12-05-studio",
       "priority": "high",
       "agent": "seo-technical",
-      "text": "۲) Sync SEO Studio/CRM با edge map (OTP)",
-      "done": false
+      "text": "۲) ✅ Sync SEO Studio/CRM با edge map",
+      "done": true
     },
     {
       "id": "u0-edge-redirects",
@@ -2745,11 +2746,11 @@ window.SARVEMOSAVAR_SEO = {
     "liveRemaining": 2
   },
   "seoSummary": {
-    "status": "فاز ۱ · Validate Fix ۴۰۴ شروع شد",
-    "checkedAt": "2026-12-05T13:55:15+03:30",
-    "checkedAtFa": "2026/12/05 13:55",
+    "status": "فاز ۱ · Studio+edge sync · Validate در جریان",
+    "checkedAt": "2026-12-05T14:05:46+03:30",
+    "checkedAtFa": "2026/12/05 14:05",
     "source": "live HEAD after front deploy 2026-12-05",
-    "verdict": "Edge overrides لایو ۳۰۱. Validate Fix سطل ۴۰۴ دوباره Start شد (Pending 54). هنوز ۴ محصول قدیمی بدون override لایو: فلکس، کتد، لیبل-dtf، لیبل-اموال — در proxy محلی اضافه‌شده، نیاز redeploy فرانت.",
+    "verdict": "SEO Studio CRM با edge هم‌تراز شد (۲۲ ایجاد / ۱۳ آپدیت). فلکس، کتد، لیبل-dtf، لیبل-اموال، هولوگرام و هدف‌های مرده لایو ۳۰۱. Validate Fix ۴۰۴ Pending 54.",
     "healthScore": 66,
     "gscExport": "ui-2026-12-05",
     "range": "Last 3 months (ایندکس تا ۳۰/۱۱)",
@@ -2903,10 +2904,10 @@ window.SARVEMOSAVAR_SEO = {
       ]
     },
     "strengths": [
-      "Edge ۴۰۴/soft-404 فیکس لایو (19×301 تأیید شد)",
+      "CRM Studio sync: create+retarget امروز",
+      "فلکس/کتد/لیبل-dtf/اموال ۳۰۱ لایو",
       "هولوگرام → /shop/products/hologram",
-      "هدف‌های مرده PDP به slugهای sitemap ریتارگت شدند",
-      "contact / about / blog index,follow",
+      "Validate Fix ۴۰۴ Started 12/5",
       "Indexed 48"
     ],
     "risks": [
@@ -2944,9 +2945,10 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-technical",
         "priority": "high",
         "canAuto": false,
-        "done": false,
-        "status": "pending",
-        "note": "نیاز OTP — edge الان بدون CRM هم کار می‌کند"
+        "done": true,
+        "status": "done",
+        "note": "CRM synced via Studio session",
+        "lastCheck": "2026-12-05T14:05:46+03:30"
       },
       {
         "text": "سطل noindex ۲۵: پایش؛ feedها با ۳۰۱ خارج می‌شوند",

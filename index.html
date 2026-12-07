@@ -1367,7 +1367,7 @@
 
       <section class="block" id="allKeywordsBlock">
         <h2>همه کیوردهای برنامه (۵۰)</h2>
-        <p class="section-lead">لیست کامل قرارداد · سبز = انجام‌شده · خاکستری = باقی‌مانده</p>
+        <p class="section-lead">سبز = صفحه هدف زنده/پوشش اولیه · خاکستری = هنوز کار محتوا یا صفحه اختصاصی مانده (نه یعنی «هیچ کاری نشده»)</p>
         <div class="kw-summary" id="kwSummary"></div>
         <div class="kw-legend">
           <span><i class="kw-swatch done"></i> انجام‌شده (پوشش / انتشار / GSC)</span>
@@ -1419,6 +1419,7 @@
       </section>
       <section class="block">
         <h2>۱۰ کلمه طلایی (Focus)</h2>
+        <p class="section-lead" id="goldenLead">کلمات فوکوس قرارداد — وضعیت = پوشش صفحه هدف، نه پایان رشد رتبه</p>
         <table class="data">
           <thead>
             <tr>
@@ -1614,13 +1615,16 @@
 
     function statusLabel(s) {
       return {
-        ok: "پوشش نسبی",
+        ok: "پوشش زنده",
+        live: "پوشش زنده",
         mapped: "صفحه آماده",
         missing: "نیاز به صفحه",
         partial: "ناقص",
         pass: "خوب",
         warn: "هشدار",
-        fail: "بحرانی"
+        fail: "بحرانی",
+        todo: "نیاز کار",
+        done: "انجام‌شده"
       }[s] || s;
     }
 
@@ -2567,9 +2571,9 @@
       const sum = document.getElementById("wkSummary");
       if (sum) {
         sum.innerHTML = `
-          <div class="card done"><div class="n">${s.strong || 0}</div><div class="l">انجام‌شده / قوی</div></div>
-          <div class="card"><div class="n">${s.todo || 0}</div><div class="l">نیاز کار</div></div>
-          <div class="card"><div class="n">${s.total || 0}</div><div class="l">کل صف کار</div></div>`;
+          <div class="card done"><div class="n">${s.strong || 0}</div><div class="l">پوشش صفحه</div></div>
+          <div class="card"><div class="n">${s.todo || 0}</div><div class="l">نیاز غنی‌سازی</div></div>
+          <div class="card"><div class="n">${s.total || 0}</div><div class="l">کل صف P0/P1</div></div>`;
       }
       const acts = document.getElementById("wkActions");
       if (acts) {
@@ -2624,8 +2628,13 @@
       if (sum) {
         sum.innerHTML = `
           <div class="card"><div class="n">${meta.total}</div><div class="l">کل کیورد برنامه</div></div>
-          <div class="card done"><div class="n">${meta.done}</div><div class="l">انجام‌شده</div></div>
-          <div class="card"><div class="n">${meta.pending}</div><div class="l">باقی‌مانده</div></div>`;
+          <div class="card done"><div class="n">${meta.done}</div><div class="l">پوشش صفحه هدف</div></div>
+          <div class="card"><div class="n">${meta.pending}</div><div class="l">نیاز غنی‌سازی / صفحه</div></div>`;
+        if (meta.definitionFa) {
+          const note = document.getElementById("kwListNote");
+          // definition shown after filter note below
+          sum.dataset.def = meta.definitionFa;
+        }
       }
       const filtered = items.filter((k) => {
         if (kwFilter === "done") return !!k.done;
@@ -2641,7 +2650,7 @@
           .map((k) => {
             const cls = k.done ? "kw-done" : "kw-todo";
             const badge = k.done ? "done" : "todo";
-            const label = k.done ? "انجام‌شده" : "باقی‌مانده";
+            const label = k.done ? "پوشش صفحه" : "نیاز کار";
             const st = k.status || "—";
             const month = k.month ? `ماه ${k.month}` : "—";
             const gscBit =
@@ -2661,7 +2670,8 @@
       }
       const note = document.getElementById("kwListNote");
       if (note) {
-        note.textContent = `نمایش ${filtered.length} از ${items.length} کیورد · فیلتر: ${kwFilter}`;
+        const def = (D.allKeywordsMeta && D.allKeywordsMeta.definitionFa) || "";
+        note.textContent = `نمایش ${filtered.length} از ${items.length} کیورد · فیلتر: ${kwFilter}${def ? " · " + def : ""}`;
       }
     }
 

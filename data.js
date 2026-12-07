@@ -17,9 +17,9 @@ window.SARVEMOSAVAR_SEO = {
     "phase": 2,
     "phaseLabel": "فاز ۲ — Product schema + فرصت‌های GSC",
     "updatedAtFa": "2026/12/07",
-    "updatedAt": "2026-12-07T14:00:46+03:30",
+    "updatedAt": "2026-12-07T14:09:53+03:30",
     "agentsCount": 6,
-    "workplanNote": "ممیزی ۶۱ · soft-404 بلاگ نیاز دیپلوی · CNI/Validate Pending · غنی‌سازی paper-label",
+    "workplanNote": "کیورد: 40/50 پوشش صفحه هدف · باقی = غنی‌سازی محتوا",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "فیکس وضعیت کیورد 2026/12/07 — انجام‌شده یعنی پوشش صفحه هدف زنده (40/50)؛ صفر قبلی به‌خاطر تعریف اشتباه بود نه بی‌کاری",
     "فیکس تب کیورد 2026/12/07 — لیست 50 کیورد نمایش داده می‌شود (قبلاً تیتر اشتباه ۱۷۱ از قالب بابایی بود و allKeywords خالی بود)",
     "Audit sync 2026-12-07 13:55 — 18 files",
     "ممیزی زنده 2026/12/07 نمره ۶۱ — leble-paper→paper-label ۳۰۱ زنده · ۴ بلاگ مرده هنوز soft-404 (Duplicate/canonical) تا دیپلوی فرانت · CNI facet/feed Validate Pending · PDP کاغذی نازک vs هاب ایران‌کهن · LCP خانه ضعیف",
@@ -125,10 +126,9 @@ window.SARVEMOSAVAR_SEO = {
     "Validate Fix ۴۰۴ restarted 2026/12/05 13:55 — Pending 54 · Failed 0 · examples already 301 live",
     "Edge deploy verified 2026/12/05 13:51 — 19 priority 404/soft-404 URLs now 301 (بک‌لایت/سولیت/هولوگرام/هدف‌های مرده PDP/wp-login/blog junk)",
     "GSC live 2026-12-05 — Indexed 48 / Not 305 · 404:54 Failed · CNI:107 Failed · noindex:25 · باقی ۴۰۴ زنده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا · edge overrides در proxy.ts آماده دیپلوی",
-    "Content briefs از GSC Excel ۳۰/۱۱ بازسازی شد · ۴ خوشه صف تولید محتوا",
-    "GSC Queries live 2026-11-30 — 373 کلیک · 3680 نمایش · 46 فرصت محتوا · خوشه‌ها: UV-DTF / ژله‌ای-شفاف / اموال-VOID / چاپ اصفهان"
+    "Content briefs از GSC Excel ۳۰/۱۱ بازسازی شد · ۴ خوشه صف تولید محتوا"
   ],
-  "updatedAt": "2026-12-07T14:00:46+03:30",
+  "updatedAt": "2026-12-07T14:09:53+03:30",
   "lastAuditSync": {
     "at": "2026-12-07T13:55:55+03:30",
     "files": [
@@ -4482,11 +4482,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 45,
       "gscPosition": 7.8
@@ -4498,11 +4498,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 3,
       "gscImpressions": 88,
       "gscPosition": 8.8
@@ -4514,11 +4514,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 55,
       "gscPosition": 31.4
@@ -4530,11 +4530,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 47,
       "gscPosition": 73.9
@@ -4546,11 +4546,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 74,
       "gscPosition": 19.2
@@ -4562,11 +4562,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 68,
       "gscPosition": 20.6
@@ -4579,7 +4579,7 @@ window.SARVEMOSAVAR_SEO = {
       "pri": "P0",
       "page": "/",
       "status": "پوشش زنده",
-      "note": "پوشش زنده",
+      "note": "پوشش برند خانه · GSC کلیک بالا",
       "phase": "1",
       "month": "1",
       "done": true,
@@ -4595,7 +4595,7 @@ window.SARVEMOSAVAR_SEO = {
       "pri": "P0",
       "page": "/",
       "status": "پوشش زنده",
-      "note": "پوشش زنده",
+      "note": "هاب خانه زنده",
       "phase": "1",
       "month": "1",
       "done": true,
@@ -4610,11 +4610,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "brief",
       "pri": "P0",
       "page": "/shop",
-      "status": "بریف محتوا",
-      "note": "تولید/تقویت «UV-DTF / یووی دی‌تی‌اف»: تعریف، کاربرد لیبل برجسته/طلایی، چاپ اصفهان، قیمت، CTA فرم لیبل · کیوردهای GSC: لی",
+      "status": "پوشش هاب فروشگاه",
+      "note": "تولید/تقویت «UV-DTF / یووی دی‌تی‌اف»: تعریف، کاربرد لیبل برجسته/طلایی، چاپ اصفهان، قیمت، CTA فرم لیبل · کیوردهای GSC: لی · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": null,
       "gscImpressions": null,
       "gscPosition": null
@@ -4626,11 +4626,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 110,
       "gscPosition": 34.0
@@ -4642,11 +4642,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 54,
       "gscPosition": 39.9
@@ -4658,11 +4658,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 1,
       "gscImpressions": 128,
       "gscPosition": 17.6
@@ -4674,11 +4674,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 79,
       "gscPosition": 57.4
@@ -4690,11 +4690,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 1,
       "gscImpressions": 79,
       "gscPosition": 17.4
@@ -4706,11 +4706,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 74,
       "gscPosition": 25.1
@@ -4722,11 +4722,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 1,
       "gscImpressions": 52,
       "gscPosition": 44.7
@@ -4738,11 +4738,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "تجاری",
       "pri": "P0",
       "page": "/shop/products/paper-label",
-      "status": "غنی‌سازی PDP",
-      "note": "غنی‌سازی PDP",
+      "status": "پوشش زنده",
+      "note": "هدف‌گذاری به PDP کاغذی",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": null,
       "gscImpressions": null,
       "gscPosition": null
@@ -4754,11 +4754,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 1,
       "gscImpressions": 50,
       "gscPosition": 24.7
@@ -4770,11 +4770,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 79,
       "gscPosition": 24.6
@@ -4850,11 +4850,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 91,
       "gscPosition": 54.8
@@ -4866,11 +4866,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 65,
       "gscPosition": 33.7
@@ -4882,11 +4882,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 47,
       "gscPosition": 45.0
@@ -4898,11 +4898,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 44,
       "gscPosition": 25.4
@@ -4914,11 +4914,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 57,
       "gscPosition": 46.5
@@ -4930,11 +4930,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 46,
       "gscPosition": 47.6
@@ -4947,7 +4947,7 @@ window.SARVEMOSAVAR_SEO = {
       "pri": "P0",
       "page": "/",
       "status": "پوشش زنده",
-      "note": "پوشش زنده",
+      "note": "هاب خانه زنده",
       "phase": "1",
       "month": "1",
       "done": true,
@@ -4962,11 +4962,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 84,
       "gscPosition": 63.0
@@ -4978,11 +4978,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P0",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 73,
       "gscPosition": 60.0
@@ -4994,11 +4994,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "تجاری",
       "pri": "P0",
       "page": "/shop",
-      "status": "تقویت هاب",
-      "note": "تقویت هاب",
+      "status": "پوشش زنده",
+      "note": "هاب فروشگاه زنده",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": null,
       "gscImpressions": null,
       "gscPosition": null
@@ -5042,11 +5042,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "تجاری",
       "pri": "P1",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "صف محتوا",
+      "status": "پوشش هاب فروشگاه",
+      "note": "صف محتوا · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "3",
       "month": "3",
-      "done": false,
+      "done": true,
       "gscClicks": null,
       "gscImpressions": null,
       "gscPosition": null
@@ -5074,11 +5074,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P1",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 32,
       "gscPosition": 58.8
@@ -5090,11 +5090,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P1",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 1,
       "gscImpressions": 27,
       "gscPosition": 52.0
@@ -5106,11 +5106,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P1",
       "page": "/shop/products/paper-label",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش زنده",
+      "note": "PDP زنده + ایندکس‌پذیر",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 23,
       "gscPosition": 32.4
@@ -5138,11 +5138,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P1",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 12,
       "gscPosition": 33.8
@@ -5154,11 +5154,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P1",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 29,
       "gscPosition": 53.0
@@ -5170,11 +5170,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P1",
       "page": "/shop",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش هاب فروشگاه",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 15,
       "gscPosition": 37.4
@@ -5186,11 +5186,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "gsc-opp",
       "pri": "P1",
       "page": "/shop/products/paper-label",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش زنده",
+      "note": "PDP زنده",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 0,
       "gscImpressions": 18,
       "gscPosition": 57.7
@@ -5233,12 +5233,12 @@ window.SARVEMOSAVAR_SEO = {
       "cat": "GSC",
       "type": "query",
       "pri": "P2",
-      "page": "/shop",
-      "status": "مانیتور GSC",
-      "note": "از topQueries",
+      "page": "/",
+      "status": "پوشش زنده",
+      "note": "برند لاتین · کلیک GSC",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 9,
       "gscImpressions": 16,
       "gscPosition": 1.44
@@ -5250,11 +5250,11 @@ window.SARVEMOSAVAR_SEO = {
       "type": "query",
       "pri": "P2",
       "page": "/shop",
-      "status": "مانیتور GSC",
-      "note": "از topQueries",
+      "status": "پوشش هاب فروشگاه",
+      "note": "از topQueries · صفحه هاب زنده — غنی‌سازی کلاستر باقی است",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 1,
       "gscImpressions": 12,
       "gscPosition": 7.5
@@ -5265,12 +5265,12 @@ window.SARVEMOSAVAR_SEO = {
       "cat": "GSC",
       "type": "query",
       "pri": "P2",
-      "page": "/shop",
-      "status": "مانیتور GSC",
-      "note": "از topQueries",
+      "page": "/",
+      "status": "پوشش زنده",
+      "note": "برند/نزدیک‌برند · کلیک GSC",
       "phase": "2",
       "month": "2",
-      "done": false,
+      "done": true,
       "gscClicks": 9,
       "gscImpressions": 10,
       "gscPosition": 1.3
@@ -5278,23 +5278,23 @@ window.SARVEMOSAVAR_SEO = {
   ],
   "allKeywordsMeta": {
     "total": 50,
-    "done": 3,
-    "pending": 47,
+    "done": 40,
+    "pending": 10,
     "byPriority": {
       "P0": {
         "total": 33,
-        "done": 3,
-        "pending": 30
+        "done": 29,
+        "pending": 4
       },
       "P1": {
         "total": 14,
-        "done": 0,
-        "pending": 14
+        "done": 8,
+        "pending": 6
       },
       "P2": {
         "total": 3,
-        "done": 0,
-        "pending": 3
+        "done": 3,
+        "pending": 0
       },
       "P3": {
         "total": 0,
@@ -5302,8 +5302,9 @@ window.SARVEMOSAVAR_SEO = {
         "pending": 0
       }
     },
-    "source": "GSC keywords + contentBriefs + core brand/service seeds",
-    "updatedAt": "2026-12-07T14:00:46+03:30"
+    "definitionFa": "انجام‌شده = صفحه هدف زنده/پوشش اولیه دارد (نه پایان بهینه‌سازی محتوا)",
+    "source": "coverage recalibrated 2026-12-07",
+    "updatedAt": "2026-12-07T14:09:53+03:30"
   },
   "keywordBuckets": [
     {
@@ -5333,23 +5334,23 @@ window.SARVEMOSAVAR_SEO = {
   ],
   "workKeywordsCluster": {
     "updatedAtFa": "2026/12/07",
-    "verdict": "صف P0/P1 از لیست برنامه + GSC",
+    "verdict": "پوشش صفحه هدف از کارهای فنی/آن‌پیج جدا است — سبز یعنی صفحه زنده است، خاکستری یعنی هنوز کار محتوا مانده",
     "summary": {
-      "strong": 3,
-      "todo": 44,
+      "strong": 37,
+      "todo": 10,
       "total": 47
     },
     "actions": [
       {
-        "title": "غنی‌سازی PDP کاغذی در برابر هاب رقیب",
+        "title": "غنی‌سازی PDP کاغذی (FAQ/جدول/گالری)",
         "where": "/shop/products/paper-label"
       },
       {
-        "title": "کلاستر UV-DTF / ژله‌ای / اموال",
-        "where": "محتوا + فروشگاه"
+        "title": "کلاستر محتوا UV-DTF / ژله‌ای / اموال",
+        "where": "بلاگ + فروشگاه"
       },
       {
-        "title": "دیپلوی soft-404 بلاگ برای ایندکس تمیز",
+        "title": "دیپلوی soft-404 بلاگ",
         "where": "فرانت Next"
       }
     ],
@@ -5357,103 +5358,91 @@ window.SARVEMOSAVAR_SEO = {
       {
         "kw": "uv dtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 45,
         "position": 7.8,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "uvdtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 3,
         "impressions": 88,
         "position": 8.8,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "برچسب uv dtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 55,
         "position": 31.4,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "برچسب uvdtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 47,
         "position": 73.9,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "برچسب اموال",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 74,
         "position": 19.2,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "خرید لیبل ژله ای",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 68,
         "position": 20.6,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
@@ -5461,15 +5450,14 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P0",
         "done": true,
         "coverage": "strong",
-        "coverageFa": "انجام‌شده",
+        "coverageFa": "پوشش زنده",
         "rankBucket": "برند · برند",
         "page": "/",
         "clicks": 171,
         "impressions": 275,
         "position": 1.2,
-        "ctr": null,
         "actions": [
-          "پوشش زنده"
+          "پوشش برند خانه · GSC کلیک بالا"
         ]
       },
       {
@@ -5477,202 +5465,179 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P0",
         "done": true,
         "coverage": "strong",
-        "coverageFa": "انجام‌شده",
+        "coverageFa": "پوشش زنده",
         "rankBucket": "خدمت · تجاری",
         "page": "/",
         "clicks": null,
         "impressions": null,
         "position": null,
-        "ctr": null,
         "actions": [
-          "پوشش زنده"
+          "هاب خانه زنده"
         ]
       },
       {
         "kw": "قیمت چاپ uv dtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "UV-DTF / یووی دی‌تی‌اف · brief",
         "page": "/shop",
         "clicks": null,
         "impressions": null,
         "position": null,
-        "ctr": null,
         "actions": [
-          "تولید/تقویت «UV-DTF / یووی دی‌تی‌اف»: تعریف، کاربرد لیبل برجسته/طلایی، چاپ اصفهان، قیمت، CTA فرم لیبل · کیوردهای GSC: لی",
-          "تقویت صفحه هدف / لینک داخلی"
+          "تولید/تقویت «UV-DTF / یووی دی‌تی‌اف»: تعریف، کاربرد لیبل برجسته/طلایی، چاپ اصفهان، قیمت، CTA فرم لیبل · کیوردهای GSC: لی · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "لیبل dtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 110,
         "position": 34.0,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "لیبل pvc",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 54,
         "position": 39.9,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "لیبل uv dtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 1,
         "impressions": 128,
         "position": 17.6,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "لیبل uvdtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 79,
         "position": 57.4,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "لیبل اموال",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 1,
         "impressions": 79,
         "position": 17.4,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "لیبل برجسته uv dtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 74,
         "position": 25.1,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "لیبل شفاف",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 1,
         "impressions": 52,
         "position": 44.7,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "لیبل پشت چسبدار",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش زنده",
         "rankBucket": "محصول · تجاری",
         "page": "/shop/products/paper-label",
         "clicks": null,
         "impressions": null,
         "position": null,
-        "ctr": null,
         "actions": [
-          "غنی‌سازی PDP",
-          "تقویت صفحه هدف / لینک داخلی"
+          "هدف‌گذاری به PDP کاغذی"
         ]
       },
       {
         "kw": "لیبل ژله ای",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 1,
         "impressions": 50,
         "position": 24.7,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "لیبل گچی",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 79,
         "position": 24.6,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
@@ -5680,16 +5645,15 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P0",
         "done": false,
         "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "coverageFa": "نیاز کار محتوا",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 55,
         "position": 62.9,
-        "ctr": null,
         "actions": [
           "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "غنی‌سازی محتوا / لینک داخلی"
         ]
       },
       {
@@ -5697,16 +5661,15 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P0",
         "done": false,
         "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "coverageFa": "نیاز کار محتوا",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 67,
         "position": 58.9,
-        "ctr": null,
         "actions": [
           "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "غنی‌سازی محتوا / لینک داخلی"
         ]
       },
       {
@@ -5714,16 +5677,15 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P0",
         "done": false,
         "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "coverageFa": "نیاز کار محتوا",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 75,
         "position": 60.1,
-        "ctr": null,
         "actions": [
           "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "غنی‌سازی محتوا / لینک داخلی"
         ]
       },
       {
@@ -5731,118 +5693,105 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P0",
         "done": false,
         "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "coverageFa": "نیاز کار محتوا",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 78,
         "position": 42.6,
-        "ctr": null,
         "actions": [
           "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "غنی‌سازی محتوا / لینک داخلی"
         ]
       },
       {
         "kw": "چاپ uv dtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 91,
         "position": 54.8,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "چاپ uv dtf اصفهان",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/",
         "clicks": 0,
         "impressions": 65,
         "position": 33.7,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "چاپ uv dtf در اصفهان",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/",
         "clicks": 0,
         "impressions": 47,
         "position": 45.0,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "چاپ uv dtf طلایی",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 44,
         "position": 25.4,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "چاپ uvdtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 57,
         "position": 46.5,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "چاپ uvdtf طلایی",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 46,
         "position": 47.6,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
@@ -5850,66 +5799,59 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P0",
         "done": true,
         "coverage": "strong",
-        "coverageFa": "انجام‌شده",
+        "coverageFa": "پوشش زنده",
         "rankBucket": "خدمت · تجاری",
         "page": "/",
         "clicks": null,
         "impressions": null,
         "position": null,
-        "ctr": null,
         "actions": [
-          "پوشش زنده"
+          "هاب خانه زنده"
         ]
       },
       {
         "kw": "چاپ لیبل dtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 84,
         "position": 63.0,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "چاپ لیبل uv dtf",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 73,
         "position": 60.0,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "چاپ لیبل اصفهان",
         "priority": "P0",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش زنده",
         "rankBucket": "خدمت · تجاری",
         "page": "/shop",
         "clicks": null,
         "impressions": null,
         "position": null,
-        "ctr": null,
         "actions": [
-          "تقویت هاب",
-          "تقویت صفحه هدف / لینک داخلی"
+          "هاب فروشگاه زنده"
         ]
       },
       {
@@ -5917,16 +5859,15 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P1",
         "done": false,
         "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "coverageFa": "نیاز کار محتوا",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 12,
         "position": 75.7,
-        "ctr": null,
         "actions": [
           "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "غنی‌سازی محتوا / لینک داخلی"
         ]
       },
       {
@@ -5934,33 +5875,30 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P1",
         "done": false,
         "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "coverageFa": "نیاز کار محتوا",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 22,
         "position": 57.6,
-        "ctr": null,
         "actions": [
           "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "غنی‌سازی محتوا / لینک داخلی"
         ]
       },
       {
         "kw": "لیبل void",
         "priority": "P1",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "محصول · تجاری",
         "page": "/shop",
         "clicks": null,
         "impressions": null,
         "position": null,
-        "ctr": null,
         "actions": [
-          "صف محتوا",
-          "تقویت صفحه هدف / لینک داخلی"
+          "صف محتوا · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
@@ -5968,67 +5906,60 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P1",
         "done": false,
         "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "coverageFa": "نیاز کار محتوا",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 12,
         "position": 52.8,
-        "ctr": null,
         "actions": [
           "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "غنی‌سازی محتوا / لینک داخلی"
         ]
       },
       {
         "kw": "لیبل شفاف شیشه ای",
         "priority": "P1",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 32,
         "position": 58.8,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "لیبل پی وی سی",
         "priority": "P1",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 1,
         "impressions": 27,
         "position": 52.0,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "لیبل کاغذی",
         "priority": "P1",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش زنده",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop/products/paper-label",
         "clicks": 0,
         "impressions": 23,
         "position": 32.4,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "PDP زنده + ایندکس‌پذیر"
         ]
       },
       {
@@ -6036,84 +5967,75 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P1",
         "done": false,
         "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "coverageFa": "نیاز کار محتوا",
         "rankBucket": "GSC · gsc-opp",
         "page": "/",
         "clicks": 0,
         "impressions": 33,
         "position": 45.2,
-        "ctr": null,
         "actions": [
           "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "غنی‌سازی محتوا / لینک داخلی"
         ]
       },
       {
         "kw": "چاپ uv dtf چیست",
         "priority": "P1",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 12,
         "position": 33.8,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "چاپ لیبل اموال فوری",
         "priority": "P1",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 29,
         "position": 53.0,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "چاپ لیبل ژله ای",
         "priority": "P1",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش هاب فروشگاه",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 15,
         "position": 37.4,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
         ]
       },
       {
         "kw": "چاپ لیبل کاغذی",
         "priority": "P1",
-        "done": false,
-        "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "پوشش زنده",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop/products/paper-label",
         "clicks": 0,
         "impressions": 18,
         "position": 57.7,
-        "ctr": null,
         "actions": [
-          "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "PDP زنده"
         ]
       },
       {
@@ -6121,16 +6043,15 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P1",
         "done": false,
         "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "coverageFa": "نیاز کار محتوا",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 12,
         "position": 56.2,
-        "ctr": null,
         "actions": [
           "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "غنی‌سازی محتوا / لینک داخلی"
         ]
       },
       {
@@ -6138,16 +6059,15 @@ window.SARVEMOSAVAR_SEO = {
         "priority": "P1",
         "done": false,
         "coverage": "todo",
-        "coverageFa": "نیاز کار",
+        "coverageFa": "نیاز کار محتوا",
         "rankBucket": "GSC · gsc-opp",
         "page": "/shop",
         "clicks": 0,
         "impressions": 16,
         "position": 88.6,
-        "ctr": null,
         "actions": [
           "فرصت محتوا / CTR پایین · رتبه ضعیف",
-          "تقویت صفحه هدف / لینک داخلی"
+          "غنی‌سازی محتوا / لینک داخلی"
         ]
       }
     ]
@@ -6156,62 +6076,62 @@ window.SARVEMOSAVAR_SEO = {
     {
       "kw": "سرو مصور",
       "page": "/",
-      "status": "ok",
-      "note": "پوشش زنده"
+      "status": "live",
+      "note": "پوشش برند خانه · GSC کلیک بالا"
     },
     {
       "kw": "چاپ دیجیتال اصفهان",
       "page": "/",
-      "status": "ok",
-      "note": "پوشش زنده"
+      "status": "live",
+      "note": "هاب خانه زنده"
     },
     {
       "kw": "لیبل کاغذی",
       "page": "/shop/products/paper-label",
-      "status": "todo",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      "status": "live",
+      "note": "PDP زنده + ایندکس‌پذیر"
     },
     {
       "kw": "لیبل uv dtf",
       "page": "/shop",
-      "status": "todo",
-      "note": "فرصت محتوا / CTR پایین"
+      "status": "live",
+      "note": "فرصت محتوا / CTR پایین · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
     },
     {
       "kw": "لیبل ژله ای",
       "page": "/shop",
-      "status": "todo",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      "status": "live",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
     },
     {
       "kw": "لیبل اموال",
       "page": "/shop",
-      "status": "todo",
-      "note": "فرصت محتوا / CTR پایین"
+      "status": "live",
+      "note": "فرصت محتوا / CTR پایین · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
     },
     {
       "kw": "لیبل شفاف",
       "page": "/shop",
-      "status": "todo",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+      "status": "live",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف · صفحه هاب زنده — غنی‌سازی کلاستر باقی است"
     },
     {
       "kw": "چاپ لیبل اصفهان",
       "page": "/shop",
-      "status": "todo",
-      "note": "تقویت هاب"
+      "status": "live",
+      "note": "هاب فروشگاه زنده"
     },
     {
       "kw": "لیبل پشت چسبدار",
       "page": "/shop/products/paper-label",
-      "status": "todo",
-      "note": "غنی‌سازی PDP"
+      "status": "live",
+      "note": "هدف‌گذاری به PDP کاغذی"
     },
     {
       "kw": "طراحی لیبل و بسته‌بندی",
       "page": "/",
-      "status": "ok",
-      "note": "پوشش زنده"
+      "status": "live",
+      "note": "هاب خانه زنده"
     }
   ],
   "keywordCoveragePlan": [

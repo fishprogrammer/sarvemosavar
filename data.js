@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "leble-paper 2026/12/07 — اسلاگ تایپی؛ GSC noindex نبود (سطل Page with redirect). CRM /products/leble-paper→paper-label. فرانت محلی: next.config + proxy تک‌پرش + soft-404→notFound/noindex — نیاز دیپلوی. هدف صحیح /shop/products/paper-label ایندکس‌پذیر است.",
     "اولویت‌ها 2026/12/05 14:55 — Validate ۴۰۴ Started/Pending۵۴ · feed→۳۰۱ · noindex auth درست · CTR عنوان بدون خرید · CNI هاب SSR محلی (نیاز دیپلوی فرانت) · عنوان بخش «کارهای اولویت‌دار» بدون (پیش ببریم)",
     "فاز ۲ آپدیت 2026/12/05 14:30 — متای DTF/UV-DTF بدون «خرید» · WebPage+Service+Breadcrumb · canonical echo-shabrang → /shop/products/ · داشبورد Pages همگام",
     "SEO Studio sync 2026/12/05 14:05: 22 create + 13 update (هولوگرام→hologram, dead PDP retargets, بک‌لایت/فلکس/کتد/…)",
@@ -1638,7 +1639,7 @@ window.SARVEMOSAVAR_SEO = {
     ],
     "newUrlExamples": [
       "https://sarvemosavar.ir/shop",
-      "https://sarvemosavar.ir/shop/products/leble-paper",
+      "https://sarvemosavar.ir/shop/products/paper-label",
       "https://sarvemosavar.ir/blog",
       "https://sarvemosavar.ir/about-us",
       "https://sarvemosavar.ir/contact"

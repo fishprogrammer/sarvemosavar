@@ -1,6 +1,6 @@
 # Page
 
-**Score:** 52
+**Score:** 49
 
 ## [Info] Title خانه برند/خدمت دارد
 
@@ -13,3 +13,11 @@
 ## [Critical] meta description خانه را تأیید کنید
 
 در ممیزی کنسول خالی بود — اگر هنوز خالی است اضافه کنید
+
+## [Info] PDP کاغذی title درست
+
+لیبل کاغذی پشت چسب‌دار | قیمت آنلاین و سفارش فوری | سرو مصور
+
+## [High] ۴ اسلاگ بلاگ مرده در GSC Duplicate
+
+fid-center / uv-dtf / uvdtf-machine / labl

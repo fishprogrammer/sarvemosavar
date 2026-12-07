@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:29:52+03:30",
+  "updatedAt": "2026-12-07T13:55:55+03:30",
   "source": "E:\\84-sarve-mosavar\\claude-seo\\claude-seo\\sarvemosavar.ir-audit",
   "findings": [
     "ACTION-PLAN.md",
@@ -9,6 +9,7 @@
     "findings/browser-console.md",
     "findings/content.md",
     "findings/gsc-2026-11-14-seo-summary.md",
+    "findings/gsc-2026-12-07-console-buckets.md",
     "findings/gsc-404-export.md",
     "findings/gsc-crawled-not-indexed-2026-11-14.md",
     "findings/gsc-indexing-404-migration.md",

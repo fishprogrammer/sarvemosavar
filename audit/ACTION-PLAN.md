@@ -1,31 +1,25 @@
-# Action Plan — سرو مصور — 2026/12/05 13:51
+# ACTION PLAN
 
-## ✅ Edge deploy verified
-- `/product/بک-لایت/` → `/shop` (301)
-- `/product/سولیت/` → `/shop` (301)
-- `/product/فتو-گلاسه/` → `/shop` (301)
-- `/product/ونیل-براق/` → `/shop/products/glassory-pvc-label` (301)
-- `/سلام-دنیا/` → `/` (301)
-- `/wp-login.php` → `/login` (301)
-- `/blog/studio_sarv_ir` → `/blog` (301)
-- `/blog/paper-label-guide/studio_sarv_ir` → `/blog/paper-label-guide` (301)
-- `/product/لیبل-هلوگرام/` → `/shop/products/hologram` (301)
-- `/product/لیبل-pvc-مات/` → `/shop/products/white-pvc-label` (301)
-- `/product/لیبل-شبرنگ/` → `/shop/products/echo-shabrang` (301)
-- `/product/ونیل-شفاف/` → `/shop/products/glassory-pvc-label` (301)
-- `/product/لیبل-گچی/` → `/shop/products/destructible-security-label` (301)
-- `/shop/products/lbl-pvcwhite` → `/shop/products/white-pvc-label` (301)
-- `/shop/products/shabrang-label` → `/shop/products/echo-shabrang` (301)
-- `/shop/products/pvc-lable` → `/shop/products/glassory-pvc-label` (301)
-- `/shop/products/lbl-egg` → `/shop/products/destructible-security-label` (301)
-- `/my-account/?action=register` → `/login` (301)
-- `/my-account/lost-password/` → `/login` (301)
+## Phase 1: Critical Fixes (Week 1)
 
-## بعدی
-1. GSC → Pages → Not found (404) → **Validate Fix**
-2. Sync SEO Studio/CRM (OTP) — اختیاری چون edge الان کار می‌کند
-3. CNI ۱۰۷ — داخلی‌لینک / محتوا
-4. پایش noindex ۲۵ (auth/cart درست؛ feedها ۳۰۱)
+- بلاگ مرده soft-404 بدون canonical/noindex
+- meta description خانه را تأیید کنید
+- Organization.description اشتباه/پنل
 
-## داشبورد
-https://fishprogrammer.github.io/sarvemosavar/
+## Phase 2: High-Impact Improvements (Weeks 2-3)
+
+- GSC CNI هنوز بزرگ (facet/feed تاریخی)
+- LCP خانه ضعیف (~6s در کنسول)
+- PDP کاغذی نازک در برابر هاب ایران‌کهن
+- ۴ اسلاگ بلاگ مرده در GSC Duplicate
+- LocalBusiness + telephone در schema
+
+## Phase 3: Content & Authority (Month 2)
+
+- گسترش کلاستر محتوای لیبل/چاپ
+- تقویت صفحات فرصت GSC
+
+## Phase 4: Monitoring & Iteration (Ongoing)
+
+- Import هفتگی GSC
+- مانیتور LCP و schema خانه

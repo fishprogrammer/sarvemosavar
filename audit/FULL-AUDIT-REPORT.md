@@ -1,21 +1,23 @@
 # FULL AUDIT REPORT — https://sarvemosavar.ir/
 
-**Date:** 2026-11-30  
-**Health score:** 66/100  
+**Date:** 2026-12-07  
+**Health score:** 61/100  
 **Business type:** E-commerce print & label studio — digital print / design (Isfahan)
 
 ## Top findings
 
+- بلاگ مرده soft-404 بدون canonical/noindex
+- GSC CNI هنوز بزرگ (facet/feed تاریخی)
 - LCP خانه ضعیف (~6s در کنسول)
+- PDP کاغذی نازک در برابر هاب ایران‌کهن
 - meta description خانه را تأیید کنید
-- Organization.description اشتباه/پنل
-- LocalBusiness + telephone در schema
+- ۴ اسلاگ بلاگ مرده در GSC Duplicate
 
 ## Category scores
 
-- technical: 67
-- content: 75
-- page: 52
+- technical: 54
+- content: 70
+- page: 49
 - schema: 60
 - local: 72
 

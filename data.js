@@ -16,35 +16,35 @@ window.SARVEMOSAVAR_SEO = {
     "manager": "تیم SEO",
     "phase": 2,
     "phaseLabel": "فاز ۲ — Product schema + فرصت‌های GSC",
-    "updatedAtFa": "2026/12/05",
-    "updatedAt": "2026-12-05T14:55:00+03:30",
+    "updatedAtFa": "2026/12/07",
+    "updatedAt": "2026-12-07T13:57:36+03:30",
     "agentsCount": 6,
-    "workplanNote": "Validate ۴۰۴ Pending۵۴ · feed→۳۰۱ · CTR بدون خرید لایو · CNI هاب SSR آماده دیپلوی فرانت",
+    "workplanNote": "ممیزی ۶۱ · soft-404 بلاگ نیاز دیپلوی · CNI/Validate Pending · غنی‌سازی paper-label",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
   },
   "score": {
-    "overall": 66,
-    "label": "نمره سلامت SEO — ممیزی 2026-11-30",
+    "overall": 61,
+    "label": "نمره سلامت SEO — ممیزی 2026-12-07",
     "breakdown": [
       {
         "id": "technical",
         "name": "فنی",
         "label": "فنی",
-        "score": 67
+        "score": 54
       },
       {
         "id": "content",
         "name": "محتوا / E-E-A-T",
         "label": "محتوا / E-E-A-T",
-        "score": 75
+        "score": 70
       },
       {
         "id": "page",
         "name": "صفحه",
         "label": "صفحه",
-        "score": 52
+        "score": 49
       },
       {
         "id": "schema",
@@ -115,6 +115,8 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "Audit sync 2026-12-07 13:55 — 18 files",
+    "ممیزی زنده 2026/12/07 نمره ۶۱ — leble-paper→paper-label ۳۰۱ زنده · ۴ بلاگ مرده هنوز soft-404 (Duplicate/canonical) تا دیپلوی فرانت · CNI facet/feed Validate Pending · PDP کاغذی نازک vs هاب ایران‌کهن · LCP خانه ضعیف",
     "leble-paper 2026/12/07 — اسلاگ تایپی؛ GSC noindex نبود (سطل Page with redirect). CRM /products/leble-paper→paper-label. فرانت محلی: next.config + proxy تک‌پرش + soft-404→notFound/noindex — نیاز دیپلوی. هدف صحیح /shop/products/paper-label ایندکس‌پذیر است.",
     "اولویت‌ها 2026/12/05 14:55 — Validate ۴۰۴ Started/Pending۵۴ · feed→۳۰۱ · noindex auth درست · CTR عنوان بدون خرید · CNI هاب SSR محلی (نیاز دیپلوی فرانت) · عنوان بخش «کارهای اولویت‌دار» بدون (پیش ببریم)",
     "فاز ۲ آپدیت 2026/12/05 14:30 — متای DTF/UV-DTF بدون «خرید» · WebPage+Service+Breadcrumb · canonical echo-shabrang → /shop/products/ · داشبورد Pages همگام",
@@ -123,18 +125,12 @@ window.SARVEMOSAVAR_SEO = {
     "Edge deploy verified 2026/12/05 13:51 — 19 priority 404/soft-404 URLs now 301 (بک‌لایت/سولیت/هولوگرام/هدف‌های مرده PDP/wp-login/blog junk)",
     "GSC live 2026-12-05 — Indexed 48 / Not 305 · 404:54 Failed · CNI:107 Failed · noindex:25 · باقی ۴۰۴ زنده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا · edge overrides در proxy.ts آماده دیپلوی",
     "Content briefs از GSC Excel ۳۰/۱۱ بازسازی شد · ۴ خوشه صف تولید محتوا",
-    "Audit sync 2026-11-30 23:29 — 17 files",
     "GSC Queries live 2026-11-30 — 373 کلیک · 3680 نمایش · 46 فرصت محتوا · خوشه‌ها: UV-DTF / ژله‌ای-شفاف / اموال-VOID / چاپ اصفهان",
-    "GSC live 2026-11-25 — 305 کلیک · 2.98K نمایش · CTR 10.2% · pos 27.3 · Indexed 53 / Not 290 · 404&CNI Failed",
-    "۴۰۴ coverage 2026-11-16 20:03 — 55 انجام‌شده / 2 باقی از 57",
-    "CRM/301 live check 2026-11-16 19:56 — OK به‌جز بک‌لایت ۴۰۴",
-    "Validate Fix check 2026-11-16 19:46 — ۴۰۴ PENDING ۵۷ · CNI PENDING ۱۰۹ · بک‌لایت هنوز ۴۰۴ زنده",
-    "Full audit + GSC xlsx 2026-11-16 19:19 — نمره ۶۸ · Indexed 45 · کلیک 145",
-    "فازها به ۶ فاز تا ۲۰ اسفند گسترش یافت (۰ انجام‌شده · ۱ جاری · ۲–۵ برنامه‌ای)"
+    "GSC live 2026-11-25 — 305 کلیک · 2.98K نمایش · CTR 10.2% · pos 27.3 · Indexed 53 / Not 290 · 404&CNI Failed"
   ],
-  "updatedAt": "2026-11-30T23:29:52+03:30",
+  "updatedAt": "2026-12-07T13:57:36+03:30",
   "lastAuditSync": {
-    "at": "2026-11-30T23:29:52+03:30",
+    "at": "2026-12-07T13:55:55+03:30",
     "files": [
       "audit-data.json",
       "FULL-AUDIT-REPORT.md",
@@ -142,6 +138,7 @@ window.SARVEMOSAVAR_SEO = {
       "findings/browser-console.md",
       "findings/content.md",
       "findings/gsc-2026-11-14-seo-summary.md",
+      "findings/gsc-2026-12-07-console-buckets.md",
       "findings/gsc-404-export.md",
       "findings/gsc-crawled-not-indexed-2026-11-14.md",
       "findings/gsc-indexing-404-migration.md",
@@ -1044,6 +1041,14 @@ window.SARVEMOSAVAR_SEO = {
         "note": "CTR پایین"
       },
       {
+        "kw": "لیبل اموال",
+        "clicks": 1,
+        "impressions": 79,
+        "ctr": 0.0127,
+        "position": 17.38,
+        "note": "CTR پایین"
+      },
+      {
         "kw": "لیبل گچی",
         "clicks": 0,
         "impressions": 79,
@@ -1057,14 +1062,6 @@ window.SARVEMOSAVAR_SEO = {
         "impressions": 79,
         "ctr": 0.0,
         "position": 57.43,
-        "note": "CTR پایین"
-      },
-      {
-        "kw": "لیبل اموال",
-        "clicks": 1,
-        "impressions": 79,
-        "ctr": 0.0127,
-        "position": 17.38,
         "note": "CTR پایین"
       },
       {
@@ -1122,86 +1119,6 @@ window.SARVEMOSAVAR_SEO = {
         "ctr": 0.0,
         "position": 58.9,
         "note": "CTR پایین"
-      },
-      {
-        "kw": "چاپ uv dtf اصفهان",
-        "clicks": 0,
-        "impressions": 65,
-        "ctr": 0.0,
-        "position": 33.7,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "چاپ uvdtf",
-        "clicks": 0,
-        "impressions": 57,
-        "ctr": 0.0,
-        "position": 46.5,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "برچسب uv dtf",
-        "clicks": 0,
-        "impressions": 55,
-        "ctr": 0.0,
-        "position": 31.4,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "لیبل یو وی دی تی اف",
-        "clicks": 0,
-        "impressions": 55,
-        "ctr": 0.0,
-        "position": 62.9,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "لیبل pvc",
-        "clicks": 0,
-        "impressions": 54,
-        "ctr": 0.0,
-        "position": 39.9,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "لیبل شفاف",
-        "clicks": 1,
-        "impressions": 52,
-        "ctr": 0.019,
-        "position": 44.7,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "لیبل ژله ای",
-        "clicks": 1,
-        "impressions": 50,
-        "ctr": 0.02,
-        "position": 24.7,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "چاپ uv dtf در اصفهان",
-        "clicks": 0,
-        "impressions": 47,
-        "ctr": 0.0,
-        "position": 45.0,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "برچسب uvdtf",
-        "clicks": 0,
-        "impressions": 47,
-        "ctr": 0.0,
-        "position": 73.9,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
-      },
-      {
-        "kw": "چاپ uvdtf طلایی",
-        "clicks": 0,
-        "impressions": 46,
-        "ctr": 0.0,
-        "position": 47.6,
-        "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
       }
     ],
     "insights": [

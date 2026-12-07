@@ -15,11 +15,11 @@ window.SARVEMOSAVAR_SEO = {
     "keywordsTotal": 50,
     "manager": "تیم SEO",
     "phase": 2,
-    "phaseLabel": "فاز ۲ — Product schema + فرصت‌های GSC",
+    "phaseLabel": "فاز ۲ — غنی‌سازی کلاستر + فرصت GSC",
     "updatedAtFa": "2026/12/07",
-    "updatedAt": "2026-12-07T14:14:14+03:30",
+    "updatedAt": "2026-12-07T14:24:12+03:30",
     "agentsCount": 6,
-    "workplanNote": "کیورد: 40/50 پوشش صفحه هدف · باقی = غنی‌سازی محتوا",
+    "workplanNote": "اولویت فوری: غنی‌سازی کلاستر کاغذی / UV-DTF / ژله‌ای-اموال",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "تسک فوری 2026/12/07 — غنی‌سازی کلاستر کاغذی/UV-DTF/ژله‌ای-اموال به اقدام فوری + کارهای اولویت‌دار اضافه شد",
     "فیکس لیبل کاغذی 2026/12/07 — PDP زنده است؛ «نیاز کار» فقط به CTR/رتبه اشاره داشت نه نبود صفحه",
     "فیکس وضعیت کیورد 2026/12/07 — انجام‌شده یعنی پوشش صفحه هدف زنده (40/50)؛ صفر قبلی به‌خاطر تعریف اشتباه بود نه بی‌کاری",
     "فیکس تب کیورد 2026/12/07 — لیست 50 کیورد نمایش داده می‌شود (قبلاً تیتر اشتباه ۱۷۱ از قالب بابایی بود و allKeywords خالی بود)",
@@ -125,10 +126,9 @@ window.SARVEMOSAVAR_SEO = {
     "فاز ۲ آپدیت 2026/12/05 14:30 — متای DTF/UV-DTF بدون «خرید» · WebPage+Service+Breadcrumb · canonical echo-shabrang → /shop/products/ · داشبورد Pages همگام",
     "SEO Studio sync 2026/12/05 14:05: 22 create + 13 update (هولوگرام→hologram, dead PDP retargets, بک‌لایت/فلکس/کتد/…)",
     "Validate Fix ۴۰۴ restarted 2026/12/05 13:55 — Pending 54 · Failed 0 · examples already 301 live",
-    "Edge deploy verified 2026/12/05 13:51 — 19 priority 404/soft-404 URLs now 301 (بک‌لایت/سولیت/هولوگرام/هدف‌های مرده PDP/wp-login/blog junk)",
-    "GSC live 2026-12-05 — Indexed 48 / Not 305 · 404:54 Failed · CNI:107 Failed · noindex:25 · باقی ۴۰۴ زنده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا · edge overrides در proxy.ts آماده دیپلوی"
+    "Edge deploy verified 2026/12/05 13:51 — 19 priority 404/soft-404 URLs now 301 (بک‌لایت/سولیت/هولوگرام/هدف‌های مرده PDP/wp-login/blog junk)"
   ],
-  "updatedAt": "2026-12-07T14:14:14+03:30",
+  "updatedAt": "2026-12-07T14:24:12+03:30",
   "lastAuditSync": {
     "at": "2026-12-07T13:55:55+03:30",
     "files": [
@@ -613,6 +613,45 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "workplan": [
+    {
+      "id": "2026-12-07-cluster-enrichment",
+      "date": "2026-12-07",
+      "dateFa": "1405/09/16",
+      "title": "غنی‌سازی کلاسترهای محتوا (کاغذی / UV-DTF / ژله‌ای-اموال)",
+      "status": "active",
+      "tasks": [
+        {
+          "text": "غنی‌سازی کلاستر لیبل کاغذی (FAQ/جدول/گالری/لینک داخلی روی paper-label)",
+          "area": "محتوا / PDP",
+          "agent": "seo-content",
+          "priority": "critical",
+          "canAuto": true,
+          "done": false,
+          "status": "active",
+          "note": "صفحه زنده است؛ برای شکست هاب رقیب باید محتوا غنی شود"
+        },
+        {
+          "text": "غنی‌سازی کلاستر UV-DTF (مقاله + لینک داخلی + تقویت هاب/PDP)",
+          "area": "محتوا",
+          "agent": "seo-content",
+          "priority": "critical",
+          "canAuto": true,
+          "done": false,
+          "status": "active",
+          "note": "نمایش GSC بالاست؛ CTR/رتبه ضعیف — کلاستر محتوا اولویت فوری"
+        },
+        {
+          "text": "غنی‌سازی کلاستر ژله‌ای / شفاف / اموال-VOID",
+          "area": "محتوا",
+          "agent": "seo-content",
+          "priority": "high",
+          "canAuto": true,
+          "done": false,
+          "status": "active",
+          "note": "صف هاب فروشگاه آماده؛ نیاز بریف و انتشار"
+        }
+      ]
+    },
     {
       "id": "2026-12-05-gsc-404-noindex",
       "date": "2026-12-05",
@@ -1292,6 +1331,33 @@ window.SARVEMOSAVAR_SEO = {
     ]
   },
   "urgentActions": [
+    {
+      "id": "u-2026-12-07-cluster-paper",
+      "priority": "critical",
+      "agent": "seo-content",
+      "order": -3,
+      "status": "active",
+      "done": false,
+      "text": "A) غنی‌سازی کلاستر لیبل کاغذی — PDP /shop/products/paper-label: FAQ + جدول مشخصات + گالری + لینک داخلی از خانه/فروشگاه (رقابت با هاب ایران‌کهن)"
+    },
+    {
+      "id": "u-2026-12-07-cluster-uvdtf",
+      "priority": "critical",
+      "agent": "seo-content",
+      "order": -2,
+      "status": "active",
+      "done": false,
+      "text": "B) غنی‌سازی کلاستر UV-DTF — مقاله راهنما + تقویت PDP/هاب فروشگاه + لینک داخلی برای کیوردهای لیبل uv dtf / dtf / uvdtf"
+    },
+    {
+      "id": "u-2026-12-07-cluster-jelly-asset",
+      "priority": "high",
+      "agent": "seo-content",
+      "order": -1,
+      "status": "active",
+      "done": false,
+      "text": "C) غنی‌سازی کلاستر ژله‌ای / شفاف / اموال-VOID — بریف محتوا + صفحه هدف واضح + لینک داخلی از /shop"
+    },
     {
       "id": "u-2026-12-05-p2-meta",
       "priority": "high",
@@ -2681,12 +2747,12 @@ window.SARVEMOSAVAR_SEO = {
     "liveRemaining": 2
   },
   "seoSummary": {
-    "status": "فاز ۲ · Validate ۴۰۴ Pending · CNI هاب لینک آماده دیپلوی",
-    "checkedAt": "2026-12-05T14:55:00+03:30",
-    "checkedAtFa": "2026/12/05 14:55",
+    "status": "فاز ۲ · غنی‌سازی کلاستر در اولویت فوری",
+    "checkedAt": "2026-12-07T14:24:12+03:30",
+    "checkedAtFa": "2026/12/07 14:23",
     "source": "GSC UI + live HEAD 2026-12-05",
-    "verdict": "Validate Fix ۴۰۴: Started ۱۲/۵ · Pending ۵۴ · Failed ۰. feed/wp-login → ۳۰۱. login/cart عمداً noindex. متای DTF/UV-DTF/شفاف بدون «خرید». هاب لینک CNI در فرانت محلی آماده — نیاز دیپلوی اپراتور.",
-    "healthScore": 66,
+    "verdict": "صفحات هدف زنده‌اند؛ اولویت فوری این هفته: غنی‌سازی کلاستر کاغذی + UV-DTF + ژله‌ای/اموال. Validate Fix ۴۰۴: Started ۱۲/۵ · Pending ۵۴ · Failed ۰. feed/wp-login → ۳۰۱. login/cart عمداً noindex. متای DTF/UV-DTF/شفاف بدون «خرید». هاب لینک CNI در فرانت محلی آماده — نیاز دیپلوی اپراتور.",
+    "healthScore": 61,
     "gscExport": "ui-2026-12-05",
     "range": "Last 3 months (ایندکس تا ۳۰/۱۱)",
     "gsc": {
@@ -2853,6 +2919,39 @@ window.SARVEMOSAVAR_SEO = {
       "noindex ۲۵: auth/cart درست؛ feed تاریخی تا recrawl کم می‌شود"
     ],
     "tasks": [
+      {
+        "text": "غنی‌سازی کلاستر لیبل کاغذی (FAQ/جدول/گالری/لینک داخلی روی paper-label)",
+        "area": "محتوا / PDP",
+        "agent": "seo-content",
+        "priority": "critical",
+        "canAuto": true,
+        "done": false,
+        "status": "active",
+        "lastCheck": "2026-12-07T14:24:12+03:30",
+        "note": "صفحه زنده است؛ برای شکست هاب رقیب باید محتوا غنی شود"
+      },
+      {
+        "text": "غنی‌سازی کلاستر UV-DTF (مقاله + لینک داخلی + تقویت هاب/PDP)",
+        "area": "محتوا",
+        "agent": "seo-content",
+        "priority": "critical",
+        "canAuto": true,
+        "done": false,
+        "status": "active",
+        "lastCheck": "2026-12-07T14:24:12+03:30",
+        "note": "نمایش GSC بالاست؛ CTR/رتبه ضعیف — کلاستر محتوا اولویت فوری"
+      },
+      {
+        "text": "غنی‌سازی کلاستر ژله‌ای / شفاف / اموال-VOID",
+        "area": "محتوا",
+        "agent": "seo-content",
+        "priority": "high",
+        "canAuto": true,
+        "done": false,
+        "status": "active",
+        "lastCheck": "2026-12-07T14:24:12+03:30",
+        "note": "صف هاب فروشگاه آماده؛ نیاز بریف و انتشار"
+      },
       {
         "text": "دیپلوی edge overrides در proxy.ts",
         "area": "فرانت Next",
@@ -5338,7 +5437,7 @@ window.SARVEMOSAVAR_SEO = {
   ],
   "workKeywordsCluster": {
     "updatedAtFa": "2026/12/07",
-    "verdict": "پوشش صفحه هدف از کارهای فنی/آن‌پیج جدا است — سبز یعنی صفحه زنده است، خاکستری یعنی هنوز کار محتوا مانده",
+    "verdict": "تسک‌های غنی‌سازی کلاستر به اقدام فوری و کارهای اولویت‌دار اضافه شد",
     "summary": {
       "strong": 37,
       "todo": 10,
@@ -5350,12 +5449,12 @@ window.SARVEMOSAVAR_SEO = {
         "where": "/shop/products/paper-label"
       },
       {
-        "title": "کلاستر محتوا UV-DTF / ژله‌ای / اموال",
-        "where": "بلاگ + فروشگاه"
+        "title": "کلاستر UV-DTF محتوا + لینک داخلی",
+        "where": "بلاگ + /shop"
       },
       {
-        "title": "دیپلوی soft-404 بلاگ",
-        "where": "فرانت Next"
+        "title": "کلاستر ژله‌ای / شفاف / اموال-VOID",
+        "where": "محتوا + /shop"
       }
     ],
     "items": [

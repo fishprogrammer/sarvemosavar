@@ -1366,7 +1366,7 @@
       </section>
 
       <section class="block" id="allKeywordsBlock">
-        <h2>همه کیوردهای برنامه (۱۷۱)</h2>
+        <h2>همه کیوردهای برنامه (۵۰)</h2>
         <p class="section-lead">لیست کامل قرارداد · سبز = انجام‌شده · خاکستری = باقی‌مانده</p>
         <div class="kw-summary" id="kwSummary"></div>
         <div class="kw-legend">
@@ -1400,7 +1400,7 @@
       </section>
 
       <section class="block">
-        <h2>پوشش ماهانهٔ ۱۷۱ کیورد</h2>
+        <h2>پوشش ماهانهٔ ۵۰ کیورد</h2>
         <p class="section-lead">قرارداد ۲۰ آبان تا ۲۰ اسفند ۱۴۰۵ · هاب مشترک مجاز است، ولی هر کیورد باید URL هدف داشته باشد</p>
         <table class="data">
           <thead>
@@ -2532,6 +2532,24 @@
     }
 
     let kwFilter = "all";
+    function ensureAllKeywords() {
+      if (Array.isArray(D.allKeywords) && D.allKeywords.length) return D.allKeywords;
+      const src = Array.isArray(D.keywords) ? D.keywords : [];
+      return src.map((k, i) => ({
+        id: k.id || i + 1,
+        kw: k.kw || k.query || "—",
+        cat: k.cat || k.type || "GSC",
+        type: k.type || "gsc-opp",
+        pri: k.pri || "P1",
+        page: k.page || "—",
+        status: k.status || "—",
+        month: k.month || "—",
+        done: !!k.done,
+        gscClicks: k.clicks,
+        gscImpressions: k.impressions,
+      }));
+    }
+
 
     function pctFa(x) {
       if (x == null || x === "") return "—";
@@ -2596,7 +2614,7 @@
     }
 
     function renderAllKeywords() {
-      const items = D.allKeywords || [];
+      const items = ensureAllKeywords();
       const meta = D.allKeywordsMeta || {
         total: items.length,
         done: items.filter((x) => x.done).length,
@@ -2690,7 +2708,7 @@
             <td><strong>${plan.reduce((s, r) => s + r.p2, 0)}</strong></td>
             <td><strong>${plan.reduce((s, r) => s + r.p3, 0)}</strong></td>
             <td><strong>${plan.reduce((s, r) => s + r.p0 + r.p1 + r.p2 + r.p3, 0)}</strong></td>
-            <td>هدف قرارداد: ${(D.meta && D.meta.keywordsTotal) || 171}/${(D.meta && D.meta.keywordsTotal) || 171} · انجام‌شده الان: ${(D.allKeywordsMeta && D.allKeywordsMeta.done) || "—"}</td>
+            <td>هدف قرارداد: ${(D.meta && D.meta.keywordsTotal) || 50}/${(D.meta && D.meta.keywordsTotal) || 50} · انجام‌شده الان: ${(D.allKeywordsMeta && D.allKeywordsMeta.done) || "—"}</td>
           </tr>`;
       }
 

@@ -12,12 +12,12 @@ window.SARVEMOSAVAR_SEO = {
     "contractLabel": "۲۰ آبان ۱۴۰۵ تا ۲۰ اسفند ۱۴۰۵",
     "months": 4,
     "monthsLabel": "۴ ماه (۲۰ آبان تا ۲۰ اسفند ۱۴۰۵)",
-    "keywordsTotal": 46,
+    "keywordsTotal": 50,
     "manager": "تیم SEO",
     "phase": 2,
     "phaseLabel": "فاز ۲ — Product schema + فرصت‌های GSC",
     "updatedAtFa": "2026/12/07",
-    "updatedAt": "2026-12-07T13:57:36+03:30",
+    "updatedAt": "2026-12-07T14:00:46+03:30",
     "agentsCount": 6,
     "workplanNote": "ممیزی ۶۱ · soft-404 بلاگ نیاز دیپلوی · CNI/Validate Pending · غنی‌سازی paper-label",
     "phone": "09905198600",
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "فیکس تب کیورد 2026/12/07 — لیست 50 کیورد نمایش داده می‌شود (قبلاً تیتر اشتباه ۱۷۱ از قالب بابایی بود و allKeywords خالی بود)",
     "Audit sync 2026-12-07 13:55 — 18 files",
     "ممیزی زنده 2026/12/07 نمره ۶۱ — leble-paper→paper-label ۳۰۱ زنده · ۴ بلاگ مرده هنوز soft-404 (Duplicate/canonical) تا دیپلوی فرانت · CNI facet/feed Validate Pending · PDP کاغذی نازک vs هاب ایران‌کهن · LCP خانه ضعیف",
     "leble-paper 2026/12/07 — اسلاگ تایپی؛ GSC noindex نبود (سطل Page with redirect). CRM /products/leble-paper→paper-label. فرانت محلی: next.config + proxy تک‌پرش + soft-404→notFound/noindex — نیاز دیپلوی. هدف صحیح /shop/products/paper-label ایندکس‌پذیر است.",
@@ -125,10 +126,9 @@ window.SARVEMOSAVAR_SEO = {
     "Edge deploy verified 2026/12/05 13:51 — 19 priority 404/soft-404 URLs now 301 (بک‌لایت/سولیت/هولوگرام/هدف‌های مرده PDP/wp-login/blog junk)",
     "GSC live 2026-12-05 — Indexed 48 / Not 305 · 404:54 Failed · CNI:107 Failed · noindex:25 · باقی ۴۰۴ زنده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا · edge overrides در proxy.ts آماده دیپلوی",
     "Content briefs از GSC Excel ۳۰/۱۱ بازسازی شد · ۴ خوشه صف تولید محتوا",
-    "GSC Queries live 2026-11-30 — 373 کلیک · 3680 نمایش · 46 فرصت محتوا · خوشه‌ها: UV-DTF / ژله‌ای-شفاف / اموال-VOID / چاپ اصفهان",
-    "GSC live 2026-11-25 — 305 کلیک · 2.98K نمایش · CTR 10.2% · pos 27.3 · Indexed 53 / Not 290 · 404&CNI Failed"
+    "GSC Queries live 2026-11-30 — 373 کلیک · 3680 نمایش · 46 فرصت محتوا · خوشه‌ها: UV-DTF / ژله‌ای-شفاف / اموال-VOID / چاپ اصفهان"
   ],
-  "updatedAt": "2026-12-07T13:57:36+03:30",
+  "updatedAt": "2026-12-07T14:00:46+03:30",
   "lastAuditSync": {
     "at": "2026-12-07T13:55:55+03:30",
     "files": [
@@ -4473,5 +4473,1779 @@ window.SARVEMOSAVAR_SEO = {
       "CNI ۱۰۷ تا وقتی لینک SSR در هاب‌ها لایو نشود کند پیش می‌رود",
       "داشبورد صحیح: https://fishprogrammer.github.io/sarvemosavar/"
     ]
-  }
+  },
+  "allKeywords": [
+    {
+      "id": 1,
+      "kw": "uv dtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 45,
+      "gscPosition": 7.8
+    },
+    {
+      "id": 2,
+      "kw": "uvdtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 3,
+      "gscImpressions": 88,
+      "gscPosition": 8.8
+    },
+    {
+      "id": 3,
+      "kw": "برچسب uv dtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 55,
+      "gscPosition": 31.4
+    },
+    {
+      "id": 4,
+      "kw": "برچسب uvdtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 47,
+      "gscPosition": 73.9
+    },
+    {
+      "id": 5,
+      "kw": "برچسب اموال",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 74,
+      "gscPosition": 19.2
+    },
+    {
+      "id": 6,
+      "kw": "خرید لیبل ژله ای",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 68,
+      "gscPosition": 20.6
+    },
+    {
+      "id": 7,
+      "kw": "سرو مصور",
+      "cat": "برند",
+      "type": "برند",
+      "pri": "P0",
+      "page": "/",
+      "status": "پوشش زنده",
+      "note": "پوشش زنده",
+      "phase": "1",
+      "month": "1",
+      "done": true,
+      "gscClicks": 171,
+      "gscImpressions": 275,
+      "gscPosition": 1.2
+    },
+    {
+      "id": 8,
+      "kw": "طراحی لیبل و بسته‌بندی",
+      "cat": "خدمت",
+      "type": "تجاری",
+      "pri": "P0",
+      "page": "/",
+      "status": "پوشش زنده",
+      "note": "پوشش زنده",
+      "phase": "1",
+      "month": "1",
+      "done": true,
+      "gscClicks": null,
+      "gscImpressions": null,
+      "gscPosition": null
+    },
+    {
+      "id": 9,
+      "kw": "قیمت چاپ uv dtf",
+      "cat": "UV-DTF / یووی دی‌تی‌اف",
+      "type": "brief",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "بریف محتوا",
+      "note": "تولید/تقویت «UV-DTF / یووی دی‌تی‌اف»: تعریف، کاربرد لیبل برجسته/طلایی، چاپ اصفهان، قیمت، CTA فرم لیبل · کیوردهای GSC: لی",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": null,
+      "gscImpressions": null,
+      "gscPosition": null
+    },
+    {
+      "id": 10,
+      "kw": "لیبل dtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 110,
+      "gscPosition": 34.0
+    },
+    {
+      "id": 11,
+      "kw": "لیبل pvc",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 54,
+      "gscPosition": 39.9
+    },
+    {
+      "id": 12,
+      "kw": "لیبل uv dtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 1,
+      "gscImpressions": 128,
+      "gscPosition": 17.6
+    },
+    {
+      "id": 13,
+      "kw": "لیبل uvdtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 79,
+      "gscPosition": 57.4
+    },
+    {
+      "id": 14,
+      "kw": "لیبل اموال",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 1,
+      "gscImpressions": 79,
+      "gscPosition": 17.4
+    },
+    {
+      "id": 15,
+      "kw": "لیبل برجسته uv dtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 74,
+      "gscPosition": 25.1
+    },
+    {
+      "id": 16,
+      "kw": "لیبل شفاف",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 1,
+      "gscImpressions": 52,
+      "gscPosition": 44.7
+    },
+    {
+      "id": 17,
+      "kw": "لیبل پشت چسبدار",
+      "cat": "محصول",
+      "type": "تجاری",
+      "pri": "P0",
+      "page": "/shop/products/paper-label",
+      "status": "غنی‌سازی PDP",
+      "note": "غنی‌سازی PDP",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": null,
+      "gscImpressions": null,
+      "gscPosition": null
+    },
+    {
+      "id": 18,
+      "kw": "لیبل ژله ای",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 1,
+      "gscImpressions": 50,
+      "gscPosition": 24.7
+    },
+    {
+      "id": 19,
+      "kw": "لیبل گچی",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 79,
+      "gscPosition": 24.6
+    },
+    {
+      "id": 20,
+      "kw": "لیبل یو وی دی تی اف",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 55,
+      "gscPosition": 62.9
+    },
+    {
+      "id": 21,
+      "kw": "لیبل یووی",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 67,
+      "gscPosition": 58.9
+    },
+    {
+      "id": 22,
+      "kw": "لیبل یووی دی تی اف",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 75,
+      "gscPosition": 60.1
+    },
+    {
+      "id": 23,
+      "kw": "چاپ dtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 78,
+      "gscPosition": 42.6
+    },
+    {
+      "id": 24,
+      "kw": "چاپ uv dtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 91,
+      "gscPosition": 54.8
+    },
+    {
+      "id": 25,
+      "kw": "چاپ uv dtf اصفهان",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 65,
+      "gscPosition": 33.7
+    },
+    {
+      "id": 26,
+      "kw": "چاپ uv dtf در اصفهان",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 47,
+      "gscPosition": 45.0
+    },
+    {
+      "id": 27,
+      "kw": "چاپ uv dtf طلایی",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 44,
+      "gscPosition": 25.4
+    },
+    {
+      "id": 28,
+      "kw": "چاپ uvdtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 57,
+      "gscPosition": 46.5
+    },
+    {
+      "id": 29,
+      "kw": "چاپ uvdtf طلایی",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 46,
+      "gscPosition": 47.6
+    },
+    {
+      "id": 30,
+      "kw": "چاپ دیجیتال اصفهان",
+      "cat": "خدمت",
+      "type": "تجاری",
+      "pri": "P0",
+      "page": "/",
+      "status": "پوشش زنده",
+      "note": "پوشش زنده",
+      "phase": "1",
+      "month": "1",
+      "done": true,
+      "gscClicks": null,
+      "gscImpressions": null,
+      "gscPosition": null
+    },
+    {
+      "id": 31,
+      "kw": "چاپ لیبل dtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 84,
+      "gscPosition": 63.0
+    },
+    {
+      "id": 32,
+      "kw": "چاپ لیبل uv dtf",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 73,
+      "gscPosition": 60.0
+    },
+    {
+      "id": 33,
+      "kw": "چاپ لیبل اصفهان",
+      "cat": "خدمت",
+      "type": "تجاری",
+      "pri": "P0",
+      "page": "/shop",
+      "status": "تقویت هاب",
+      "note": "تقویت هاب",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": null,
+      "gscImpressions": null,
+      "gscPosition": null
+    },
+    {
+      "id": 34,
+      "kw": "اموال داری بارکد",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 12,
+      "gscPosition": 75.7
+    },
+    {
+      "id": 35,
+      "kw": "قیمت لیبل یووی",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 22,
+      "gscPosition": 57.6
+    },
+    {
+      "id": 36,
+      "kw": "لیبل void",
+      "cat": "محصول",
+      "type": "تجاری",
+      "pri": "P1",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "صف محتوا",
+      "phase": "3",
+      "month": "3",
+      "done": false,
+      "gscClicks": null,
+      "gscImpressions": null,
+      "gscPosition": null
+    },
+    {
+      "id": 37,
+      "kw": "لیبل برجسته",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 12,
+      "gscPosition": 52.8
+    },
+    {
+      "id": 38,
+      "kw": "لیبل شفاف شیشه ای",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 32,
+      "gscPosition": 58.8
+    },
+    {
+      "id": 39,
+      "kw": "لیبل پی وی سی",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 1,
+      "gscImpressions": 27,
+      "gscPosition": 52.0
+    },
+    {
+      "id": 40,
+      "kw": "لیبل کاغذی",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/shop/products/paper-label",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 23,
+      "gscPosition": 32.4
+    },
+    {
+      "id": 41,
+      "kw": "چاپ dtf اصفهان",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 33,
+      "gscPosition": 45.2
+    },
+    {
+      "id": 42,
+      "kw": "چاپ uv dtf چیست",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 12,
+      "gscPosition": 33.8
+    },
+    {
+      "id": 43,
+      "kw": "چاپ لیبل اموال فوری",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 29,
+      "gscPosition": 53.0
+    },
+    {
+      "id": 44,
+      "kw": "چاپ لیبل ژله ای",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 15,
+      "gscPosition": 37.4
+    },
+    {
+      "id": 45,
+      "kw": "چاپ لیبل کاغذی",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/shop/products/paper-label",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 18,
+      "gscPosition": 57.7
+    },
+    {
+      "id": 46,
+      "kw": "چاپ یو وی دی تی اف",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 12,
+      "gscPosition": 56.2
+    },
+    {
+      "id": 47,
+      "kw": "چاپ یووی دی تی اف",
+      "cat": "GSC",
+      "type": "gsc-opp",
+      "pri": "P1",
+      "page": "/shop",
+      "status": "صف محتوا",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 0,
+      "gscImpressions": 16,
+      "gscPosition": 88.6
+    },
+    {
+      "id": 48,
+      "kw": "sarvemosavar",
+      "cat": "GSC",
+      "type": "query",
+      "pri": "P2",
+      "page": "/shop",
+      "status": "مانیتور GSC",
+      "note": "از topQueries",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 9,
+      "gscImpressions": 16,
+      "gscPosition": 1.44
+    },
+    {
+      "id": 49,
+      "kw": "لیبل uv dtf چیست",
+      "cat": "GSC",
+      "type": "query",
+      "pri": "P2",
+      "page": "/shop",
+      "status": "مانیتور GSC",
+      "note": "از topQueries",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 1,
+      "gscImpressions": 12,
+      "gscPosition": 7.5
+    },
+    {
+      "id": 50,
+      "kw": "چاپ سرو",
+      "cat": "GSC",
+      "type": "query",
+      "pri": "P2",
+      "page": "/shop",
+      "status": "مانیتور GSC",
+      "note": "از topQueries",
+      "phase": "2",
+      "month": "2",
+      "done": false,
+      "gscClicks": 9,
+      "gscImpressions": 10,
+      "gscPosition": 1.3
+    }
+  ],
+  "allKeywordsMeta": {
+    "total": 50,
+    "done": 3,
+    "pending": 47,
+    "byPriority": {
+      "P0": {
+        "total": 33,
+        "done": 3,
+        "pending": 30
+      },
+      "P1": {
+        "total": 14,
+        "done": 0,
+        "pending": 14
+      },
+      "P2": {
+        "total": 3,
+        "done": 0,
+        "pending": 3
+      },
+      "P3": {
+        "total": 0,
+        "done": 0,
+        "pending": 0
+      }
+    },
+    "source": "GSC keywords + contentBriefs + core brand/service seeds",
+    "updatedAt": "2026-12-07T14:00:46+03:30"
+  },
+  "keywordBuckets": [
+    {
+      "id": "P0",
+      "label": "اولویت فوری",
+      "count": 33,
+      "action": "صفحه هدف + عنوان/اسکیما"
+    },
+    {
+      "id": "P1",
+      "label": "رشد نزدیک",
+      "count": 14,
+      "action": "محتوا / تقویت داخلی"
+    },
+    {
+      "id": "P2",
+      "label": "کلاستر ماه بعد",
+      "count": 3,
+      "action": "بریف محتوا"
+    },
+    {
+      "id": "P3",
+      "label": "بلندمدت",
+      "count": 0,
+      "action": "مانیتور GSC"
+    }
+  ],
+  "workKeywordsCluster": {
+    "updatedAtFa": "2026/12/07",
+    "verdict": "صف P0/P1 از لیست برنامه + GSC",
+    "summary": {
+      "strong": 3,
+      "todo": 44,
+      "total": 47
+    },
+    "actions": [
+      {
+        "title": "غنی‌سازی PDP کاغذی در برابر هاب رقیب",
+        "where": "/shop/products/paper-label"
+      },
+      {
+        "title": "کلاستر UV-DTF / ژله‌ای / اموال",
+        "where": "محتوا + فروشگاه"
+      },
+      {
+        "title": "دیپلوی soft-404 بلاگ برای ایندکس تمیز",
+        "where": "فرانت Next"
+      }
+    ],
+    "items": [
+      {
+        "kw": "uv dtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 45,
+        "position": 7.8,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "uvdtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 3,
+        "impressions": 88,
+        "position": 8.8,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "برچسب uv dtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 55,
+        "position": 31.4,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "برچسب uvdtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 47,
+        "position": 73.9,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "برچسب اموال",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 74,
+        "position": 19.2,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "خرید لیبل ژله ای",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 68,
+        "position": 20.6,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "سرو مصور",
+        "priority": "P0",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "انجام‌شده",
+        "rankBucket": "برند · برند",
+        "page": "/",
+        "clicks": 171,
+        "impressions": 275,
+        "position": 1.2,
+        "ctr": null,
+        "actions": [
+          "پوشش زنده"
+        ]
+      },
+      {
+        "kw": "طراحی لیبل و بسته‌بندی",
+        "priority": "P0",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "انجام‌شده",
+        "rankBucket": "خدمت · تجاری",
+        "page": "/",
+        "clicks": null,
+        "impressions": null,
+        "position": null,
+        "ctr": null,
+        "actions": [
+          "پوشش زنده"
+        ]
+      },
+      {
+        "kw": "قیمت چاپ uv dtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "UV-DTF / یووی دی‌تی‌اف · brief",
+        "page": "/shop",
+        "clicks": null,
+        "impressions": null,
+        "position": null,
+        "ctr": null,
+        "actions": [
+          "تولید/تقویت «UV-DTF / یووی دی‌تی‌اف»: تعریف، کاربرد لیبل برجسته/طلایی، چاپ اصفهان، قیمت، CTA فرم لیبل · کیوردهای GSC: لی",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل dtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 110,
+        "position": 34.0,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل pvc",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 54,
+        "position": 39.9,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل uv dtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 1,
+        "impressions": 128,
+        "position": 17.6,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل uvdtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 79,
+        "position": 57.4,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل اموال",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 1,
+        "impressions": 79,
+        "position": 17.4,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل برجسته uv dtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 74,
+        "position": 25.1,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل شفاف",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 1,
+        "impressions": 52,
+        "position": 44.7,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل پشت چسبدار",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "محصول · تجاری",
+        "page": "/shop/products/paper-label",
+        "clicks": null,
+        "impressions": null,
+        "position": null,
+        "ctr": null,
+        "actions": [
+          "غنی‌سازی PDP",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل ژله ای",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 1,
+        "impressions": 50,
+        "position": 24.7,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل گچی",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 79,
+        "position": 24.6,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل یو وی دی تی اف",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 55,
+        "position": 62.9,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل یووی",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 67,
+        "position": 58.9,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل یووی دی تی اف",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 75,
+        "position": 60.1,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ dtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 78,
+        "position": 42.6,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ uv dtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 91,
+        "position": 54.8,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ uv dtf اصفهان",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/",
+        "clicks": 0,
+        "impressions": 65,
+        "position": 33.7,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ uv dtf در اصفهان",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/",
+        "clicks": 0,
+        "impressions": 47,
+        "position": 45.0,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ uv dtf طلایی",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 44,
+        "position": 25.4,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ uvdtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 57,
+        "position": 46.5,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ uvdtf طلایی",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 46,
+        "position": 47.6,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ دیجیتال اصفهان",
+        "priority": "P0",
+        "done": true,
+        "coverage": "strong",
+        "coverageFa": "انجام‌شده",
+        "rankBucket": "خدمت · تجاری",
+        "page": "/",
+        "clicks": null,
+        "impressions": null,
+        "position": null,
+        "ctr": null,
+        "actions": [
+          "پوشش زنده"
+        ]
+      },
+      {
+        "kw": "چاپ لیبل dtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 84,
+        "position": 63.0,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ لیبل uv dtf",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 73,
+        "position": 60.0,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ لیبل اصفهان",
+        "priority": "P0",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "خدمت · تجاری",
+        "page": "/shop",
+        "clicks": null,
+        "impressions": null,
+        "position": null,
+        "ctr": null,
+        "actions": [
+          "تقویت هاب",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "اموال داری بارکد",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 12,
+        "position": 75.7,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "قیمت لیبل یووی",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 22,
+        "position": 57.6,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل void",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "محصول · تجاری",
+        "page": "/shop",
+        "clicks": null,
+        "impressions": null,
+        "position": null,
+        "ctr": null,
+        "actions": [
+          "صف محتوا",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل برجسته",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 12,
+        "position": 52.8,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل شفاف شیشه ای",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 32,
+        "position": 58.8,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل پی وی سی",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 1,
+        "impressions": 27,
+        "position": 52.0,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "لیبل کاغذی",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop/products/paper-label",
+        "clicks": 0,
+        "impressions": 23,
+        "position": 32.4,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ dtf اصفهان",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/",
+        "clicks": 0,
+        "impressions": 33,
+        "position": 45.2,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ uv dtf چیست",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 12,
+        "position": 33.8,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ لیبل اموال فوری",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 29,
+        "position": 53.0,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ لیبل ژله ای",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 15,
+        "position": 37.4,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ لیبل کاغذی",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop/products/paper-label",
+        "clicks": 0,
+        "impressions": 18,
+        "position": 57.7,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ یو وی دی تی اف",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 12,
+        "position": 56.2,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      },
+      {
+        "kw": "چاپ یووی دی تی اف",
+        "priority": "P1",
+        "done": false,
+        "coverage": "todo",
+        "coverageFa": "نیاز کار",
+        "rankBucket": "GSC · gsc-opp",
+        "page": "/shop",
+        "clicks": 0,
+        "impressions": 16,
+        "position": 88.6,
+        "ctr": null,
+        "actions": [
+          "فرصت محتوا / CTR پایین · رتبه ضعیف",
+          "تقویت صفحه هدف / لینک داخلی"
+        ]
+      }
+    ]
+  },
+  "goldenKeywords": [
+    {
+      "kw": "سرو مصور",
+      "page": "/",
+      "status": "ok",
+      "note": "پوشش زنده"
+    },
+    {
+      "kw": "چاپ دیجیتال اصفهان",
+      "page": "/",
+      "status": "ok",
+      "note": "پوشش زنده"
+    },
+    {
+      "kw": "لیبل کاغذی",
+      "page": "/shop/products/paper-label",
+      "status": "todo",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+    },
+    {
+      "kw": "لیبل uv dtf",
+      "page": "/shop",
+      "status": "todo",
+      "note": "فرصت محتوا / CTR پایین"
+    },
+    {
+      "kw": "لیبل ژله ای",
+      "page": "/shop",
+      "status": "todo",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+    },
+    {
+      "kw": "لیبل اموال",
+      "page": "/shop",
+      "status": "todo",
+      "note": "فرصت محتوا / CTR پایین"
+    },
+    {
+      "kw": "لیبل شفاف",
+      "page": "/shop",
+      "status": "todo",
+      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف"
+    },
+    {
+      "kw": "چاپ لیبل اصفهان",
+      "page": "/shop",
+      "status": "todo",
+      "note": "تقویت هاب"
+    },
+    {
+      "kw": "لیبل پشت چسبدار",
+      "page": "/shop/products/paper-label",
+      "status": "todo",
+      "note": "غنی‌سازی PDP"
+    },
+    {
+      "kw": "طراحی لیبل و بسته‌بندی",
+      "page": "/",
+      "status": "ok",
+      "note": "پوشش زنده"
+    }
+  ],
+  "keywordCoveragePlan": [
+    {
+      "month": 1,
+      "p0": 8,
+      "p1": 4,
+      "p2": 2,
+      "p3": 0,
+      "note": "آبان–آذر · برند + هسته خدمت"
+    },
+    {
+      "month": 2,
+      "p0": 10,
+      "p1": 8,
+      "p2": 4,
+      "p3": 0,
+      "note": "آذر · فرصت GSC + Product"
+    },
+    {
+      "month": 3,
+      "p0": 4,
+      "p1": 6,
+      "p2": 6,
+      "p3": 2,
+      "note": "دی · کلاستر لیبل/UV"
+    },
+    {
+      "month": 4,
+      "p0": 2,
+      "p1": 4,
+      "p2": 2,
+      "p3": 2,
+      "note": "بهمن–اسفند · CTR و تثبیت (هدف ≈50)"
+    }
+  ]
 };

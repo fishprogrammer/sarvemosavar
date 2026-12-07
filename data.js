@@ -17,7 +17,7 @@ window.SARVEMOSAVAR_SEO = {
     "phase": 2,
     "phaseLabel": "فاز ۲ — Product schema + فرصت‌های GSC",
     "updatedAtFa": "2026/12/07",
-    "updatedAt": "2026-12-07T14:09:53+03:30",
+    "updatedAt": "2026-12-07T14:14:14+03:30",
     "agentsCount": 6,
     "workplanNote": "کیورد: 40/50 پوشش صفحه هدف · باقی = غنی‌سازی محتوا",
     "phone": "09905198600",
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "فیکس لیبل کاغذی 2026/12/07 — PDP زنده است؛ «نیاز کار» فقط به CTR/رتبه اشاره داشت نه نبود صفحه",
     "فیکس وضعیت کیورد 2026/12/07 — انجام‌شده یعنی پوشش صفحه هدف زنده (40/50)؛ صفر قبلی به‌خاطر تعریف اشتباه بود نه بی‌کاری",
     "فیکس تب کیورد 2026/12/07 — لیست 50 کیورد نمایش داده می‌شود (قبلاً تیتر اشتباه ۱۷۱ از قالب بابایی بود و allKeywords خالی بود)",
     "Audit sync 2026-12-07 13:55 — 18 files",
@@ -125,10 +126,9 @@ window.SARVEMOSAVAR_SEO = {
     "SEO Studio sync 2026/12/05 14:05: 22 create + 13 update (هولوگرام→hologram, dead PDP retargets, بک‌لایت/فلکس/کتد/…)",
     "Validate Fix ۴۰۴ restarted 2026/12/05 13:55 — Pending 54 · Failed 0 · examples already 301 live",
     "Edge deploy verified 2026/12/05 13:51 — 19 priority 404/soft-404 URLs now 301 (بک‌لایت/سولیت/هولوگرام/هدف‌های مرده PDP/wp-login/blog junk)",
-    "GSC live 2026-12-05 — Indexed 48 / Not 305 · 404:54 Failed · CNI:107 Failed · noindex:25 · باقی ۴۰۴ زنده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا · edge overrides در proxy.ts آماده دیپلوی",
-    "Content briefs از GSC Excel ۳۰/۱۱ بازسازی شد · ۴ خوشه صف تولید محتوا"
+    "GSC live 2026-12-05 — Indexed 48 / Not 305 · 404:54 Failed · CNI:107 Failed · noindex:25 · باقی ۴۰۴ زنده: بک‌لایت/سولیت/فتوگلاسه/ونیل‌براق/سلام‌دنیا · edge overrides در proxy.ts آماده دیپلوی"
   ],
-  "updatedAt": "2026-12-07T14:09:53+03:30",
+  "updatedAt": "2026-12-07T14:14:14+03:30",
   "lastAuditSync": {
     "at": "2026-12-07T13:55:55+03:30",
     "files": [
@@ -513,11 +513,13 @@ window.SARVEMOSAVAR_SEO = {
       "kw": "لیبل کاغذی",
       "pri": "P1",
       "type": "gsc-opp",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش زنده",
+      "note": "PDP زنده + ایندکس‌پذیر · CTR/رتبه هنوز جای رشد",
       "impressions": 23,
       "clicks": 0,
-      "position": 32.4
+      "position": 32.4,
+      "page": "/shop/products/paper-label",
+      "done": true
     },
     {
       "id": 33,
@@ -535,11 +537,13 @@ window.SARVEMOSAVAR_SEO = {
       "kw": "چاپ لیبل کاغذی",
       "pri": "P1",
       "type": "gsc-opp",
-      "status": "صف محتوا",
-      "note": "فرصت محتوا / CTR پایین · رتبه ضعیف",
+      "status": "پوشش زنده",
+      "note": "PDP زنده · CTR/رتبه هنوز جای رشد",
       "impressions": 18,
       "clicks": 0,
-      "position": 57.7
+      "position": 57.7,
+      "page": "/shop/products/paper-label",
+      "done": true
     },
     {
       "id": 35,
@@ -5107,7 +5111,7 @@ window.SARVEMOSAVAR_SEO = {
       "pri": "P1",
       "page": "/shop/products/paper-label",
       "status": "پوشش زنده",
-      "note": "PDP زنده + ایندکس‌پذیر",
+      "note": "PDP زنده + ایندکس‌پذیر · CTR/رتبه هنوز جای رشد",
       "phase": "2",
       "month": "2",
       "done": true,
@@ -5187,7 +5191,7 @@ window.SARVEMOSAVAR_SEO = {
       "pri": "P1",
       "page": "/shop/products/paper-label",
       "status": "پوشش زنده",
-      "note": "PDP زنده",
+      "note": "PDP زنده · CTR/رتبه هنوز جای رشد",
       "phase": "2",
       "month": "2",
       "done": true,
@@ -5959,7 +5963,7 @@ window.SARVEMOSAVAR_SEO = {
         "impressions": 23,
         "position": 32.4,
         "actions": [
-          "PDP زنده + ایندکس‌پذیر"
+          "PDP زنده + ایندکس‌پذیر · CTR/رتبه هنوز جای رشد"
         ]
       },
       {
@@ -6035,7 +6039,7 @@ window.SARVEMOSAVAR_SEO = {
         "impressions": 18,
         "position": 57.7,
         "actions": [
-          "PDP زنده"
+          "PDP زنده · CTR/رتبه هنوز جای رشد"
         ]
       },
       {
@@ -6089,7 +6093,7 @@ window.SARVEMOSAVAR_SEO = {
       "kw": "لیبل کاغذی",
       "page": "/shop/products/paper-label",
       "status": "live",
-      "note": "PDP زنده + ایندکس‌پذیر"
+      "note": "PDP زنده + ایندکس‌پذیر · CTR/رتبه هنوز جای رشد"
     },
     {
       "kw": "لیبل uv dtf",

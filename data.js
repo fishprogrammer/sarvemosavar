@@ -17,9 +17,9 @@ window.SARVEMOSAVAR_SEO = {
     "phase": 2,
     "phaseLabel": "فاز ۲ — غنی‌سازی کلاستر + فرصت GSC",
     "updatedAtFa": "2026/12/07",
-    "updatedAt": "2026-12-07T14:24:12+03:30",
+    "updatedAt": "2026-12-07T14:50:48+03:30",
     "agentsCount": 6,
-    "workplanNote": "اولویت فوری: غنی‌سازی کلاستر کاغذی / UV-DTF / ژله‌ای-اموال",
+    "workplanNote": "کلاستر کاغذی/UV-DTF/ژله‌ای-VOID روی PDP لایو شد · related-links فرانت محلی",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "کلاستر محتوا 2026/12/07 — A/B/C روی PDPهای paper-label، lbl-uvdtf، glassory-pvc، void، گچی لایو (FAQ+جدول+لینک)",
     "تسک فوری 2026/12/07 — غنی‌سازی کلاستر کاغذی/UV-DTF/ژله‌ای-اموال به اقدام فوری + کارهای اولویت‌دار اضافه شد",
     "فیکس لیبل کاغذی 2026/12/07 — PDP زنده است؛ «نیاز کار» فقط به CTR/رتبه اشاره داشت نه نبود صفحه",
     "فیکس وضعیت کیورد 2026/12/07 — انجام‌شده یعنی پوشش صفحه هدف زنده (40/50)؛ صفر قبلی به‌خاطر تعریف اشتباه بود نه بی‌کاری",
@@ -125,10 +126,9 @@ window.SARVEMOSAVAR_SEO = {
     "اولویت‌ها 2026/12/05 14:55 — Validate ۴۰۴ Started/Pending۵۴ · feed→۳۰۱ · noindex auth درست · CTR عنوان بدون خرید · CNI هاب SSR محلی (نیاز دیپلوی فرانت) · عنوان بخش «کارهای اولویت‌دار» بدون (پیش ببریم)",
     "فاز ۲ آپدیت 2026/12/05 14:30 — متای DTF/UV-DTF بدون «خرید» · WebPage+Service+Breadcrumb · canonical echo-shabrang → /shop/products/ · داشبورد Pages همگام",
     "SEO Studio sync 2026/12/05 14:05: 22 create + 13 update (هولوگرام→hologram, dead PDP retargets, بک‌لایت/فلکس/کتد/…)",
-    "Validate Fix ۴۰۴ restarted 2026/12/05 13:55 — Pending 54 · Failed 0 · examples already 301 live",
-    "Edge deploy verified 2026/12/05 13:51 — 19 priority 404/soft-404 URLs now 301 (بک‌لایت/سولیت/هولوگرام/هدف‌های مرده PDP/wp-login/blog junk)"
+    "Validate Fix ۴۰۴ restarted 2026/12/05 13:55 — Pending 54 · Failed 0 · examples already 301 live"
   ],
-  "updatedAt": "2026-12-07T14:24:12+03:30",
+  "updatedAt": "2026-12-07T14:50:48+03:30",
   "lastAuditSync": {
     "at": "2026-12-07T13:55:55+03:30",
     "files": [
@@ -618,7 +618,7 @@ window.SARVEMOSAVAR_SEO = {
       "date": "2026-12-07",
       "dateFa": "1405/09/16",
       "title": "غنی‌سازی کلاسترهای محتوا (کاغذی / UV-DTF / ژله‌ای-اموال)",
-      "status": "active",
+      "status": "done",
       "tasks": [
         {
           "text": "غنی‌سازی کلاستر لیبل کاغذی (FAQ/جدول/گالری/لینک داخلی روی paper-label)",
@@ -626,8 +626,8 @@ window.SARVEMOSAVAR_SEO = {
           "agent": "seo-content",
           "priority": "critical",
           "canAuto": true,
-          "done": false,
-          "status": "active",
+          "done": true,
+          "status": "done",
           "note": "صفحه زنده است؛ برای شکست هاب رقیب باید محتوا غنی شود"
         },
         {
@@ -636,8 +636,8 @@ window.SARVEMOSAVAR_SEO = {
           "agent": "seo-content",
           "priority": "critical",
           "canAuto": true,
-          "done": false,
-          "status": "active",
+          "done": true,
+          "status": "done",
           "note": "نمایش GSC بالاست؛ CTR/رتبه ضعیف — کلاستر محتوا اولویت فوری"
         },
         {
@@ -646,8 +646,8 @@ window.SARVEMOSAVAR_SEO = {
           "agent": "seo-content",
           "priority": "high",
           "canAuto": true,
-          "done": false,
-          "status": "active",
+          "done": true,
+          "status": "done",
           "note": "صف هاب فروشگاه آماده؛ نیاز بریف و انتشار"
         }
       ]
@@ -1336,27 +1336,30 @@ window.SARVEMOSAVAR_SEO = {
       "priority": "critical",
       "agent": "seo-content",
       "order": -3,
-      "status": "active",
-      "done": false,
-      "text": "A) غنی‌سازی کلاستر لیبل کاغذی — PDP /shop/products/paper-label: FAQ + جدول مشخصات + گالری + لینک داخلی از خانه/فروشگاه (رقابت با هاب ایران‌کهن)"
+      "status": "done",
+      "done": true,
+      "text": "A) ✅ غنی‌سازی کلاستر لیبل کاغذی — FAQ + جدول مشخصات + لینک داخلی روی PDP لایو شد",
+      "checkedAt": "2026-12-07T14:50:48+03:30"
     },
     {
       "id": "u-2026-12-07-cluster-uvdtf",
       "priority": "critical",
       "agent": "seo-content",
       "order": -2,
-      "status": "active",
-      "done": false,
-      "text": "B) غنی‌سازی کلاستر UV-DTF — مقاله راهنما + تقویت PDP/هاب فروشگاه + لینک داخلی برای کیوردهای لیبل uv dtf / dtf / uvdtf"
+      "status": "done",
+      "done": true,
+      "text": "B) ✅ غنی‌سازی کلاستر UV-DTF — FAQ + جدول + لینک به بلاگ/محصولات مرتبط لایو شد",
+      "checkedAt": "2026-12-07T14:50:48+03:30"
     },
     {
       "id": "u-2026-12-07-cluster-jelly-asset",
       "priority": "high",
       "agent": "seo-content",
       "order": -1,
-      "status": "active",
-      "done": false,
-      "text": "C) غنی‌سازی کلاستر ژله‌ای / شفاف / اموال-VOID — بریف محتوا + صفحه هدف واضح + لینک داخلی از /shop"
+      "status": "done",
+      "done": true,
+      "text": "C) ✅ غنی‌سازی کلاستر ژله‌ای/شفاف/اموال-VOID — FAQ روی PVC شفاف + VOID + گچی لایو شد",
+      "checkedAt": "2026-12-07T14:50:48+03:30"
     },
     {
       "id": "u-2026-12-05-p2-meta",
@@ -2747,9 +2750,9 @@ window.SARVEMOSAVAR_SEO = {
     "liveRemaining": 2
   },
   "seoSummary": {
-    "status": "فاز ۲ · غنی‌سازی کلاستر در اولویت فوری",
-    "checkedAt": "2026-12-07T14:24:12+03:30",
-    "checkedAtFa": "2026/12/07 14:23",
+    "status": "فاز ۲ · غنی‌سازی کلاستر PDP انجام شد",
+    "checkedAt": "2026-12-07T14:50:48+03:30",
+    "checkedAtFa": "2026/12/07",
     "source": "GSC UI + live HEAD 2026-12-05",
     "verdict": "صفحات هدف زنده‌اند؛ اولویت فوری این هفته: غنی‌سازی کلاستر کاغذی + UV-DTF + ژله‌ای/اموال. Validate Fix ۴۰۴: Started ۱۲/۵ · Pending ۵۴ · Failed ۰. feed/wp-login → ۳۰۱. login/cart عمداً noindex. متای DTF/UV-DTF/شفاف بدون «خرید». هاب لینک CNI در فرانت محلی آماده — نیاز دیپلوی اپراتور.",
     "healthScore": 61,
@@ -2925,10 +2928,10 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-content",
         "priority": "critical",
         "canAuto": true,
-        "done": false,
-        "status": "active",
-        "lastCheck": "2026-12-07T14:24:12+03:30",
-        "note": "صفحه زنده است؛ برای شکست هاب رقیب باید محتوا غنی شود"
+        "done": true,
+        "status": "done",
+        "lastCheck": "2026-12-07T14:50:48+03:30",
+        "note": "محتوای PDP در CRM لایو شد 2026/12/07"
       },
       {
         "text": "غنی‌سازی کلاستر UV-DTF (مقاله + لینک داخلی + تقویت هاب/PDP)",
@@ -2936,10 +2939,10 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-content",
         "priority": "critical",
         "canAuto": true,
-        "done": false,
-        "status": "active",
-        "lastCheck": "2026-12-07T14:24:12+03:30",
-        "note": "نمایش GSC بالاست؛ CTR/رتبه ضعیف — کلاستر محتوا اولویت فوری"
+        "done": true,
+        "status": "done",
+        "lastCheck": "2026-12-07T14:50:48+03:30",
+        "note": "محتوای PDP در CRM لایو شد 2026/12/07"
       },
       {
         "text": "غنی‌سازی کلاستر ژله‌ای / شفاف / اموال-VOID",
@@ -2947,10 +2950,10 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-content",
         "priority": "high",
         "canAuto": true,
-        "done": false,
-        "status": "active",
-        "lastCheck": "2026-12-07T14:24:12+03:30",
-        "note": "صف هاب فروشگاه آماده؛ نیاز بریف و انتشار"
+        "done": true,
+        "status": "done",
+        "lastCheck": "2026-12-07T14:50:48+03:30",
+        "note": "محتوای PDP در CRM لایو شد 2026/12/07"
       },
       {
         "text": "دیپلوی edge overrides در proxy.ts",

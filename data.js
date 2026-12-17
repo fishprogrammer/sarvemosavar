@@ -16,10 +16,10 @@ window.SARVEMOSAVAR_SEO = {
     "manager": "تیم SEO",
     "phase": 2,
     "phaseLabel": "فاز ۲ — غنی‌سازی کلاستر + فرصت GSC",
-    "updatedAtFa": "2026/12/07",
-    "updatedAt": "2026-12-07T14:50:48+03:30",
+    "updatedAtFa": "2026/12/17",
+    "updatedAt": "2026-12-17T22:13:54+03:30",
     "agentsCount": 6,
-    "workplanNote": "کلاستر کاغذی/UV-DTF/ژله‌ای-VOID روی PDP لایو شد · related-links فرانت محلی",
+    "workplanNote": "۱۷/۱۲: ریدایرکت بلاگ مرده لایو · FAQ PDP لایو · دیپلوی RelatedLinks فوری",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "چک فوری 2026/12/17 — بلاگ‌های مرده ۳۰۱ · leble-paper ۳۰۱ · FAQ کلاستر لایو · RelatedLinks فرانت محلی بازسازی شد (نیاز دیپلوی) · داشبورد لوکال :8765",
     "کلاستر محتوا 2026/12/07 — A/B/C روی PDPهای paper-label، lbl-uvdtf، glassory-pvc، void، گچی لایو (FAQ+جدول+لینک)",
     "تسک فوری 2026/12/07 — غنی‌سازی کلاستر کاغذی/UV-DTF/ژله‌ای-اموال به اقدام فوری + کارهای اولویت‌دار اضافه شد",
     "فیکس لیبل کاغذی 2026/12/07 — PDP زنده است؛ «نیاز کار» فقط به CTR/رتبه اشاره داشت نه نبود صفحه",
@@ -125,10 +126,9 @@ window.SARVEMOSAVAR_SEO = {
     "leble-paper 2026/12/07 — اسلاگ تایپی؛ GSC noindex نبود (سطل Page with redirect). CRM /products/leble-paper→paper-label. فرانت محلی: next.config + proxy تک‌پرش + soft-404→notFound/noindex — نیاز دیپلوی. هدف صحیح /shop/products/paper-label ایندکس‌پذیر است.",
     "اولویت‌ها 2026/12/05 14:55 — Validate ۴۰۴ Started/Pending۵۴ · feed→۳۰۱ · noindex auth درست · CTR عنوان بدون خرید · CNI هاب SSR محلی (نیاز دیپلوی فرانت) · عنوان بخش «کارهای اولویت‌دار» بدون (پیش ببریم)",
     "فاز ۲ آپدیت 2026/12/05 14:30 — متای DTF/UV-DTF بدون «خرید» · WebPage+Service+Breadcrumb · canonical echo-shabrang → /shop/products/ · داشبورد Pages همگام",
-    "SEO Studio sync 2026/12/05 14:05: 22 create + 13 update (هولوگرام→hologram, dead PDP retargets, بک‌لایت/فلکس/کتد/…)",
-    "Validate Fix ۴۰۴ restarted 2026/12/05 13:55 — Pending 54 · Failed 0 · examples already 301 live"
+    "SEO Studio sync 2026/12/05 14:05: 22 create + 13 update (هولوگرام→hologram, dead PDP retargets, بک‌لایت/فلکس/کتد/…)"
   ],
-  "updatedAt": "2026-12-07T14:50:48+03:30",
+  "updatedAt": "2026-12-17T22:13:54+03:30",
   "lastAuditSync": {
     "at": "2026-12-07T13:55:55+03:30",
     "files": [
@@ -1332,6 +1332,34 @@ window.SARVEMOSAVAR_SEO = {
   },
   "urgentActions": [
     {
+      "id": "u-2026-12-17-related-links-deploy",
+      "priority": "critical",
+      "agent": "seo-technical",
+      "order": -10,
+      "status": "active",
+      "done": false,
+      "text": "۰) دیپلوی فرانت: ProductRelatedLinks (کاغذی/UV-DTF/شفاف/VOID/گچی) برای تقویت CNI — فایل محلی آماده، agent حق push فرانت ندارد"
+    },
+    {
+      "id": "u-2026-12-17-property-faq",
+      "priority": "high",
+      "agent": "seo-content",
+      "order": -9,
+      "status": "active",
+      "done": false,
+      "text": "۱) FAQ برای بلاگ /blog/property-label (الان بدون سؤالات متداول) + لینک به VOID/گچی"
+    },
+    {
+      "id": "u-2026-12-17-verify-live",
+      "priority": "critical",
+      "agent": "seo-technical",
+      "order": -11,
+      "status": "done",
+      "done": true,
+      "checkedAt": "2026-12-17T22:13:54+03:30",
+      "text": "۰✓) چک زنده ۱۷/۱۲: leble-paper→paper-label ۳۰۱ · ۴ بلاگ مرده ۳۰۱ · FAQ/جدول روی PDPهای کاغذی/UV/شفاف/VOID/گچی لایو"
+    },
+    {
       "id": "u-2026-12-07-cluster-paper",
       "priority": "critical",
       "agent": "seo-content",
@@ -1398,12 +1426,13 @@ window.SARVEMOSAVAR_SEO = {
     },
     {
       "id": "u0-edge-redirects",
-      "text": "۰) Edge proxy وصل شد (commit 2e94a38) + GSC Validate Fix برای ۵۵×404 شروع شد ۱۱/۱۴ — بعد از دیپلوی Coolify با curl -I تأیید ۳۰۱",
+      "text": "۰) ✅ Edge/CRM ریدایرکت‌ها لایو تأیید ۱۷/۱۲ — بلاگ‌های مرده و leble-paper هم ۳۰۱",
       "agent": "seo-technical",
       "priority": "critical",
       "order": 0,
-      "status": "active",
-      "done": false
+      "status": "done",
+      "done": true,
+      "checkedAt": "2026-12-17T22:13:54+03:30"
     },
     {
       "id": "u1-404-map",
@@ -2750,11 +2779,11 @@ window.SARVEMOSAVAR_SEO = {
     "liveRemaining": 2
   },
   "seoSummary": {
-    "status": "فاز ۲ · غنی‌سازی کلاستر PDP انجام شد",
-    "checkedAt": "2026-12-07T14:50:48+03:30",
-    "checkedAtFa": "2026/12/07",
+    "status": "فاز ۲ · ریدایرکت‌ها لایو · RelatedLinks آماده دیپلوی",
+    "checkedAt": "2026-12-17T22:13:54+03:30",
+    "checkedAtFa": "2026/12/17",
     "source": "GSC UI + live HEAD 2026-12-05",
-    "verdict": "صفحات هدف زنده‌اند؛ اولویت فوری این هفته: غنی‌سازی کلاستر کاغذی + UV-DTF + ژله‌ای/اموال. Validate Fix ۴۰۴: Started ۱۲/۵ · Pending ۵۴ · Failed ۰. feed/wp-login → ۳۰۱. login/cart عمداً noindex. متای DTF/UV-DTF/شفاف بدون «خرید». هاب لینک CNI در فرانت محلی آماده — نیاز دیپلوی اپراتور.",
+    "verdict": "۱۷/۱۲: soft-404 بلاگ‌های مرده برطرف (۳۰۱). FAQ کلاستر روی PDP لایو. اولویت فوری: دیپلوی RelatedLinks فرانت + FAQ بلاگ اموال.",
     "healthScore": 61,
     "gscExport": "ui-2026-12-05",
     "range": "Last 3 months (ایندکس تا ۳۰/۱۱)",
@@ -2923,6 +2952,28 @@ window.SARVEMOSAVAR_SEO = {
     ],
     "tasks": [
       {
+        "text": "دیپلوی ProductRelatedLinks برای CNI/لینک داخلی کلاستر",
+        "area": "فرانت Next",
+        "agent": "seo-technical",
+        "priority": "critical",
+        "canAuto": false,
+        "done": false,
+        "status": "active",
+        "lastCheck": "2026-12-17T22:13:54+03:30",
+        "note": "کامپوننت + wiring در shop-product-client محلی آماده"
+      },
+      {
+        "text": "افزودن FAQ به بلاگ لیبل اموال (property-label)",
+        "area": "محتوا / بلاگ",
+        "agent": "seo-content",
+        "priority": "high",
+        "canAuto": true,
+        "done": false,
+        "status": "active",
+        "lastCheck": "2026-12-17T22:13:54+03:30",
+        "note": "پست زنده است ولی سؤالات متداول ندارد"
+      },
+      {
         "text": "غنی‌سازی کلاستر لیبل کاغذی (FAQ/جدول/گالری/لینک داخلی روی paper-label)",
         "area": "محتوا / PDP",
         "agent": "seo-content",
@@ -3007,8 +3058,8 @@ window.SARVEMOSAVAR_SEO = {
         "canAuto": true,
         "done": false,
         "status": "active",
-        "lastCheck": "2026-12-05T14:55:00+03:30",
-        "note": "هاب SSR خانه/فروشگاه/بلاگ + RelatedLinks گسترش‌یافته محلی آماده — اپراتور فرانت را دیپلوی کند"
+        "lastCheck": "2026-12-17T22:13:54+03:30",
+        "note": "بلاگ‌های مرده ۱۷/۱۲ → ۳۰۱. RelatedLinks محلی بازسازی شد — نیاز دیپلوی فرانت"
       },
       {
         "text": "CTR فرصت‌ها: لیبل dtf، لیبل ژله‌ای، uvdtf",

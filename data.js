@@ -17,9 +17,9 @@ window.SARVEMOSAVAR_SEO = {
     "phase": 2,
     "phaseLabel": "فاز ۲ — غنی‌سازی کلاستر + فرصت GSC",
     "updatedAtFa": "2026/12/17",
-    "updatedAt": "2026-12-17T22:49:07+03:30",
+    "updatedAt": "2026-12-17T22:51:31+03:30",
     "agentsCount": 6,
-    "workplanNote": "RelatedLinks لایو · باقی: FAQ بلاگ property-label",
+    "workplanNote": "RelatedLinks لایو · FAQ بلاگ اموال لایو",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "FAQ اموال 2026/12/17 — بخش سؤالات متداول روی /blog/property-label ذخیره و لایو شد",
     "RelatedLinks 2026/12/17 — دیپلوی فرانت لایو تأیید شد (کاغذی/UV/شفاف/VOID). باقی فوری: FAQ بلاگ اموال",
     "کلاستر محتوا 2026/12/07 — A/B/C روی PDPهای paper-label، lbl-uvdtf، glassory-pvc، void، گچی لایو (FAQ+جدول+لینک)",
     "تسک فوری 2026/12/07 — غنی‌سازی کلاستر کاغذی/UV-DTF/ژله‌ای-اموال به اقدام فوری + کارهای اولویت‌دار اضافه شد",
@@ -125,10 +126,9 @@ window.SARVEMOSAVAR_SEO = {
     "ممیزی زنده 2026/12/07 نمره ۶۱ — leble-paper→paper-label ۳۰۱ زنده · ۴ بلاگ مرده هنوز soft-404 (Duplicate/canonical) تا دیپلوی فرانت · CNI facet/feed Validate Pending · PDP کاغذی نازک vs هاب ایران‌کهن · LCP خانه ضعیف",
     "leble-paper 2026/12/07 — اسلاگ تایپی؛ GSC noindex نبود (سطل Page with redirect). CRM /products/leble-paper→paper-label. فرانت محلی: next.config + proxy تک‌پرش + soft-404→notFound/noindex — نیاز دیپلوی. هدف صحیح /shop/products/paper-label ایندکس‌پذیر است.",
     "اولویت‌ها 2026/12/05 14:55 — Validate ۴۰۴ Started/Pending۵۴ · feed→۳۰۱ · noindex auth درست · CTR عنوان بدون خرید · CNI هاب SSR محلی (نیاز دیپلوی فرانت) · عنوان بخش «کارهای اولویت‌دار» بدون (پیش ببریم)",
-    "فاز ۲ آپدیت 2026/12/05 14:30 — متای DTF/UV-DTF بدون «خرید» · WebPage+Service+Breadcrumb · canonical echo-shabrang → /shop/products/ · داشبورد Pages همگام",
-    "SEO Studio sync 2026/12/05 14:05: 22 create + 13 update (هولوگرام→hologram, dead PDP retargets, بک‌لایت/فلکس/کتد/…)"
+    "فاز ۲ آپدیت 2026/12/05 14:30 — متای DTF/UV-DTF بدون «خرید» · WebPage+Service+Breadcrumb · canonical echo-shabrang → /shop/products/ · داشبورد Pages همگام"
   ],
-  "updatedAt": "2026-12-17T22:49:07+03:30",
+  "updatedAt": "2026-12-17T22:51:31+03:30",
   "lastAuditSync": {
     "at": "2026-12-07T13:55:55+03:30",
     "files": [
@@ -1346,9 +1346,10 @@ window.SARVEMOSAVAR_SEO = {
       "priority": "high",
       "agent": "seo-content",
       "order": -9,
-      "status": "active",
-      "done": false,
-      "text": "۱) FAQ برای بلاگ /blog/property-label (الان بدون سؤالات متداول) + لینک به VOID/گچی"
+      "status": "done",
+      "done": true,
+      "text": "۱) ✅ FAQ بلاگ /blog/property-label لایو شد (+ لینک VOID/گچی)",
+      "checkedAt": "2026-12-17T22:51:31+03:30"
     },
     {
       "id": "u-2026-12-17-verify-live",
@@ -2780,11 +2781,11 @@ window.SARVEMOSAVAR_SEO = {
     "liveRemaining": 2
   },
   "seoSummary": {
-    "status": "فاز ۲ · RelatedLinks لایو · FAQ بلاگ اموال باقی",
-    "checkedAt": "2026-12-17T22:49:07+03:30",
+    "status": "فاز ۲ · RelatedLinks + FAQ اموال لایو",
+    "checkedAt": "2026-12-17T22:51:31+03:30",
     "checkedAtFa": "2026/12/17",
     "source": "GSC UI + live HEAD 2026-12-05",
-    "verdict": "RelatedLinks روی PDP لایو تأیید شد. اولویت بعدی: افزودن بخش سؤالات متداول به /blog/property-label در پنل بلاگ.",
+    "verdict": "RelatedLinks و FAQ بلاگ اموال لایو شدند.",
     "healthScore": 61,
     "gscExport": "ui-2026-12-05",
     "range": "Last 3 months (ایندکس تا ۳۰/۱۱)",
@@ -2969,10 +2970,10 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-content",
         "priority": "high",
         "canAuto": true,
-        "done": false,
-        "status": "active",
-        "lastCheck": "2026-12-17T22:13:54+03:30",
-        "note": "پست زنده است ولی سؤالات متداول ندارد"
+        "done": true,
+        "status": "done",
+        "lastCheck": "2026-12-17T22:51:31+03:30",
+        "note": "FAQ + لینک VOID/گچی لایو ۱۷/۱۲"
       },
       {
         "text": "غنی‌سازی کلاستر لیبل کاغذی (FAQ/جدول/گالری/لینک داخلی روی paper-label)",

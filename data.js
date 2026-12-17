@@ -17,9 +17,9 @@ window.SARVEMOSAVAR_SEO = {
     "phase": 2,
     "phaseLabel": "فاز ۲ — غنی‌سازی کلاستر + فرصت GSC",
     "updatedAtFa": "2026/12/17",
-    "updatedAt": "2026-12-17T22:13:54+03:30",
+    "updatedAt": "2026-12-17T22:49:07+03:30",
     "agentsCount": 6,
-    "workplanNote": "۱۷/۱۲: ریدایرکت بلاگ مرده لایو · FAQ PDP لایو · دیپلوی RelatedLinks فوری",
+    "workplanNote": "RelatedLinks لایو · باقی: FAQ بلاگ property-label",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
@@ -115,7 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
-    "چک فوری 2026/12/17 — بلاگ‌های مرده ۳۰۱ · leble-paper ۳۰۱ · FAQ کلاستر لایو · RelatedLinks فرانت محلی بازسازی شد (نیاز دیپلوی) · داشبورد لوکال :8765",
+    "RelatedLinks 2026/12/17 — دیپلوی فرانت لایو تأیید شد (کاغذی/UV/شفاف/VOID). باقی فوری: FAQ بلاگ اموال",
     "کلاستر محتوا 2026/12/07 — A/B/C روی PDPهای paper-label، lbl-uvdtf، glassory-pvc، void، گچی لایو (FAQ+جدول+لینک)",
     "تسک فوری 2026/12/07 — غنی‌سازی کلاستر کاغذی/UV-DTF/ژله‌ای-اموال به اقدام فوری + کارهای اولویت‌دار اضافه شد",
     "فیکس لیبل کاغذی 2026/12/07 — PDP زنده است؛ «نیاز کار» فقط به CTR/رتبه اشاره داشت نه نبود صفحه",
@@ -128,7 +128,7 @@ window.SARVEMOSAVAR_SEO = {
     "فاز ۲ آپدیت 2026/12/05 14:30 — متای DTF/UV-DTF بدون «خرید» · WebPage+Service+Breadcrumb · canonical echo-shabrang → /shop/products/ · داشبورد Pages همگام",
     "SEO Studio sync 2026/12/05 14:05: 22 create + 13 update (هولوگرام→hologram, dead PDP retargets, بک‌لایت/فلکس/کتد/…)"
   ],
-  "updatedAt": "2026-12-17T22:13:54+03:30",
+  "updatedAt": "2026-12-17T22:49:07+03:30",
   "lastAuditSync": {
     "at": "2026-12-07T13:55:55+03:30",
     "files": [
@@ -1336,9 +1336,10 @@ window.SARVEMOSAVAR_SEO = {
       "priority": "critical",
       "agent": "seo-technical",
       "order": -10,
-      "status": "active",
-      "done": false,
-      "text": "۰) دیپلوی فرانت: ProductRelatedLinks (کاغذی/UV-DTF/شفاف/VOID/گچی) برای تقویت CNI — فایل محلی آماده — نیاز به دیپلوی"
+      "status": "done",
+      "done": true,
+      "text": "۰) ✅ دیپلوی فرانت ProductRelatedLinks لایو شد — لینک کلاستر در HTML PDPها تأیید ۱۷/۱۲ شب",
+      "checkedAt": "2026-12-17T22:49:07+03:30"
     },
     {
       "id": "u-2026-12-17-property-faq",
@@ -2779,11 +2780,11 @@ window.SARVEMOSAVAR_SEO = {
     "liveRemaining": 2
   },
   "seoSummary": {
-    "status": "فاز ۲ · ریدایرکت‌ها لایو · RelatedLinks آماده دیپلوی",
-    "checkedAt": "2026-12-17T22:13:54+03:30",
+    "status": "فاز ۲ · RelatedLinks لایو · FAQ بلاگ اموال باقی",
+    "checkedAt": "2026-12-17T22:49:07+03:30",
     "checkedAtFa": "2026/12/17",
     "source": "GSC UI + live HEAD 2026-12-05",
-    "verdict": "۱۷/۱۲: soft-404 بلاگ‌های مرده برطرف (۳۰۱). FAQ کلاستر روی PDP لایو. اولویت فوری: دیپلوی RelatedLinks فرانت + FAQ بلاگ اموال.",
+    "verdict": "RelatedLinks روی PDP لایو تأیید شد. اولویت بعدی: افزودن بخش سؤالات متداول به /blog/property-label در پنل بلاگ.",
     "healthScore": 61,
     "gscExport": "ui-2026-12-05",
     "range": "Last 3 months (ایندکس تا ۳۰/۱۱)",
@@ -2957,10 +2958,10 @@ window.SARVEMOSAVAR_SEO = {
         "agent": "seo-technical",
         "priority": "critical",
         "canAuto": false,
-        "done": false,
-        "status": "active",
-        "lastCheck": "2026-12-17T22:13:54+03:30",
-        "note": "کامپوننت + wiring در shop-product-client محلی آماده"
+        "done": true,
+        "status": "done",
+        "lastCheck": "2026-12-17T22:49:07+03:30",
+        "note": "RelatedLinks لایو شد ۱۷/۱۲ · بلاگ‌های مرده ۳۰۱ · ادامه پایش CNI"
       },
       {
         "text": "افزودن FAQ به بلاگ لیبل اموال (property-label)",
@@ -3058,8 +3059,8 @@ window.SARVEMOSAVAR_SEO = {
         "canAuto": true,
         "done": false,
         "status": "active",
-        "lastCheck": "2026-12-17T22:13:54+03:30",
-        "note": "بلاگ‌های مرده ۱۷/۱۲ → ۳۰۱. RelatedLinks محلی بازسازی شد — نیاز دیپلوی فرانت"
+        "lastCheck": "2026-12-17T22:49:07+03:30",
+        "note": "RelatedLinks لایو شد ۱۷/۱۲ · بلاگ‌های مرده ۳۰۱ · ادامه پایش CNI"
       },
       {
         "text": "CTR فرصت‌ها: لیبل dtf، لیبل ژله‌ای، uvdtf",

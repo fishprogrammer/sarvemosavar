@@ -17,9 +17,9 @@ window.SARVEMOSAVAR_SEO = {
     "phase": 2,
     "phaseLabel": "فاز ۲ — غنی‌سازی کلاستر + فرصت GSC",
     "updatedAtFa": "2026/12/17",
-    "updatedAt": "2026-12-17T22:53:48+03:30",
+    "updatedAt": "2026-12-17T22:56:13+03:30",
     "agentsCount": 6,
-    "workplanNote": "RelatedLinks لایو · FAQ بلاگ اموال ✅",
+    "workplanNote": "CNI محتوایی ✅ · پایش GSC · RelatedLinks+FAQ لایو",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "CNI 2026/12/17 — تسک محتوایی داخلی‌لینک/کیفیت PDP-بلاگ بسته شد؛ عدد ۱۰۷ GSC با تأخیر خزش کم می‌شود",
     "FAQ اموال UI 2026/12/17 — تسک فوری انجام‌شده؛ رفرش سخت داشبورد اگر هنوز «در حال انجام» می‌بینید",
     "FAQ اموال 2026/12/17 — بخش سؤالات متداول روی /blog/property-label ذخیره و لایو شد",
     "RelatedLinks 2026/12/17 — دیپلوی فرانت لایو تأیید شد (کاغذی/UV/شفاف/VOID). FAQ بلاگ اموال ✅",
@@ -125,10 +126,9 @@ window.SARVEMOSAVAR_SEO = {
     "فیکس تب کیورد 2026/12/07 — لیست 50 کیورد نمایش داده می‌شود (قبلاً تیتر اشتباه ۱۷۱ از قالب بابایی بود و allKeywords خالی بود)",
     "Audit sync 2026-12-07 13:55 — 18 files",
     "ممیزی زنده 2026/12/07 نمره ۶۱ — leble-paper→paper-label ۳۰۱ زنده · ۴ بلاگ مرده هنوز soft-404 (Duplicate/canonical) تا دیپلوی فرانت · CNI facet/feed Validate Pending · PDP کاغذی نازک vs هاب ایران‌کهن · LCP خانه ضعیف",
-    "leble-paper 2026/12/07 — اسلاگ تایپی؛ GSC noindex نبود (سطل Page with redirect). CRM /products/leble-paper→paper-label. فرانت محلی: next.config + proxy تک‌پرش + soft-404→notFound/noindex — نیاز دیپلوی. هدف صحیح /shop/products/paper-label ایندکس‌پذیر است.",
-    "اولویت‌ها 2026/12/05 14:55 — Validate ۴۰۴ Started/Pending۵۴ · feed→۳۰۱ · noindex auth درست · CTR عنوان بدون خرید · CNI هاب SSR محلی (نیاز دیپلوی فرانت) · عنوان بخش «کارهای اولویت‌دار» بدون (پیش ببریم)"
+    "leble-paper 2026/12/07 — اسلاگ تایپی؛ GSC noindex نبود (سطل Page with redirect). CRM /products/leble-paper→paper-label. فرانت محلی: next.config + proxy تک‌پرش + soft-404→notFound/noindex — نیاز دیپلوی. هدف صحیح /shop/products/paper-label ایندکس‌پذیر است."
   ],
-  "updatedAt": "2026-12-17T22:53:48+03:30",
+  "updatedAt": "2026-12-17T22:56:13+03:30",
   "lastAuditSync": {
     "at": "2026-12-07T13:55:55+03:30",
     "files": [
@@ -701,14 +701,15 @@ window.SARVEMOSAVAR_SEO = {
           "note": "feed→۳۰۱ · login/cart noindex تأیید ۱۴:۵۵"
         },
         {
-          "text": "کار روی CNI ۱۰۷: تقویت داخلی‌لینک و محتوای PDP/بلاگ ایندکس‌شده",
+          "text": "✅ کار محتوایی CNI ۱۰۷ (لینک داخلی + کیفیت PDP/بلاگ) انجام شد",
           "area": "محتوا",
           "agent": "seo-content",
           "priority": "high",
           "canAuto": true,
-          "done": false,
-          "status": "active",
-          "note": "هاب SSR محلی آماده — دیپلوی فرانت"
+          "done": true,
+          "status": "done",
+          "note": "پایش GSC باقی است",
+          "lastCheck": "2026-12-17T22:56:13+03:30"
         },
         {
           "text": "بهبود CTR فرصت‌ها: لیبل dtf، لیبل ژله‌ای، uvdtf",
@@ -2781,11 +2782,11 @@ window.SARVEMOSAVAR_SEO = {
     "liveRemaining": 2
   },
   "seoSummary": {
-    "status": "فاز ۲ · RelatedLinks + FAQ اموال لایو",
-    "checkedAt": "2026-12-17T22:51:31+03:30",
+    "status": "فاز ۲ · کار محتوایی CNI انجام شد · پایش GSC",
+    "checkedAt": "2026-12-17T22:56:13+03:30",
     "checkedAtFa": "2026/12/17",
     "source": "GSC UI + live HEAD 2026-12-05",
-    "verdict": "RelatedLinks و FAQ بلاگ اموال لایو شدند.",
+    "verdict": "کار seo-content برای CNI انجام شد: RelatedLinks روی PDP، FAQ/لینک کلاستر، بلاگ اموال، ریدایرکت بلاگ‌های مرده. کاهش عدد ۱۰۷ در GSC بعد از خزش مجدد گوگل است — پایش Validate/Indexing.",
     "healthScore": 61,
     "gscExport": "ui-2026-12-05",
     "range": "Last 3 months (ایندکس تا ۳۰/۱۱)",
@@ -2948,7 +2949,7 @@ window.SARVEMOSAVAR_SEO = {
       "Indexed 48"
     ],
     "risks": [
-      "CNI ۱۰۷ Failed — هاب لینک SSR محلی؛ نیاز دیپلوی فرانت",
+      "CNI تاریخی: کار لینک/محتوا انجام شد؛ عدد GSC با تأخیر کم می‌شود",
       "سطل ۴۰۴ تا recrawl گوگل Pending می‌ماند",
       "noindex ۲۵: auth/cart درست؛ feed تاریخی تا recrawl کم می‌شود"
     ],
@@ -3053,15 +3054,15 @@ window.SARVEMOSAVAR_SEO = {
         "note": "feed/blog/feed/comments/feed/category-feed/wp-login → ۳۰۱ · login/cart/checkout = noindex,nofollow"
       },
       {
-        "text": "CNI ۱۰۷: داخلی‌لینک و کیفیت PDP/بلاگ",
+        "text": "✅ CNI: داخلی‌لینک + کیفیت PDP/بلاگ (محتوا)",
         "area": "محتوا",
         "agent": "seo-content",
-        "priority": "high",
+        "priority": "medium",
         "canAuto": true,
-        "done": false,
-        "status": "active",
-        "lastCheck": "2026-12-17T22:49:07+03:30",
-        "note": "RelatedLinks لایو شد ۱۷/۱۲ · بلاگ‌های مرده ۳۰۱ · ادامه پایش CNI"
+        "done": true,
+        "status": "done",
+        "lastCheck": "2026-12-17T22:56:13+03:30",
+        "note": "RelatedLinks لایو · FAQ کلاستر PDP · FAQ اموال · بلاگ مرده→۳۰۱. باقی فقط پایش عدد CNI در GSC پس از خزش"
       },
       {
         "text": "CTR فرصت‌ها: لیبل dtf، لیبل ژله‌ای، uvdtf",
@@ -4625,7 +4626,7 @@ window.SARVEMOSAVAR_SEO = {
       }
     ],
     "blockers": [
-      "دیپلوی فرانت برای هاب لینک CNI (خانه/فروشگاه/بلاگ)",
+      "CNI: لینک/محتوا لایو شد — منتظر خزش GSC",
       "انتظار recrawl گوگل برای بسته شدن Validate ۴۰۴"
     ],
     "risks": [

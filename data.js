@@ -17,9 +17,9 @@ window.SARVEMOSAVAR_SEO = {
     "phase": 2,
     "phaseLabel": "فاز ۲ — غنی‌سازی کلاستر + فرصت GSC",
     "updatedAtFa": "2026/12/17",
-    "updatedAt": "2026-12-17T22:51:31+03:30",
+    "updatedAt": "2026-12-17T22:53:48+03:30",
     "agentsCount": 6,
-    "workplanNote": "RelatedLinks لایو · FAQ بلاگ اموال لایو",
+    "workplanNote": "RelatedLinks لایو · FAQ بلاگ اموال ✅",
     "phone": "09905198600",
     "stack": "Next.js + CRM API",
     "dashboardPagesUrl": "https://fishprogrammer.github.io/sarvemosavar/"
@@ -115,8 +115,9 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "FAQ اموال UI 2026/12/17 — تسک فوری انجام‌شده؛ رفرش سخت داشبورد اگر هنوز «در حال انجام» می‌بینید",
     "FAQ اموال 2026/12/17 — بخش سؤالات متداول روی /blog/property-label ذخیره و لایو شد",
-    "RelatedLinks 2026/12/17 — دیپلوی فرانت لایو تأیید شد (کاغذی/UV/شفاف/VOID). باقی فوری: FAQ بلاگ اموال",
+    "RelatedLinks 2026/12/17 — دیپلوی فرانت لایو تأیید شد (کاغذی/UV/شفاف/VOID). FAQ بلاگ اموال ✅",
     "کلاستر محتوا 2026/12/07 — A/B/C روی PDPهای paper-label، lbl-uvdtf، glassory-pvc، void، گچی لایو (FAQ+جدول+لینک)",
     "تسک فوری 2026/12/07 — غنی‌سازی کلاستر کاغذی/UV-DTF/ژله‌ای-اموال به اقدام فوری + کارهای اولویت‌دار اضافه شد",
     "فیکس لیبل کاغذی 2026/12/07 — PDP زنده است؛ «نیاز کار» فقط به CTR/رتبه اشاره داشت نه نبود صفحه",
@@ -125,10 +126,9 @@ window.SARVEMOSAVAR_SEO = {
     "Audit sync 2026-12-07 13:55 — 18 files",
     "ممیزی زنده 2026/12/07 نمره ۶۱ — leble-paper→paper-label ۳۰۱ زنده · ۴ بلاگ مرده هنوز soft-404 (Duplicate/canonical) تا دیپلوی فرانت · CNI facet/feed Validate Pending · PDP کاغذی نازک vs هاب ایران‌کهن · LCP خانه ضعیف",
     "leble-paper 2026/12/07 — اسلاگ تایپی؛ GSC noindex نبود (سطل Page with redirect). CRM /products/leble-paper→paper-label. فرانت محلی: next.config + proxy تک‌پرش + soft-404→notFound/noindex — نیاز دیپلوی. هدف صحیح /shop/products/paper-label ایندکس‌پذیر است.",
-    "اولویت‌ها 2026/12/05 14:55 — Validate ۴۰۴ Started/Pending۵۴ · feed→۳۰۱ · noindex auth درست · CTR عنوان بدون خرید · CNI هاب SSR محلی (نیاز دیپلوی فرانت) · عنوان بخش «کارهای اولویت‌دار» بدون (پیش ببریم)",
-    "فاز ۲ آپدیت 2026/12/05 14:30 — متای DTF/UV-DTF بدون «خرید» · WebPage+Service+Breadcrumb · canonical echo-shabrang → /shop/products/ · داشبورد Pages همگام"
+    "اولویت‌ها 2026/12/05 14:55 — Validate ۴۰۴ Started/Pending۵۴ · feed→۳۰۱ · noindex auth درست · CTR عنوان بدون خرید · CNI هاب SSR محلی (نیاز دیپلوی فرانت) · عنوان بخش «کارهای اولویت‌دار» بدون (پیش ببریم)"
   ],
-  "updatedAt": "2026-12-17T22:51:31+03:30",
+  "updatedAt": "2026-12-17T22:53:48+03:30",
   "lastAuditSync": {
     "at": "2026-12-07T13:55:55+03:30",
     "files": [
@@ -1332,6 +1332,16 @@ window.SARVEMOSAVAR_SEO = {
   },
   "urgentActions": [
     {
+      "id": "u-2026-12-17-verify-live",
+      "priority": "critical",
+      "agent": "seo-technical",
+      "order": -11,
+      "status": "done",
+      "done": true,
+      "checkedAt": "2026-12-17T22:13:54+03:30",
+      "text": "۰✓) چک زنده ۱۷/۱۲: leble-paper→paper-label ۳۰۱ · ۴ بلاگ مرده ۳۰۱ · FAQ/جدول روی PDPهای کاغذی/UV/شفاف/VOID/گچی لایو"
+    },
+    {
       "id": "u-2026-12-17-related-links-deploy",
       "priority": "critical",
       "agent": "seo-technical",
@@ -1348,18 +1358,8 @@ window.SARVEMOSAVAR_SEO = {
       "order": -9,
       "status": "done",
       "done": true,
-      "text": "۱) ✅ FAQ بلاگ /blog/property-label لایو شد (+ لینک VOID/گچی)",
-      "checkedAt": "2026-12-17T22:51:31+03:30"
-    },
-    {
-      "id": "u-2026-12-17-verify-live",
-      "priority": "critical",
-      "agent": "seo-technical",
-      "order": -11,
-      "status": "done",
-      "done": true,
-      "checkedAt": "2026-12-17T22:13:54+03:30",
-      "text": "۰✓) چک زنده ۱۷/۱۲: leble-paper→paper-label ۳۰۱ · ۴ بلاگ مرده ۳۰۱ · FAQ/جدول روی PDPهای کاغذی/UV/شفاف/VOID/گچی لایو"
+      "text": "۱) ✅ FAQ بلاگ /blog/property-label لایو شد (+ لینک VOID/گچی) — دیگر در صف نیست",
+      "checkedAt": "2026-12-17T22:53:48+03:30"
     },
     {
       "id": "u-2026-12-07-cluster-paper",
@@ -1390,41 +1390,6 @@ window.SARVEMOSAVAR_SEO = {
       "done": true,
       "text": "C) ✅ غنی‌سازی کلاستر ژله‌ای/شفاف/اموال-VOID — FAQ روی PVC شفاف + VOID + گچی لایو شد",
       "checkedAt": "2026-12-07T14:50:48+03:30"
-    },
-    {
-      "id": "u-2026-12-05-p2-meta",
-      "priority": "high",
-      "agent": "seo-onpage",
-      "text": "۳) ✅ متای DTF/UV-DTF/شفاف بدون «خرید» + canonical شبرنگ اکو /shop/products/ — لایو OK",
-      "done": true
-    },
-    {
-      "id": "u-2026-12-05-redeploy4",
-      "priority": "critical",
-      "agent": "seo-technical",
-      "text": "۰b) ✅ فلکس/کتد/لیبل-dtf/اموال ۳۰۱ لایو (CRM+edge)",
-      "done": true
-    },
-    {
-      "id": "u-2026-12-05-edge",
-      "priority": "critical",
-      "agent": "seo-technical",
-      "text": "۰) ✅ Edge proxy overrides لایو — 19 URL → 301 تأیید شد 2026/12/05 13:51",
-      "done": true
-    },
-    {
-      "id": "u-2026-12-05-validate",
-      "priority": "critical",
-      "agent": "seo-google",
-      "text": "۱) ✅ Validate Fix ۴۰۴ دوباره Start شد — Pending 54",
-      "done": true
-    },
-    {
-      "id": "u-2026-12-05-studio",
-      "priority": "high",
-      "agent": "seo-technical",
-      "text": "۲) ✅ Sync SEO Studio/CRM با edge map",
-      "done": true
     },
     {
       "id": "u0-edge-redirects",
@@ -1542,6 +1507,17 @@ window.SARVEMOSAVAR_SEO = {
       "note": "چک زنده ۱۶/۱۱: resolve API OK · نمونه‌های ۳۰۱ لایو (گچی→lbl-egg، PVC، category، shop/page، home، FAQ، my-account). باقی: /product/بک-لایت/ در CRM نیست (resolve not_found + HTTP 404)."
     },
     {
+      "id": "u12-validate-gsc",
+      "text": "۱) ✅ قوانین CRM + resolve API OK · ۳۰۱های اصلی لایو تأیید شد ۱۶/۱۱ — باقی: افزودن ریدایرکت /product/بک-لایت/ → /shop/products/بک-لایت",
+      "agent": "seo-google",
+      "priority": "medium",
+      "order": 12,
+      "status": "done",
+      "done": true,
+      "checkedAt": "2026-11-16T19:56:02+03:30",
+      "note": "چک زنده ۱۶/۱۱: resolve API OK · نمونه‌های ۳۰۱ لایو (گچی→lbl-egg، PVC، category، shop/page، home، FAQ، my-account). باقی: /product/بک-لایت/ در CRM نیست (resolve not_found + HTTP 404)."
+    },
+    {
       "id": "u13-unique-titles",
       "text": "۱) ✅ قوانین CRM + resolve API OK · ۳۰۱های اصلی لایو تأیید شد ۱۶/۱۱ — باقی: افزودن ریدایرکت /product/بک-لایت/ → /shop/products/بک-لایت",
       "agent": "seo-page",
@@ -1586,15 +1562,39 @@ window.SARVEMOSAVAR_SEO = {
       "note": "چک زنده ۱۶/۱۱: resolve API OK · نمونه‌های ۳۰۱ لایو (گچی→lbl-egg، PVC، category، shop/page، home، FAQ، my-account). باقی: /product/بک-لایت/ در CRM نیست (resolve not_found + HTTP 404)."
     },
     {
-      "id": "u12-validate-gsc",
-      "text": "۱) ✅ قوانین CRM + resolve API OK · ۳۰۱های اصلی لایو تأیید شد ۱۶/۱۱ — باقی: افزودن ریدایرکت /product/بک-لایت/ → /shop/products/بک-لایت",
+      "id": "u-2026-12-05-p2-meta",
+      "priority": "high",
+      "agent": "seo-onpage",
+      "text": "۳) ✅ متای DTF/UV-DTF/شفاف بدون «خرید» + canonical شبرنگ اکو /shop/products/ — لایو OK",
+      "done": true
+    },
+    {
+      "id": "u-2026-12-05-redeploy4",
+      "priority": "critical",
+      "agent": "seo-technical",
+      "text": "۰b) ✅ فلکس/کتد/لیبل-dtf/اموال ۳۰۱ لایو (CRM+edge)",
+      "done": true
+    },
+    {
+      "id": "u-2026-12-05-edge",
+      "priority": "critical",
+      "agent": "seo-technical",
+      "text": "۰) ✅ Edge proxy overrides لایو — 19 URL → 301 تأیید شد 2026/12/05 13:51",
+      "done": true
+    },
+    {
+      "id": "u-2026-12-05-validate",
+      "priority": "critical",
       "agent": "seo-google",
-      "priority": "medium",
-      "order": 12,
-      "status": "done",
-      "done": true,
-      "checkedAt": "2026-11-16T19:56:02+03:30",
-      "note": "چک زنده ۱۶/۱۱: resolve API OK · نمونه‌های ۳۰۱ لایو (گچی→lbl-egg، PVC، category، shop/page، home، FAQ، my-account). باقی: /product/بک-لایت/ در CRM نیست (resolve not_found + HTTP 404)."
+      "text": "۱) ✅ Validate Fix ۴۰۴ دوباره Start شد — Pending 54",
+      "done": true
+    },
+    {
+      "id": "u-2026-12-05-studio",
+      "priority": "high",
+      "agent": "seo-technical",
+      "text": "۲) ✅ Sync SEO Studio/CRM با edge map",
+      "done": true
     }
   ],
   "gscIndexing": {
@@ -2965,15 +2965,15 @@ window.SARVEMOSAVAR_SEO = {
         "note": "RelatedLinks لایو شد ۱۷/۱۲ · بلاگ‌های مرده ۳۰۱ · ادامه پایش CNI"
       },
       {
-        "text": "افزودن FAQ به بلاگ لیبل اموال (property-label)",
+        "text": "✅ FAQ بلاگ لیبل اموال (property-label) لایو شد",
         "area": "محتوا / بلاگ",
         "agent": "seo-content",
         "priority": "high",
         "canAuto": true,
         "done": true,
         "status": "done",
-        "lastCheck": "2026-12-17T22:51:31+03:30",
-        "note": "FAQ + لینک VOID/گچی لایو ۱۷/۱۲"
+        "lastCheck": "2026-12-17T22:53:48+03:30",
+        "note": "H2 سؤالات متداول + لینک VOID/گچی — تأیید زنده"
       },
       {
         "text": "غنی‌سازی کلاستر لیبل کاغذی (FAQ/جدول/گالری/لینک داخلی روی paper-label)",

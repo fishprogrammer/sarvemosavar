@@ -668,7 +668,7 @@ window.SARVEMOSAVAR_SEO = {
           "done": true,
           "status": "done",
           "lastCheck": "2026-12-05T13:51:15+03:30",
-          "note": "فایل محلی آماده — agent حق push فرانت ندارد؛ اپراتور دیپلوی کند"
+          "note": "فایل محلی آماده — نیاز به دیپلوی فرانت"
         },
         {
           "text": "Sync همان قوانین در SEO Studio/CRM تا hit_count و UI هم‌تراز edge شود",
@@ -1338,7 +1338,7 @@ window.SARVEMOSAVAR_SEO = {
       "order": -10,
       "status": "active",
       "done": false,
-      "text": "۰) دیپلوی فرانت: ProductRelatedLinks (کاغذی/UV-DTF/شفاف/VOID/گچی) برای تقویت CNI — فایل محلی آماده، agent حق push فرانت ندارد"
+      "text": "۰) دیپلوی فرانت: ProductRelatedLinks (کاغذی/UV-DTF/شفاف/VOID/گچی) برای تقویت CNI — فایل محلی آماده — نیاز به دیپلوی"
     },
     {
       "id": "u-2026-12-17-property-faq",

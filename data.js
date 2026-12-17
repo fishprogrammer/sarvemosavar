@@ -17,7 +17,7 @@ window.SARVEMOSAVAR_SEO = {
     "phase": 2,
     "phaseLabel": "فاز ۲ — غنی‌سازی کلاستر + فرصت GSC",
     "updatedAtFa": "2026/12/17",
-    "updatedAt": "2026-12-17T22:56:13+03:30",
+    "updatedAt": "2026-12-18T00:45:42+03:30",
     "agentsCount": 6,
     "workplanNote": "CNI محتوایی ✅ · پایش GSC · RelatedLinks+FAQ لایو",
     "phone": "09905198600",
@@ -115,6 +115,7 @@ window.SARVEMOSAVAR_SEO = {
     }
   ],
   "notes": [
+    "همگام‌سازی داشبورد کارفرما 2026/12/17 23:52 — RelatedLinks+FAQ اموال+CNI محتوایی ✅ · عنوان اقدام فوری تمیز",
     "CNI 2026/12/17 — تسک محتوایی داخلی‌لینک/کیفیت PDP-بلاگ بسته شد؛ عدد ۱۰۷ GSC با تأخیر خزش کم می‌شود",
     "FAQ اموال UI 2026/12/17 — تسک فوری انجام‌شده؛ رفرش سخت داشبورد اگر هنوز «در حال انجام» می‌بینید",
     "FAQ اموال 2026/12/17 — بخش سؤالات متداول روی /blog/property-label ذخیره و لایو شد",
@@ -125,10 +126,9 @@ window.SARVEMOSAVAR_SEO = {
     "فیکس وضعیت کیورد 2026/12/07 — انجام‌شده یعنی پوشش صفحه هدف زنده (40/50)؛ صفر قبلی به‌خاطر تعریف اشتباه بود نه بی‌کاری",
     "فیکس تب کیورد 2026/12/07 — لیست 50 کیورد نمایش داده می‌شود (قبلاً تیتر اشتباه ۱۷۱ از قالب بابایی بود و allKeywords خالی بود)",
     "Audit sync 2026-12-07 13:55 — 18 files",
-    "ممیزی زنده 2026/12/07 نمره ۶۱ — leble-paper→paper-label ۳۰۱ زنده · ۴ بلاگ مرده هنوز soft-404 (Duplicate/canonical) تا دیپلوی فرانت · CNI facet/feed Validate Pending · PDP کاغذی نازک vs هاب ایران‌کهن · LCP خانه ضعیف",
-    "leble-paper 2026/12/07 — اسلاگ تایپی؛ GSC noindex نبود (سطل Page with redirect). CRM /products/leble-paper→paper-label. فرانت محلی: next.config + proxy تک‌پرش + soft-404→notFound/noindex — نیاز دیپلوی. هدف صحیح /shop/products/paper-label ایندکس‌پذیر است."
+    "ممیزی زنده 2026/12/07 نمره ۶۱ — leble-paper→paper-label ۳۰۱ زنده · ۴ بلاگ مرده هنوز soft-404 (Duplicate/canonical) تا دیپلوی فرانت · CNI facet/feed Validate Pending · PDP کاغذی نازک vs هاب ایران‌کهن · LCP خانه ضعیف"
   ],
-  "updatedAt": "2026-12-17T22:56:13+03:30",
+  "updatedAt": "2026-12-18T00:45:42+03:30",
   "lastAuditSync": {
     "at": "2026-12-07T13:55:55+03:30",
     "files": [
